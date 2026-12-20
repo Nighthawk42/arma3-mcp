@@ -9,6 +9,7 @@ data/.ingest/
 # Classname data is derived from installed mods whose licences forbid us
 # redistributing it (RHS is CC BY-NC-ND). Generate locally with `npm run scan`.
 data/classes.json
+data/classes-dump.json
 data/classes-curated.json.gz
 data/_ingest.log
 # Embedding model cache (Apache-2.0, re-downloadable by `npm run index`)

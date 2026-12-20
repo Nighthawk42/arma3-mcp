@@ -107,6 +107,12 @@ npm run index
 
 `scan` accepts `--curated` to cover only the widely used mods (base game, CBA,
 CUP, RHS, ACE and friends) instead of everything installed. Both stay local.
+
+Creator DLC such as S.O.G. Prairie Fire ships in encrypted `.ebo` archives that
+`scan` cannot read. `npm run dump -- "<Arma 3 path>"` starts the game's own
+dedicated server on localhost for a few seconds and has it list the classes it
+loaded; run `npm run index` afterwards. This stays local too.
+
 The scripting tools work without `scan`; the class tools report that no index is
 present until you run it.
 

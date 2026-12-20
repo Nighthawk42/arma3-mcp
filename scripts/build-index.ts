@@ -16,6 +16,7 @@ import { allowModelDownload, embed, MODEL_DIR, toBlob } from "../src/index/embed
 allowModelDownload();
 import type { Corpus } from "../src/types.js";
 import type { ClassEntry } from "../src/config/classes.js";
+import { mergeDump } from "../src/config/dump.js";
 
 const DATA = path.resolve("data");
 const OUT = path.join(DATA, "index.sqlite");
@@ -104,6 +105,13 @@ if (fs.existsSync(classesFile)) {
     : fs.readFileSync(classesFile, "utf8");
   const payload: { generatedAt: string; classes: ClassEntry[] } = JSON.parse(rawJson);
   console.error(`classnames from ${path.basename(classesFile)}`);
+  const dumpFile = path.join(DATA, "classes-dump.json");
+  if (fs.existsSync(dumpFile)) {
+    const before = payload.classes.length;
+    const dump: { classes: ClassEntry[] } = JSON.parse(fs.readFileSync(dumpFile, "utf8"));
+    payload.classes = mergeDump(payload.classes, dump.classes);
+    console.error(`${payload.classes.length - before} more from ${path.basename(dumpFile)}`);
+  }
   const insClass = db.prepare(
     "insert into classes(id, name, root, parent, displayName, scope, mod, addon, data) values (?,?,?,?,?,?,?,?,?)",
   );

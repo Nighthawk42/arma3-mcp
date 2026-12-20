@@ -26,6 +26,7 @@ npm run ingest     # full wiki ingest — slow, resumable, safe to re-run
 npm run assemble   # rebuild corpus.json from ingest checkpoints
 npm run update     # incremental wiki update via recentchanges
 npm run scan -- "<Arma install path>"   # scan PBOs for classnames
+npm run dump -- "<Arma install path>"   # classes of encrypted DLC, listed by the game itself
 npm run index      # build data/index.sqlite from the corpora
 npm run smoke      # drive every tool through an in-memory MCP client
 ```
@@ -36,7 +37,8 @@ npm run smoke      # drive every tool through an in-memory MCP client
 - `src/server.ts` — tool registration
 - `src/games.ts` — canonical game registry; the only place game codes are decided
 - `src/wiki/` — `client.ts` (paced API client), `wikitext.ts`, `rv-parser.ts`
-- `src/config/` — `pbo.ts` (archive reader), `rapify.ts` (config.bin), `classes.ts`
+- `src/config/` — `pbo.ts` (archive reader), `rapify.ts` (config.bin), `classes.ts`,
+  `dump.ts` (class dump the game writes to its log)
 - `src/index/` — `store.ts` (schema + fusion), `query.ts` (read side), `embed.ts`
 - `src/format.ts` — markdown renderers for tool output
 
