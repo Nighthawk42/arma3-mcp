@@ -9,7 +9,7 @@
  * 2. A small number of individual pages are refused by Cloudflare with a 403,
  *    every time, regardless of how slowly we ask. Since the API takes 50
  *    titles per request, one such page fails its whole batch; without
- *    isolation the ingest stalls on it forever. `fetchResilient` bisects a
+ *    isolation the ingest stalls on it forever. `client.fetchResilient` bisects a
  *    failed batch and quarantines the specific page at fault.
  *
  *   npx tsx scripts/ingest.ts          # resume (or start)
@@ -60,40 +60,6 @@ const client = new WikiClient({
   log: (m) => console.error(m),
 });
 
-/**
- * Fetch a batch, isolating any page the wiki refuses to serve.
- *
- * Cloudflare 403s a small number of specific pages — "BIN fnc droneDestructionFX"
- * fails on its own every time while its neighbours succeed. Because the API
- * takes 50 titles at once, one such page fails the whole batch, and a naive
- * ingest simply stops there forever. So on failure we bisect: halves that
- * succeed are kept, and a single title that still fails is quarantined and
- * skipped. One unreachable page costs that page, not the run.
- */
-async function fetchResilient(
-  titles: string[],
-  quarantined: string[],
-  isRetryable = true,
-): Promise<Awaited<ReturnType<typeof client.fetchWikitext>>> {
-  try {
-    // Retry only the first attempt at a batch, where a 403 might still be a
-    // transient throttle. Once we are bisecting we already know some page in
-    // here is hard-blocked, and retrying each probe would make isolating it
-    // cost minutes per batch instead of seconds.
-    return await client.fetchWikitext(titles, { maxRetries: isRetryable ? 2 : 0 });
-  } catch (e) {
-    if (titles.length === 1) {
-      console.error(`\n  quarantined (wiki refuses to serve): ${titles[0]}`);
-      quarantined.push(titles[0]);
-      return [];
-    }
-    const mid = Math.floor(titles.length / 2);
-    const left = await fetchResilient(titles.slice(0, mid), quarantined, false);
-    const right = await fetchResilient(titles.slice(mid), quarantined, false);
-    return [...left, ...right];
-  }
-}
-
 // --- 1. Page set (cached, so a resume never re-lists categories) ------------
 let titles: string[];
 if (fs.existsSync(TITLES_FILE)) {
@@ -132,7 +98,6 @@ console.error(
 const entriesOut = fs.createWriteStream(ENTRIES_FILE, { flags: "a" });
 const seenOut = fs.createWriteStream(SEEN_FILE, { flags: "a" });
 const quarantineOut = fs.createWriteStream(QUARANTINE_FILE, { flags: "a" });
-const quarantined: string[] = [];
 const recordedQuarantine = new Set<string>();
 if (fs.existsSync(QUARANTINE_FILE)) {
   for (const line of fs.readFileSync(QUARANTINE_FILE, "utf8").split("\n")) {
@@ -145,10 +110,10 @@ let batchNo = 0;
 
 for (const batch of batches) {
   batchNo++;
-  const pages = await fetchResilient(batch, quarantined);
+  const { pages, refused } = await client.fetchResilient(batch);
 
   // Record refused titles as seen, so a resume does not retry them forever.
-  for (const bad of quarantined) {
+  for (const bad of refused) {
     if (recordedQuarantine.has(bad)) continue;
     recordedQuarantine.add(bad);
     seenOut.write(`${JSON.stringify(bad)}\n`);
@@ -179,7 +144,10 @@ for (const batch of batches) {
 const handlerPages = EVENT_HANDLER_PAGES.filter((t) => !seen.has(t));
 if (handlerPages.length) {
   let handlers = 0;
-  for (const page of await fetchResilient(handlerPages, quarantined)) {
+  const { pages, refused } = await client.fetchResilient(handlerPages);
+  // Not marked seen: a resume should try these again.
+  for (const bad of refused) recordedQuarantine.add(bad);
+  for (const page of pages) {
     seenOut.write(`${JSON.stringify(page.title)}\n`);
     if (page.missing || !page.wikitext || !page.revision) continue;
     for (const entry of parseEventHandlerPage({
@@ -218,6 +186,7 @@ const corpus: Corpus = {
   generatedAt: new Date().toISOString(),
   watermark,
   source: { wiki: WIKI_BASE, api: API_URL },
+  ...(recordedQuarantine.size ? { pending: [...recordedQuarantine].sort() } : {}),
   entries,
 };
 fs.writeFileSync(OUT, JSON.stringify(corpus, null, 0));

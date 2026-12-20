@@ -27,14 +27,19 @@ concurrency:
 permissions:
   contents: write
 
+env:
+  # onnxruntime-node's postinstall otherwise downloads CUDA libraries we never
+  # use, and a 404 from that download fails `npm ci`.
+  ONNXRUNTIME_NODE_INSTALL_CUDA: skip
+
 jobs:
   update:
     runs-on: ubuntu-latest
     timeout-minutes: 90
     steps:
-      - uses: actions/checkout@v5
+      - uses: actions/checkout@v7
 
-      - uses: actions/setup-node@v5
+      - uses: actions/setup-node@v7
         with:
           node-version: 22
           cache: npm
@@ -44,7 +49,7 @@ jobs:
       # Checkpoints let a throttled ingest resume on the next run instead of
       # starting over.
       - name: Restore ingest checkpoints
-        uses: actions/cache@v4
+        uses: actions/cache@v6
         with:
           path: data/.ingest
           key: ingest-checkpoints-${{ github.run_id }}

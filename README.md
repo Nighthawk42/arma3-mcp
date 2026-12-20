@@ -188,7 +188,8 @@ stops early, run `npm run ingest` again — it picks up where it left off.
 `npm run assemble` rebuilds `data/corpus.json` from whatever checkpoints exist.
 The scheduled GitHub Action does the same weekly from a fresh runner, and the
 incremental path (`npm run update`) asks the wiki what changed since the last
-watermark and refetches only that — usually 2-5 requests.
+watermark and refetches only that — usually 2-5 requests. A page the wiki
+refuses keeps its existing entry and is tried again on the next run.
 
 If you want to cut the load by another order of magnitude, ask the wiki's
 administrators for the `bot` flag on an account: MediaWiki grants `apihighlimits`

@@ -52,11 +52,22 @@ if (!corpus.entries.some((e) => e.type === "eventhandler")) {
 }
 console.error(`${relevant.length} of them are pages we track`);
 
+// Pages refused last time. Their edits are behind the watermark, so
+// recentchanges will not report them again.
+const retries = (corpus.pending ?? []).filter((t) => !relevant.includes(t));
+if (retries.length) console.error(`${retries.length} page(s) refused by an earlier run; trying again`);
+
+const pending: string[] = [];
 let updated = 0;
 let removed = 0;
 
-for (const batch of chunk(relevant)) {
-  const pages = await client.fetchWikitext(batch);
+const batches = [
+  ...chunk(relevant).map((titles) => ({ titles, retry: true })),
+  ...chunk(retries).map((titles) => ({ titles, retry: false })),
+];
+for (const { titles, retry } of batches) {
+  const { pages, refused } = await client.fetchResilient(titles, { retry });
+  pending.push(...refused);
   for (const page of pages) {
     if (page.missing || !page.wikitext || !page.revision) continue;
     if (handlerPages.has(page.title)) {
@@ -99,15 +110,23 @@ if (updated === 0 && removed === 0 && latest === corpus.watermark) {
   process.exit(0);
 }
 
+const { pending: _previous, ...rest } = corpus;
 const entries: Entry[] = [...byId.values()].sort((a, b) => a.name.localeCompare(b.name));
 fs.writeFileSync(
   OUT,
   JSON.stringify(
-    { ...corpus, generatedAt: new Date().toISOString(), watermark: latest, entries },
+    {
+      ...rest,
+      generatedAt: new Date().toISOString(),
+      watermark: latest,
+      ...(pending.length ? { pending: pending.sort() } : {}),
+      entries,
+    },
     null,
     0,
   ),
 );
 
 console.error(`updated ${updated}, removed ${removed}; ${entries.length} entries total`);
+if (pending.length) console.error(`refused, kept as they were: ${pending.join(", ")}`);
 console.error(`requests: ${client.requestCount}; new watermark ${latest}`);

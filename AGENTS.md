@@ -134,8 +134,12 @@ when requested entirely on its own. It sits at index 101 of the sorted title
 list, which is exactly where every resumed run began — so the same page blocked
 every attempt and produced a convincing illusion of throttling.
 
-`fetchResilient` in `scripts/ingest.ts` handles it: bisect a failed batch, keep
-the halves that succeed, quarantine a single title that still fails. Retries are
+`WikiClient.fetchResilient` handles it for both `ingest` and `update`: bisect a
+refused batch, keep the halves that succeed, set aside a single title that is
+still refused. The incremental update keeps the old entry for such a page and
+lists it under `pending` in the corpus, so the next run tries it again. If an
+ordinary page is refused too, the client itself is blocked and the run fails
+rather than moving the watermark past edits it never saw. Retries are
 enabled only on the first attempt at a batch — during bisection a 403 is already
 known to be a hard block, and retrying each probe made isolation cost minutes
 instead of seconds.

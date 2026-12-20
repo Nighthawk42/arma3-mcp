@@ -10,6 +10,11 @@ concurrency:
   group: ci-${{ github.ref }}
   cancel-in-progress: true
 
+env:
+  # onnxruntime-node's postinstall otherwise downloads CUDA libraries we never
+  # use, and a 404 from that download fails `npm ci`.
+  ONNXRUNTIME_NODE_INSTALL_CUDA: skip
+
 jobs:
   build-test:
     runs-on: ${{ matrix.os }}
@@ -20,8 +25,8 @@ jobs:
         # 22.13 is the floor: node:sqlite with loadExtension, unflagged.
         node: [22, 24, 26]
     steps:
-      - uses: actions/checkout@v5
-      - uses: actions/setup-node@v5
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
         with:
           node-version: ${{ matrix.node }}
           cache: npm
@@ -36,8 +41,8 @@ jobs:
     # The tracked corpus must stay loadable, and a full index must build from it.
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v5
-      - uses: actions/setup-node@v5
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
         with:
           node-version: 22
           cache: npm

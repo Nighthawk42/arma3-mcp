@@ -96,6 +96,8 @@ export interface Corpus {
   /** Newest revision timestamp seen, used as the incremental-update watermark. */
   watermark: string;
   source: { wiki: string; api: string };
+  /** Pages the wiki refused to serve; the next incremental update retries them. */
+  pending?: string[];
   entries: Entry[];
 }
 
