@@ -1,0 +1,2710 @@
+root	name	parent	scope	displayName
+CfgAmmo	B_20mm_Tracer_Green	B_20mm_Tracer_Red		
+CfgAmmo	B_20mm_Tracer_Yellow	B_20mm_Tracer_Red		
+CfgAmmo	B_25mm_Tracer_Green	B_20mm_Tracer_Green		
+CfgAmmo	B_25mm_Tracer_Red	B_20mm_Tracer_Red		
+CfgAmmo	B_25mm_Tracer_Yellow	B_20mm_Tracer_Yellow		
+CfgAmmo	M_RIM_116	M_Air_AA		
+CfgAmmo	M_RIM_7	M_RIM_116		
+CfgAmmo	kyo_fake_ammo	Default		
+CfgFactionClasses	CUP_B_RNZN			Royal New Zealand Navy
+CfgFactionClasses	CUP_Static_Ships			CUP Static Ships
+CfgFunctions	RDS			
+CfgMagazines	1550Rnd_20mm_Tracer_Green	1550Rnd_20mm_Tracer_Red		1550Rnd 20mm Tracer Green
+CfgMagazines	1550Rnd_20mm_Tracer_Red	300Rnd_20mm_shells		1550Rnd 20mm Tracer Red
+CfgMagazines	1550Rnd_20mm_Tracer_Yellow	1550Rnd_20mm_Tracer_Red		1550Rnd 20mm Tracer Yellow
+CfgMagazines	21Rnd_AAA_RIM_116	4Rnd_AAA_missiles	2	ASRAAM
+CfgMagazines	300Rnd_20mm_Tracer_Green	1550Rnd_20mm_Tracer_Green		300Rnd 20mm Tracer Green
+CfgMagazines	300Rnd_20mm_Tracer_Red	1550Rnd_20mm_Tracer_Red		300Rnd 20mm Tracer Red
+CfgMagazines	300Rnd_20mm_Tracer_Yellow	1550Rnd_20mm_Tracer_Yellow		300Rnd 20mm Tracer Yellow
+CfgMagazines	300Rnd_25mm_Tracer_Green	300Rnd_20mm_Tracer_Red		300Rnd 25mm Tracer Green
+CfgMagazines	300Rnd_25mm_Tracer_Red	300Rnd_20mm_Tracer_Red		300Rnd 25mm Tracer Red
+CfgMagazines	300Rnd_25mm_Tracer_Yellow	300Rnd_20mm_Tracer_Red		300Rnd 25mm Tracer Yellow
+CfgMagazines	8Rnd_AAA_RIM_7	21Rnd_AAA_RIM_116	2	ASRAAM
+CfgMagazines	kyo_fake_weapon	VehicleMagazine	2	
+CfgVehicleClasses	CUP_Static_Ships			CUP Static Ships
+CfgVehicles	CUP_2S6M_Base	CUP_2S6_Base		2S6M Tunguska-M
+CfgVehicles	CUP_2S6_Base	Tank_F	0	2S6 Tunguska
+CfgVehicles	CUP_412_01_base_F	Helicopter_Base_H		Medium Helicopter (BASE)
+CfgVehicles	CUP_412_Civ_Base_F	CUP_412_01_base_F	0	CH-146 Power (Black/White)
+CfgVehicles	CUP_412_Luxury_Base_F	CUP_412_01_base_F	0	VH-146 Grand
+CfgVehicles	CUP_412_Medic_Base_F	CUP_412_01_base_F	0	HH-146 SAR
+CfgVehicles	CUP_412_Mil_Transport_Base_F	CUP_412_01_base_F	0	UH-146 Griffin (Transport)
+CfgVehicles	CUP_412_Mil_Utility_Base_F	CUP_412_01_base_F	0	UH-146 Griffin
+CfgVehicles	CUP_412_Military_Armed_AT_Base_F	CUP_412_Military_Armed_Base_F	0	MH-146 Griffin (AT)
+CfgVehicles	CUP_412_Military_Armed_Base_F	CUP_412_01_base_F		
+CfgVehicles	CUP_412_Military_Radar_Base_F	CUP_412_01_base_F	0	UH-146EP Griffin (Radar)
+CfgVehicles	CUP_412_Police_Base_F	CUP_412_01_base_F	0	CH-146 Power (Flir)
+CfgVehicles	CUP_412_dynamicLoadout_Base_F	CUP_412_Military_Armed_Base_F	0	WY-146 Griffin (Armed)
+CfgVehicles	CUP_A10Wreck	PlaneWreck	1	
+CfgVehicles	CUP_A10_Base	Plane_Base_F	0	A-10 Thunderbolt II
+CfgVehicles	CUP_A10_Canopy	Plane_Canopy_Base_F	1	A10 Canopy
+CfgVehicles	CUP_A10_Ejection_Seat	Ejection_Seat_Base_F	0	A10 Pilot Seat
+CfgVehicles	CUP_AAV_Base	Tank_F		AAVP7/A1
+CfgVehicles	CUP_AC47_Spooky_Base	CUP_DC3_Base		AC-47D Spooky
+CfgVehicles	CUP_AH1ZWreck	HelicopterWreck	1	
+CfgVehicles	CUP_AH1Z_Dynamic_Base	CUP_AH1Z_base	0	AH-1Z
+CfgVehicles	CUP_AH1Z_base	Helicopter_Base_H	0	
+CfgVehicles	CUP_AH64DWreck	HelicopterWreck	1	
+CfgVehicles	CUP_AH64D_Base	CUP_AH64_base		AH-64D
+CfgVehicles	CUP_AH64D_dynamic_base	CUP_AH64D_Base	1	
+CfgVehicles	CUP_AH64Wreck	CUP_AH64DWreck	1	
+CfgVehicles	CUP_AH64_base	Helicopter_Base_H	0	AH-64
+CfgVehicles	CUP_AH64_dynamic_base	CUP_AH64_base	1	
+CfgVehicles	CUP_AH6_ARMED_BASE	CUP_AH6_BASE		
+CfgVehicles	CUP_AH6_BASE	Helicopter_Base_H	0	AH-6J Base
+CfgVehicles	CUP_AH6_BASE_SINGLE_GAU	CUP_AH6_ARMED_BASE		
+CfgVehicles	CUP_AH6_DYNLOAD	CUP_AH6_ARMED_BASE	1	AH-6M
+CfgVehicles	CUP_AN2Wreck	PlaneWreck	1	
+CfgVehicles	CUP_AN2_Base	Plane_Base_F	0	
+CfgVehicles	CUP_AV8BWreck	PlaneWreck	1	
+CfgVehicles	CUP_AV8B_Base	Plane	1	AV-8B Harrier II (CAS)
+CfgVehicles	CUP_AV8B_Canopy	thingX	1	AV8B Canopy
+CfgVehicles	CUP_AV8B_DYN_Base	CUP_AV8B_Base	1	AV-8B Harrier II (CAP)
+CfgVehicles	CUP_AV8B_EjectionSeat	Motorcycle	1	Ejection Seat
+CfgVehicles	CUP_AW159_BAF_Wreck	HelicopterWreck	1	
+CfgVehicles	CUP_AW159_Dynamic_Base	CUP_AW159_Unarmed_Base	1	
+CfgVehicles	CUP_AW159_Unarmed_Base	Helicopter_Base_H	1	AW159 Wildcat (Base)
+CfgVehicles	CUP_AirVehicles_Canopy	thingX	1	Generic Aircraft Canopy (AV8B)
+CfgVehicles	CUP_AirVehicles_EjectionSeat	Motorcycle	1	Generic Ejection Seat
+CfgVehicles	CUP_Ambient_A330_Base	Plane_Base_F	0	Airbus A330
+CfgVehicles	CUP_Ambient_B737_Base	Plane_Base_F	0	Boeing 737
+CfgVehicles	CUP_Ambient_Cessna172_Base	Plane_Base_F	0	Cessna 172
+CfgVehicles	CUP_BAF_Coyote_BASE_D	Car_F	0	Coyote_BASE
+CfgVehicles	CUP_BAF_Jackal2_BASE_D	Car_F	0	JACKAL2_BASE
+CfgVehicles	CUP_BAF_Jackal2_GMG_D	CUP_BAF_Jackal2_BASE_D	1	Jackal2 GMG Desert
+CfgVehicles	CUP_BAF_Jackal2_GMG_W	CUP_BAF_Jackal2_GMG_D	1	Jackal2 GMG Woodland
+CfgVehicles	CUP_BAF_Jackal2_L2A1_D	CUP_BAF_Jackal2_BASE_D	1	Jackal2 L2A1 Desert
+CfgVehicles	CUP_BAF_Jackal2_L2A1_W	CUP_BAF_Jackal2_L2A1_D	1	Jackal2 L2A1 Woodland
+CfgVehicles	CUP_BM21_Base	CUP_Ural_BaseTurret		
+CfgVehicles	CUP_BMP1P_base	CUP_BMP1_base	0	BMP-1P
+CfgVehicles	CUP_BMP1_base	APC_Tracked_02_base_F	0	BMP-1
+CfgVehicles	CUP_BMP2_Ambul_Base	CUP_BMP2_Base	0	BMP-2 Ambulance
+CfgVehicles	CUP_BMP2_HQ_Base	CUP_BMP2_Base	0	BMP-2K
+CfgVehicles	CUP_BMP2_ZU_base	CUP_BMP2_Base	0	BMP-2 ZU-23
+CfgVehicles	CUP_BMP2_base	CUP_BMP1_base	0	BMP-2
+CfgVehicles	CUP_BMP3_Base	Tank_F	0	BMP-3
+CfgVehicles	CUP_BRDM2_ATGM_Base	CUP_BRDM2_Base	0	BRDM-2 (ATGM)
+CfgVehicles	CUP_BRDM2_Base	Wheeled_APC_F	0	BRDM-2
+CfgVehicles	CUP_BRDM2_HQ_Base	CUP_BRDM2_Base	0	BRDM-2 (HQ)
+CfgVehicles	CUP_BTR40_Base	CUP_BTR40_MG_Base		BTR-40 (Unarmed)
+CfgVehicles	CUP_BTR40_MG_Base	Wheeled_APC_F	0	BTR-40 (DSHKM)
+CfgVehicles	CUP_BTR60_Base	Wheeled_APC_F	0	BTR-60PB
+CfgVehicles	CUP_BTR80A_Base	CUP_BTR80_Common_Base	0	BTR-80A
+CfgVehicles	CUP_BTR80_Base	CUP_BTR80_Common_Base		BTR-80
+CfgVehicles	CUP_BTR80_Common_Base	Wheeled_APC_F	0	BTR-80A
+CfgVehicles	CUP_BTR90_Base	Wheeled_APC_F		BTR-90
+CfgVehicles	CUP_BTR90_HQ_Base	CUP_BTR90_base		
+CfgVehicles	CUP_B_412_Mil_Transport_HIL	CUP_412_Mil_Transport_Base_F	2	CH-146 Griffon (Transport)
+CfgVehicles	CUP_B_412_Mil_Utility_HIL	CUP_412_Mil_Utility_Base_F	2	CH-146 Griffon (Utility)
+CfgVehicles	CUP_B_412_Military_Armed_AT_HIL	CUP_412_Military_Armed_AT_Base_F	2	CH-146 Griffon (AT)
+CfgVehicles	CUP_B_412_Military_Armed_HIL	CUP_412_Military_Armed_Base_F	2	CH-146 Griffon (Armed)
+CfgVehicles	CUP_B_412_Military_Radar_HIL	CUP_412_Military_Radar_Base_F	2	CH-146 Griffon (Radar)
+CfgVehicles	CUP_B_412_dynamicLoadout_HIL	CUP_412_dynamicLoadout_Base_F	2	CH-146 Griffon (Dynamic Loadout)
+CfgVehicles	CUP_B_A10_AT_USA	CUP_A10_Base	1	A-10C Thunderbolt II (AT)
+CfgVehicles	CUP_B_A10_CAS_USA	CUP_A10_Base	1	A-10C Thunderbolt II (CAS)
+CfgVehicles	CUP_B_A10_DYN_USA	CUP_B_A10_CAS_USA	2	A-10A Thunderbolt II
+CfgVehicles	CUP_B_AAV_USMC	CUP_AAV_Base	2	
+CfgVehicles	CUP_B_AAV_USMC_TTS	CUP_AAV_Base	2	AAVP7/A1 (TTS)
+CfgVehicles	CUP_B_AAV_Unarmed_USMC	CUP_AAV_Base	2	AAVC7/A1 (Command)
+CfgVehicles	CUP_B_AC47_Spooky_USA	CUP_AC47_Spooky_Base	2	AC-47D Spooky
+CfgVehicles	CUP_B_AH1Z	CUP_B_AH1Z_USMC	1	AH-1Z (Default)
+CfgVehicles	CUP_B_AH1Z_14RndHydra	CUP_B_AH1Z_14RndHydra_USMC	1	AH-1Z (Escort with 7 Rnd Hydra)
+CfgVehicles	CUP_B_AH1Z_14RndHydra_USMC	CUP_AH1Z_Base	1	AH-1Z (Escort with 7 Rnd Hydra)
+CfgVehicles	CUP_B_AH1Z_7RndHydra	CUP_B_AH1Z_7RndHydra_USMC	1	AH-1Z (Default with 7Rnd Hydra)
+CfgVehicles	CUP_B_AH1Z_7RndHydra_USMC	CUP_AH1Z_Base	1	AH-1Z (Default with 7Rnd Hydra)
+CfgVehicles	CUP_B_AH1Z_AT	CUP_B_AH1Z_AT_USMC	1	AH-1Z (AT)
+CfgVehicles	CUP_B_AH1Z_AT_USMC	CUP_AH1Z_Base	1	AH-1Z (AT)
+CfgVehicles	CUP_B_AH1Z_Dynamic_USMC	CUP_AH1Z_Dynamic_Base	2	AH-1Z
+CfgVehicles	CUP_B_AH1Z_Escort	CUP_B_AH1Z_Escort_USMC	1	AH-1Z (Escort)
+CfgVehicles	CUP_B_AH1Z_Escort_USMC	CUP_AH1Z_Base	1	AH-1Z (Escort)
+CfgVehicles	CUP_B_AH1Z_NOAA	CUP_B_AH1Z_NOAA_USMC	1	AH-1Z (No Sidewinders)
+CfgVehicles	CUP_B_AH1Z_NOAA_USMC	CUP_AH1Z_Base	1	AH-1Z (No Sidewinders)
+CfgVehicles	CUP_B_AH1Z_NoWeapons	CUP_B_AH1Z_NoWeapons_USMC	1	AH-1Z (M197 only)
+CfgVehicles	CUP_B_AH1Z_NoWeapons_USMC	CUP_AH1Z_Base	1	AH-1Z (M197 only)
+CfgVehicles	CUP_B_AH1Z_USMC	CUP_AH1Z_Base	1	AH-1Z (Default)
+CfgVehicles	CUP_B_AH1_AT_BAF	CUP_B_AH64D_AT_USA	1	AH1 (Anti-Tank)
+CfgVehicles	CUP_B_AH1_BAF	CUP_B_AH64D_USA	1	AH1
+CfgVehicles	CUP_B_AH1_DL_BAF	CUP_B_AH64D_DL_USA	2	AH1
+CfgVehicles	CUP_B_AH1_ES_BAF	CUP_B_AH64D_ES_USA	1	AH1 (Escort)
+CfgVehicles	CUP_B_AH1_MR_BAF	CUP_B_AH64D_MR_USA	1	AH1 (Multirole)
+CfgVehicles	CUP_B_AH1_NO_BAF	CUP_B_AH64D_NO_USA	1	AH1 (Empty)
+CfgVehicles	CUP_B_AH64D_AT_USA	CUP_AH64D_Base	1	AH-64D (Anti-Tank)
+CfgVehicles	CUP_B_AH64D_DL_USA	CUP_AH64D_dynamic_Base	2	
+CfgVehicles	CUP_B_AH64D_ES_USA	CUP_AH64D_Base	1	AH-64D (Escort)
+CfgVehicles	CUP_B_AH64D_LB_USA	CUP_B_AH64D_MR_USA	1	AH-64D (Longbow)
+CfgVehicles	CUP_B_AH64D_MR_USA	CUP_AH64D_Base	1	AH-64D (Multirole)
+CfgVehicles	CUP_B_AH64D_NO_USA	CUP_AH64D_Base	1	AH-64D (Empty)
+CfgVehicles	CUP_B_AH64D_USA	CUP_AH64D_Base	1	AH-64D
+CfgVehicles	CUP_B_AH64_DL_USA	CUP_AH64_dynamic_Base	2	
+CfgVehicles	CUP_B_AH6J_AT_GAU_USA	CUP_B_AH6M_AT_GAU_USA	1	AH-6J (GAU-19/Hellfire)
+CfgVehicles	CUP_B_AH6J_AT_USA	CUP_B_AH6M_AT_USA	1	AH-6J (Anti-Tank)
+CfgVehicles	CUP_B_AH6J_Cannons_USA	CUP_B_AH6M_Cannons_USA	1	AH-6J (2xM134 / 2xGAU-19/A)
+CfgVehicles	CUP_B_AH6J_Escort19_USA	CUP_B_AH6M_Escort19_USA	1	AH-6J (Escort/Large Pods)
+CfgVehicles	CUP_B_AH6J_Escort_GAU_USA	CUP_B_AH6M_Escort_GAU_USA	1	AH-6J (GAU-19/Hydra)
+CfgVehicles	CUP_B_AH6J_Escort_USA	CUP_B_AH6M_Escort_USA	1	AH-6J (Escort)
+CfgVehicles	CUP_B_AH6J_MP_USA	CUP_B_AH6M_MP_USA	1	AH-6J (Multi-Role)
+CfgVehicles	CUP_B_AH6J_USA	CUP_B_AH6M_USA	2	AH-6J
+CfgVehicles	CUP_B_AH6M_AT_GAU_USA	CUP_AH6_BASE_SINGLE_GAU	1	AH-6M (GAU-19/Hellfire)
+CfgVehicles	CUP_B_AH6M_AT_USA	CUP_AH6_ARMED_BASE	1	AH-6M (Anti-Tank)
+CfgVehicles	CUP_B_AH6M_Cannons_USA	CUP_AH6_ARMED_BASE	1	AH-6M (2xM134 / 2xGAU-19/A)
+CfgVehicles	CUP_B_AH6M_Escort19_USA	CUP_AH6_ARMED_BASE	1	AH-6M (Escort/Large Pods)
+CfgVehicles	CUP_B_AH6M_Escort_GAU_USA	CUP_AH6_BASE_SINGLE_GAU	1	AH-6M (GAU-19/Hydra)
+CfgVehicles	CUP_B_AH6M_Escort_USA	CUP_AH6_ARMED_BASE	1	AH-6M (Escort)
+CfgVehicles	CUP_B_AH6M_MP_USA	CUP_AH6_ARMED_BASE	1	AH-6J (Anti-Tank)
+CfgVehicles	CUP_B_AH6M_USA	CUP_AH6_DYNLOAD	2	AH-6M
+CfgVehicles	CUP_B_AH6X_USA	CUP_AH6_BASE	2	AH-6X Littlebird ULB
+CfgVehicles	CUP_B_AV8B	CUP_B_AV8B_MK82_USMC	1	AV-8B Harrier II (Mk82)
+CfgVehicles	CUP_B_AV8B_AGM_USMC	CUP_AV8B_Base	1	AV-8B Harrier II (AGM-65)
+CfgVehicles	CUP_B_AV8B_CAP_USMC	CUP_AV8B_Base	1	AV-8B Harrier II (CAP)
+CfgVehicles	CUP_B_AV8B_DYN_USMC	CUP_AV8B_DYN_Base	2	AV-8B Harrier II
+CfgVehicles	CUP_B_AV8B_DeepStrike	CUP_B_AV8B_GBU12_USMC	1	AV-8B Harrier II (GBU-12)
+CfgVehicles	CUP_B_AV8B_Empty	CUP_B_AV8B_MK82_USMC	1	AV-8B Harrier II (Mk82)
+CfgVehicles	CUP_B_AV8B_FFAR_19	CUP_B_AV8B_MK82_USMC	1	AV-8B Harrier II (Mk82)
+CfgVehicles	CUP_B_AV8B_FFAR_7	CUP_B_AV8B_MK82_USMC	1	AV-8B Harrier II (Mk82)
+CfgVehicles	CUP_B_AV8B_GBU12_USMC	CUP_AV8B_Base	1	AV-8B Harrier II (GBU-12)
+CfgVehicles	CUP_B_AV8B_Heavy	CUP_B_AV8B_MK82_USMC	1	AV-8B Harrier II (Mk82)
+CfgVehicles	CUP_B_AV8B_Hydra19	CUP_B_AV8B_MK82_USMC	1	AV-8B Harrier II (Mk82)
+CfgVehicles	CUP_B_AV8B_LGB	CUP_B_AV8B_GBU12_USMC	1	AV-8B Harrier II (GBU-12)
+CfgVehicles	CUP_B_AV8B_MK82_USMC	CUP_AV8B_Base	1	AV-8B Harrier II (Mk82)
+CfgVehicles	CUP_B_AW159_Armed_BAF	CUP_B_AW159_Cannon_GB	1	AW159 Wildcat (Green, Cannon)
+CfgVehicles	CUP_B_AW159_Cannon_GB	CUP_AW159_Unarmed_Base	1	AW159 Wildcat (Green, Cannon)
+CfgVehicles	CUP_B_AW159_Cannon_HIL	CUP_AW159_Unarmed_Base	1	AW159 Wildcat (Cannon)
+CfgVehicles	CUP_B_AW159_Cannon_RN_Blackcat	CUP_AW159_Unarmed_Base	1	AW159 Wildcat (Black Cat, Cannon)
+CfgVehicles	CUP_B_AW159_Cannon_RN_Grey	CUP_AW159_Unarmed_Base	1	AW159 Wildcat (Grey, Cannon)
+CfgVehicles	CUP_B_AW159_GB	CUP_AW159_Dynamic_Base	2	AW159 Wildcat (Green)
+CfgVehicles	CUP_B_AW159_GER	CUP_AW159_Dynamic_Base	2	WG-13 Super Lynx Mk88a (Bundesmarine)
+CfgVehicles	CUP_B_AW159_HIL	CUP_AW159_Dynamic_Base	2	AW159 Wildcat
+CfgVehicles	CUP_B_AW159_Hellfire_GB	CUP_AW159_Unarmed_Base	1	AW159 Wildcat (Green, Hellfire)
+CfgVehicles	CUP_B_AW159_Hellfire_HIL	CUP_AW159_Unarmed_Base	1	AW159 Wildcat (Hellfire)
+CfgVehicles	CUP_B_AW159_Hellfire_RN_Blackcat	CUP_AW159_Unarmed_Base	1	AW159 Wildcat (Black Cat, Hellfire)
+CfgVehicles	CUP_B_AW159_Hellfire_RN_Grey	CUP_AW159_Unarmed_Base	1	AW159 Wildcat (Grey, Hellfire)
+CfgVehicles	CUP_B_AW159_RN_Blackcat	CUP_AW159_Dynamic_Base	2	AW159 Wildcat (Black Cat)
+CfgVehicles	CUP_B_AW159_RN_Grey	CUP_AW159_Dynamic_Base	2	AW159 Wildcat (Grey)
+CfgVehicles	CUP_B_AW159_Unarmed_BAF	CUP_B_AW159_Unarmed_GB	1	AW159 Wildcat (Green, Unarmed)
+CfgVehicles	CUP_B_AW159_Unarmed_GB	CUP_AW159_Unarmed_Base	2	AW159 Wildcat (Green, Unarmed)
+CfgVehicles	CUP_B_AW159_Unarmed_GER	CUP_AW159_Unarmed_Base	2	WG-13 Super Lynx Mk88a (Bundesmarine, Unarmed)
+CfgVehicles	CUP_B_AW159_Unarmed_HIL	CUP_AW159_Unarmed_Base	2	AW159 Wildcat (Unarmed)
+CfgVehicles	CUP_B_AW159_Unarmed_RN_Blackcat	CUP_AW159_Unarmed_Base	2	AW159 Wildcat (Black Cat, Unarmed)
+CfgVehicles	CUP_B_AW159_Unarmed_RN_Grey	CUP_AW159_Unarmed_Base	2	AW159 Wildcat (Grey, Unarmed)
+CfgVehicles	CUP_B_BAF_Coyote_GMG_D	CUP_BAF_Coyote_BASE_D	2	Coyote GMG (Desert)
+CfgVehicles	CUP_B_BAF_Coyote_GMG_W	CUP_B_BAF_Coyote_GMG_D	2	Coyote GMG (Woodland)
+CfgVehicles	CUP_B_BAF_Coyote_L2A1_D	CUP_BAF_Coyote_BASE_D	2	Coyote L2A1 (Desert)
+CfgVehicles	CUP_B_BAF_Coyote_L2A1_W	CUP_B_BAF_Coyote_L2A1_D	2	Coyote L2A1 (Woodland)
+CfgVehicles	CUP_B_BM21_AFU	CUP_BM21_Base	2	BM-21
+CfgVehicles	CUP_B_BM21_CDF	CUP_BM21_Base	2	BM-21
+CfgVehicles	CUP_B_BMP2_AMB_CDF	CUP_BMP2_Ambul_Base	2	BMP-2 Ambulance
+CfgVehicles	CUP_B_BMP2_AMB_CZ	CUP_BMP2_Ambul_Base	2	BVP-2 Ambulance
+CfgVehicles	CUP_B_BMP2_AMB_CZ_Des	CUP_B_BMP2_AMB_CZ	2	BVP-2 Ambulance
+CfgVehicles	CUP_B_BMP2_CDF	CUP_BMP2_Base	2	BMP-2
+CfgVehicles	CUP_B_BMP2_CZ	CUP_BMP2_Base	2	BVP-2
+CfgVehicles	CUP_B_BMP2_CZ_Des	CUP_B_BMP2_CZ	2	BVP-2
+CfgVehicles	CUP_B_BMP_HQ_CDF	CUP_BMP2_HQ_Base	2	BMP-2K
+CfgVehicles	CUP_B_BMP_HQ_CZ	CUP_BMP2_HQ_Base	2	BVP-2 (HQ)
+CfgVehicles	CUP_B_BMP_HQ_CZ_Des	CUP_B_BMP_HQ_CZ	2	BVP-2 (HQ)
+CfgVehicles	CUP_B_BRDM2_AFU	CUP_BRDM2_Base	2	
+CfgVehicles	CUP_B_BRDM2_ATGM_AFU	CUP_BRDM2_ATGM_Base	2	BRDM-2 (ATGM)
+CfgVehicles	CUP_B_BRDM2_ATGM_CDF	CUP_BRDM2_ATGM_Base	2	BRDM-2 (ATGM)
+CfgVehicles	CUP_B_BRDM2_CDF	CUP_BRDM2_Base	2	
+CfgVehicles	CUP_B_BRDM2_CZ	CUP_BRDM2_Base	2	
+CfgVehicles	CUP_B_BRDM2_CZ_Des	CUP_BRDM2_Base	2	BRDM-2 (desert)
+CfgVehicles	CUP_B_BRDM2_HQ_AFU	CUP_BRDM2_HQ_Base	2	BRDM-2 (HQ)
+CfgVehicles	CUP_B_BRDM2_HQ_CDF	CUP_BRDM2_HQ_Base	2	BRDM-2 (HQ)
+CfgVehicles	CUP_B_BRDM2_HQ_CZ	CUP_BRDM2_HQ_Base	2	BRDM-2 (HQ)
+CfgVehicles	CUP_B_BRDM2_HQ_CZ_Des	CUP_BRDM2_HQ_Base	2	BRDM-2 (HQ)(desert)
+CfgVehicles	CUP_B_BRDM2_HQ_Des	CUP_B_BRDM2_HQ_CZ_Des	1	BRDM-2 (HQ)(desert)
+CfgVehicles	CUP_B_BTR60_AFU	CUP_BTR60_Base	2	
+CfgVehicles	CUP_B_BTR60_CDF	CUP_BTR60_Base	2	
+CfgVehicles	CUP_B_BTR60_FIA	CUP_BTR60_Base	2	
+CfgVehicles	CUP_B_BTR80A_CDF	CUP_BTR80A_Base	2	BTR-80A
+CfgVehicles	CUP_B_BTR80A_FIA	CUP_BTR80A_Base	2	BTR-80A
+CfgVehicles	CUP_B_BTR80_CDF	CUP_BTR80_Base	2	BTR-80
+CfgVehicles	CUP_B_BTR80_FIA	CUP_BTR80_Base	2	BTR-80
+CfgVehicles	CUP_B_Boxer_Empty_GER_DES	CUP_Boxer_Base_Empty	2	GTK Boxer (Empty)
+CfgVehicles	CUP_B_Boxer_Empty_GER_WDL	CUP_Boxer_Base_Empty	2	GTK Boxer (Empty)
+CfgVehicles	CUP_B_Boxer_Empty_HIL	CUP_Boxer_Base_Empty	2	GTK Boxer (Empty)
+CfgVehicles	CUP_B_Boxer_GMG_GER_DES	CUP_Boxer_Base_GMG	2	GTK Boxer (GMG)
+CfgVehicles	CUP_B_Boxer_GMG_GER_WDL	CUP_Boxer_Base_GMG	2	GTK Boxer (GMG)
+CfgVehicles	CUP_B_Boxer_GMG_HIL	CUP_Boxer_Base_GMG	2	GTK Boxer (GMG)
+CfgVehicles	CUP_B_Boxer_HMG_GER_DES	CUP_Boxer_Base_HMG	2	GTK Boxer (HMG)
+CfgVehicles	CUP_B_Boxer_HMG_GER_WDL	CUP_Boxer_Base_HMG	2	GTK Boxer (HMG)
+CfgVehicles	CUP_B_Boxer_HMG_HIL	CUP_Boxer_Base_HMG	2	GTK Boxer (HMG)
+CfgVehicles	CUP_B_C130J_Cargo_GB	CUP_C130J_VIV_Base	2	C-130J (VIV)
+CfgVehicles	CUP_B_C130J_Cargo_USMC	CUP_C130J_VIV_Base	2	C-130J (VIV)
+CfgVehicles	CUP_B_C130J_GB	CUP_C130J_Base	2	
+CfgVehicles	CUP_B_C130J_USMC	CUP_C130J_Base	2	
+CfgVehicles	CUP_B_C47_USA	CUP_C47_Base	2	C-47 Skytrain
+CfgVehicles	CUP_B_CESSNA_T41_ARMED_USA	cup_cessna_t41_armed_base	2	T-41 Mescalero (Armed)
+CfgVehicles	CUP_B_CESSNA_T41_UNARMED_AIRFORCE_USA	cup_cessna_t41_base	2	T-41 Mescalero (US Air Force)
+CfgVehicles	CUP_B_CESSNA_T41_UNARMED_USA	cup_cessna_t41_base	2	T-41 Mescalero
+CfgVehicles	CUP_B_CH47F_GB	CUP_CH47F_base	2	Chinook HC-4
+CfgVehicles	CUP_B_CH47F_HIL	CUP_CH47F_base	2	
+CfgVehicles	CUP_B_CH47F_USA	CUP_CH47F_base	2	
+CfgVehicles	CUP_B_CH47F_VIV_GB	CUP_CH47F_VIV_base	2	Chinook HC-4 (VIV)
+CfgVehicles	CUP_B_CH47F_VIV_HIL	CUP_CH47F_VIV_base	2	CH-47F (VIV)
+CfgVehicles	CUP_B_CH47F_VIV_USA	CUP_CH47F_VIV_base	2	CH-47F (VIV)
+CfgVehicles	CUP_B_CH53E_GER	CUP_CH53E_Base	2	CH-53G Super Stallion
+CfgVehicles	CUP_B_CH53E_USMC	CUP_CH53E_Base	2	
+CfgVehicles	CUP_B_CH53E_VIV_GER	CUP_CH53E_VIV_Base	2	CH-53G Super Stallion (VIV)
+CfgVehicles	CUP_B_CH53E_VIV_USMC	CUP_CH53E_VIV_Base	2	CH-53E Super Stallion (VIV)
+CfgVehicles	CUP_B_Challenger2_2CD_BAF	CUP_B_Challenger2_Woodland_BAF	2	FV4034 Challenger 2 (Two-Color Desert)
+CfgVehicles	CUP_B_Challenger2_2CS_BAF	CUP_B_Challenger2_Woodland_BAF	2	FV4034 Challenger 2 (Two Color Snow)
+CfgVehicles	CUP_B_Challenger2_2CW_BAF	CUP_B_Challenger2_Woodland_BAF	2	FV4034 Challenger 2 (Two Color Woodland)
+CfgVehicles	CUP_B_Challenger2_Desert_BAF	CUP_B_Challenger2_Woodland_BAF	2	FV4034 Challenger 2 (Desert)
+CfgVehicles	CUP_B_Challenger2_Green_CTRG	CUP_B_Challenger2_Woodland_BAF	2	FV4034 Challenger 2 (Green)
+CfgVehicles	CUP_B_Challenger2_NATO	CUP_B_Challenger2_Woodland_BAF	2	FV4034 Challenger 2
+CfgVehicles	CUP_B_Challenger2_Sand_CTRG	CUP_B_Challenger2_Woodland_BAF	2	FV4034 Challenger 2 (Green)
+CfgVehicles	CUP_B_Challenger2_Snow_BAF	CUP_B_Challenger2_Woodland_BAF	2	FV4034 Challenger 2 (Snow)
+CfgVehicles	CUP_B_Challenger2_Woodland_BAF	CUP_Challenger2_base	2	FV4034 Challenger 2 (Woodland)
+CfgVehicles	CUP_B_Dingo_CZ_Des	CUP_B_Dingo_CZ_Wdl	2	Dingo 2 (MG) (Desert)
+CfgVehicles	CUP_B_Dingo_CZ_Wdl	CUP_Dingo_Base	2	Dingo 2 (MG) (Woodland)
+CfgVehicles	CUP_B_Dingo_Des	CUP_B_Dingo_CZ_Des	1	Dingo 2 (MG) (Desert)
+CfgVehicles	CUP_B_Dingo_GER_Des	CUP_B_Dingo_CZ_Des	2	Dingo 2 (MG) (Desert)
+CfgVehicles	CUP_B_Dingo_GER_Wdl	CUP_B_Dingo_CZ_Wdl	2	Dingo 2 (MG) (Woodland)
+CfgVehicles	CUP_B_Dingo_GL_CZ_Des	CUP_B_Dingo_GL_CZ_Wdl	2	Dingo 2 (GL) (Desert)
+CfgVehicles	CUP_B_Dingo_GL_CZ_Wdl	CUP_Dingo_Base	2	Dingo 2 (GL) (Woodland)
+CfgVehicles	CUP_B_Dingo_GL_Des	CUP_B_Dingo_GL_CZ_Des	1	Dingo 2 (GL) (Desert)
+CfgVehicles	CUP_B_Dingo_GL_GER_Des	CUP_B_Dingo_GL_CZ_Des	2	Dingo 2 (GL) (Desert)
+CfgVehicles	CUP_B_Dingo_GL_GER_Wdl	CUP_B_Dingo_GL_CZ_Wdl	2	Dingo 2 (GL) (Woodland)
+CfgVehicles	CUP_B_Dingo_GL_Wdl	CUP_B_Dingo_GL_CZ_Wdl	1	Dingo 2 (GL) (Woodland)
+CfgVehicles	CUP_B_Dingo_Wdl	CUP_B_Dingo_CZ_Wdl	1	Dingo 2 (MG) (Woodland)
+CfgVehicles	CUP_B_Ejection_Seat_A10_USA	CUP_A10_Ejection_Seat	1	A10 Pilot Seat
+CfgVehicles	CUP_B_F35B_AA_BAF	CUP_B_F35B_AA_USMC	1	F-35B Lightning II (AA)
+CfgVehicles	CUP_B_F35B_AA_USMC	CUP_F35B_base	1	F-35B Lightning II (AA)
+CfgVehicles	CUP_B_F35B_BAF	CUP_B_F35B_USMC	2	F-35B Lightning II
+CfgVehicles	CUP_B_F35B_CAS_BAF	CUP_B_F35B_CAS_USMC	1	F-35B Lightning II (CAS)
+CfgVehicles	CUP_B_F35B_CAS_USMC	CUP_F35B_base	1	F-35B Lightning II (CAS)
+CfgVehicles	CUP_B_F35B_LGB_BAF	CUP_B_F35B_LGB_USMC	1	F-35B Lightning II (LGB)
+CfgVehicles	CUP_B_F35B_LGB_USMC	CUP_F35B_base	1	F-35B Lightning II (LGB)
+CfgVehicles	CUP_B_F35B_Stealth_BAF	CUP_B_F35B_Stealth_USMC	2	F-35B Lightning II (Stealth)
+CfgVehicles	CUP_B_F35B_Stealth_USMC	CUP_F35B_dynamic_stealth_base	2	F-35B Lightning II (Stealth)
+CfgVehicles	CUP_B_F35B_USMC	CUP_F35B_dynamic_base	2	F-35B Lightning II
+CfgVehicles	CUP_B_FENNEK_GER_Base	MRAP_03_base_F	0	
+CfgVehicles	CUP_B_FENNEK_GER_Des	CUP_B_FENNEK_GER_Base	2	Fennek (Desert)
+CfgVehicles	CUP_B_FENNEK_GER_Wdl	CUP_B_FENNEK_GER_Base	2	Fennek (Woodland)
+CfgVehicles	CUP_B_FV432_Base	CUP_B_FV432_Bulldog_GB_D	0	FV432 Bulldog L7A2 [Desert]
+CfgVehicles	CUP_B_FV432_Bulldog_GB_D	CUP_FV432_Bulldog_Base	2	FV432 Bulldog L7A2 [Desert]
+CfgVehicles	CUP_B_FV432_Bulldog_GB_D_RWS	CUP_B_FV432_Bulldog_GB_D	2	FV432 Bulldog L111A1 RWS [Desert]
+CfgVehicles	CUP_B_FV432_Bulldog_GB_W	CUP_B_FV432_Bulldog_GB_D	2	FV432 Bulldog L7A2 [Woodland]
+CfgVehicles	CUP_B_FV432_Bulldog_GB_W_RWS	CUP_B_FV432_Bulldog_GB_D_RWS	2	FV432 Bulldog L111A1 RWS [Woodland]
+CfgVehicles	CUP_B_FV432_GB_Ambulance	CUP_B_FV432_Base	2	FV432 Ambulance
+CfgVehicles	CUP_B_FV432_GB_GPMG	CUP_B_FV432_Base	2	FV432 GPMG
+CfgVehicles	CUP_B_FV432_Mortar	CUP_B_FV432_GB_GPMG	2	FV432 Mortar
+CfgVehicles	CUP_B_FV510_GB_D	CUP_B_FV510_GB_W_SLAT	2	FV510 Warrior (Desert)
+CfgVehicles	CUP_B_FV510_GB_D_SLAT	CUP_FV510_Base	2	FV510 Warrior (SLAT - Desert)
+CfgVehicles	CUP_B_FV510_GB_W	CUP_B_FV510_GB_D	2	FV510 Warrior (Woodland)
+CfgVehicles	CUP_B_FV510_GB_W_SLAT	CUP_B_FV510_GB_D_SLAT	2	FV510 Warrior (SLAT - Woodland)
+CfgVehicles	CUP_B_Frigate_ANZAC	CUP_Frigate_Base	2	ANZAC Class Frigate
+CfgVehicles	CUP_B_GR9_AGM_GB	CUP_AV8B_Base	1	Harrier GR.9 (AGM-65)
+CfgVehicles	CUP_B_GR9_CAP_GB	CUP_AV8B_Base	1	Harrier GR.9 (CAP)
+CfgVehicles	CUP_B_GR9_DYN_GB	CUP_GR9_DYN_Base	2	Harrier GR.9
+CfgVehicles	CUP_B_GR9_GBU12_GB	CUP_AV8B_Base	1	Harrier GR.9 (GBU-12)
+CfgVehicles	CUP_B_GR9_Mk82_GB	CUP_AV8B_Base	1	Harrier GR.9 (MK82)
+CfgVehicles	CUP_B_HIL_Boat_Transport_01_F	B_Boat_Transport_01_F	2	
+CfgVehicles	CUP_B_HMMWV_AGS_GPK_ACR	CUP_HMMWV_AGS_GPK_Base	2	HMMWV M1114 AGS
+CfgVehicles	CUP_B_HMMWV_Ambulance_ACR	CUP_HMMWV_Ambulance_Base	1	HMMWV (Ambulance)
+CfgVehicles	CUP_B_HMMWV_Ambulance_NATO_T	CUP_HMMWV_Ambulance_Base	1	HMMWV (Ambulance)
+CfgVehicles	CUP_B_HMMWV_Ambulance_USA	CUP_HMMWV_Ambulance_Base	1	HMMWV (Ambulance)
+CfgVehicles	CUP_B_HMMWV_Ambulance_USMC	CUP_HMMWV_Ambulance_Base	1	HMMWV (Ambulance)
+CfgVehicles	CUP_B_HMMWV_Avenger_NATO_T	CUP_HMMWV_Avenger_Base	1	HMMWV Avenger
+CfgVehicles	CUP_B_HMMWV_Avenger_USA	CUP_HMMWV_Avenger_Base	1	HMMWV Avenger
+CfgVehicles	CUP_B_HMMWV_Avenger_USMC	CUP_HMMWV_Avenger_Base	1	HMMWV Avenger
+CfgVehicles	CUP_B_HMMWV_Crows_M2_NATO_T	CUP_HMMWV_Crows_M2_Base	2	HMMWV CROWS M2
+CfgVehicles	CUP_B_HMMWV_Crows_M2_USA	CUP_HMMWV_Crows_M2_Base	2	HMMWV CROWS M2
+CfgVehicles	CUP_B_HMMWV_Crows_MK19_NATO_T	CUP_HMMWV_Crows_MK19_Base	2	HMMWV CROWS MK19
+CfgVehicles	CUP_B_HMMWV_Crows_MK19_USA	CUP_HMMWV_Crows_MK19_Base	2	HMMWV CROWS MK19
+CfgVehicles	CUP_B_HMMWV_DSHKM_GPK_ACR	CUP_HMMWV_DSHKM_GPK_Base	2	HMMWV M1114 DSHKM
+CfgVehicles	CUP_B_HMMWV_M1114_USMC	CUP_HMMWV_M1114_Base	1	HMMWV (M240)
+CfgVehicles	CUP_B_HMMWV_M2_GPK_ACR	CUP_HMMWV_M2_GPK_Base	2	HMMWV M1151 M2
+CfgVehicles	CUP_B_HMMWV_M2_GPK_NATO_T	CUP_HMMWV_M2_GPK_Base	2	HMMWV M1151 M2
+CfgVehicles	CUP_B_HMMWV_M2_GPK_USA	CUP_HMMWV_M2_GPK_Base	2	HMMWV M1151 M2
+CfgVehicles	CUP_B_HMMWV_M2_NATO_T	CUP_HMMWV_M2_Base	1	HMMWV M2
+CfgVehicles	CUP_B_HMMWV_M2_USA	CUP_HMMWV_M2_Base	1	HMMWV M2
+CfgVehicles	CUP_B_HMMWV_M2_USMC	CUP_HMMWV_M2_Base	1	HMMWV M2
+CfgVehicles	CUP_B_HMMWV_MK19_NATO_T	CUP_HMMWV_MK19_Base	1	HMMWV (MK19)
+CfgVehicles	CUP_B_HMMWV_MK19_USA	CUP_HMMWV_MK19_Base	1	HMMWV (MK19)
+CfgVehicles	CUP_B_HMMWV_MK19_USMC	CUP_HMMWV_MK19_Base	1	HMMWV (MK19)
+CfgVehicles	CUP_B_HMMWV_SOV_M2_NATO_T	CUP_HMMWV_SOV_M2_Base	1	HMMWV SOV (M2)
+CfgVehicles	CUP_B_HMMWV_SOV_M2_USA	CUP_HMMWV_SOV_M2_Base	1	HMMWV SOV (M2)
+CfgVehicles	CUP_B_HMMWV_SOV_NATO_T	CUP_HMMWV_SOV_Base	1	HMMWV SOV (Mk19)
+CfgVehicles	CUP_B_HMMWV_SOV_USA	CUP_HMMWV_SOV_Base	1	HMMWV SOV (Mk19)
+CfgVehicles	CUP_B_HMMWV_TOW_NATO_T	CUP_HMMWV_TOW_Base	1	HMMWV (TOW)
+CfgVehicles	CUP_B_HMMWV_TOW_USA	CUP_HMMWV_TOW_Base	1	HMMWV (TOW)
+CfgVehicles	CUP_B_HMMWV_TOW_USMC	CUP_HMMWV_TOW_Base	1	HMMWV (TOW)
+CfgVehicles	CUP_B_HMMWV_Terminal_NATO_T	CUP_HMMWV_Terminal_Base	1	HMMWV UAV Terminal
+CfgVehicles	CUP_B_HMMWV_Terminal_USA	CUP_HMMWV_Terminal_Base	1	HMMWV UAV Terminal
+CfgVehicles	CUP_B_HMMWV_Transport_NATO_T	CUP_HMMWV_Transport_Base	1	HMMWV (Transport)
+CfgVehicles	CUP_B_HMMWV_Transport_USA	CUP_HMMWV_Transport_Base	1	HMMWV (Transport)
+CfgVehicles	CUP_B_HMMWV_Unarmed_NATO_T	CUP_HMMWV_Unarmed_Base	1	HMMWV (Unarmed)
+CfgVehicles	CUP_B_HMMWV_Unarmed_USA	CUP_HMMWV_Unarmed_Base	1	HMMWV (Unarmed)
+CfgVehicles	CUP_B_HMMWV_Unarmed_USMC	CUP_HMMWV_Unarmed_Base	1	HMMWV (Unarmed)
+CfgVehicles	CUP_B_Hilux_AGS30_BLU_G_F	CUP_Hilux_AGS30_Base	2	Hilux (AGS-30)
+CfgVehicles	CUP_B_Hilux_BMP1_BLU_G_F	CUP_Hilux_BMP1_Base	2	Hilux (BMP-1)
+CfgVehicles	CUP_B_Hilux_DSHKM_BLU_G_F	CUP_Hilux_DSHKM_Base	2	Hilux (DShKM)
+CfgVehicles	CUP_B_Hilux_M2_BLU_G_F	CUP_Hilux_M2_Base	2	Hilux (M2)
+CfgVehicles	CUP_B_Hilux_MLRS_BLU_G_F	CUP_Hilux_MLRS_Base	2	Hilux (MLRS)
+CfgVehicles	CUP_B_Hilux_SPG9_BLU_G_F	CUP_Hilux_SPG9_Base	2	Hilux (SPG-9)
+CfgVehicles	CUP_B_Hilux_UB32_BLU_G_F	CUP_Hilux_UB32_Base	2	Hilux (UB-32)
+CfgVehicles	CUP_B_Hilux_armored_AGS30_BLU_G_F	CUP_Hilux_armored_AGS30_Base	2	Hilux Armored (AGS-30)
+CfgVehicles	CUP_B_Hilux_armored_BMP1_BLU_G_F	CUP_Hilux_armored_BMP1_Base	2	Hilux Armored (BMP-1)
+CfgVehicles	CUP_B_Hilux_armored_BTR60_BLU_G_F	CUP_Hilux_armored_BTR60_Base	2	Hilux Armored (BTR-60)
+CfgVehicles	CUP_B_Hilux_armored_DSHKM_BLU_G_F	CUP_Hilux_armored_DSHKM_Base	2	Hilux Armored (DShKM)
+CfgVehicles	CUP_B_Hilux_armored_M2_BLU_G_F	CUP_Hilux_armored_M2_Base	2	Hilux Armored (M2)
+CfgVehicles	CUP_B_Hilux_armored_MLRS_BLU_G_F	CUP_Hilux_armored_MLRS_Base	2	Hilux Armored (MLRS)
+CfgVehicles	CUP_B_Hilux_armored_SPG9_BLU_G_F	CUP_Hilux_armored_SPG9_Base	2	Hilux Armored (SPG-9)
+CfgVehicles	CUP_B_Hilux_armored_UB32_BLU_G_F	CUP_Hilux_armored_UB32_Base	2	Hilux Armored (UB-32)
+CfgVehicles	CUP_B_Hilux_armored_igla_BLU_G_F	CUP_Hilux_armored_igla_Base	2	Hilux Armored (Igla)
+CfgVehicles	CUP_B_Hilux_armored_metis_BLU_G_F	CUP_Hilux_armored_metis_Base	2	Hilux Armored (Metis)
+CfgVehicles	CUP_B_Hilux_armored_podnos_BLU_G_F	CUP_Hilux_armored_podnos_Base	2	Hilux Armored (Podnos)
+CfgVehicles	CUP_B_Hilux_armored_unarmed_BLU_G_F	CUP_Hilux_armored_unarmed_Base	2	Hilux Full Armor Mode
+CfgVehicles	CUP_B_Hilux_armored_zu23_BLU_G_F	CUP_Hilux_armored_zu23_Base	2	Hilux Armored (ZU-23-2)
+CfgVehicles	CUP_B_Hilux_btr60_BLU_G_F	CUP_Hilux_btr60_Base	2	Hilux (BTR-60)
+CfgVehicles	CUP_B_Hilux_igla_BLU_G_F	CUP_Hilux_igla_Base	2	Hilux (Igla)
+CfgVehicles	CUP_B_Hilux_metis_BLU_G_F	CUP_Hilux_metis_Base	2	Hilux (Metis)
+CfgVehicles	CUP_B_Hilux_podnos_BLU_G_F	CUP_Hilux_podnos_Base	2	Hilux (Podnos)
+CfgVehicles	CUP_B_Hilux_unarmed_BLU_G_F	CUP_Hilux_unarmed_Base	2	Hilux
+CfgVehicles	CUP_B_Hilux_zu23_BLU_G_F	CUP_Hilux_zu23_Base	2	Hilux (ZU-23-2)
+CfgVehicles	CUP_B_JAS39_HIL	Plane_Fighter_04_Base_F	2	A-149 Gryphon
+CfgVehicles	CUP_B_Jackal2_GMG_FIA	CUP_BAF_Jackal2_GMG_W	2	Jackal2 GMG
+CfgVehicles	CUP_B_Jackal2_GMG_GB_D	CUP_BAF_Jackal2_GMG_D	2	Jackal2 GMG Desert
+CfgVehicles	CUP_B_Jackal2_GMG_GB_W	CUP_BAF_Jackal2_GMG_W	2	Jackal2 GMG Woodland
+CfgVehicles	CUP_B_Jackal2_L2A1_FIA	CUP_BAF_Jackal2_L2A1_W	2	Jackal2 L2A1
+CfgVehicles	CUP_B_Jackal2_L2A1_GB_D	CUP_BAF_Jackal2_L2A1_D	2	Jackal2 L2A1 Desert
+CfgVehicles	CUP_B_Jackal2_L2A1_GB_W	CUP_BAF_Jackal2_L2A1_W	2	Jackal2 L2A1 Woodland
+CfgVehicles	CUP_B_Kamaz_CDF	CUP_Kamaz_5350_Base	2	Kamaz 5350
+CfgVehicles	CUP_B_Kamaz_Open_CDF	CUP_Kamaz_5350_Open_Base	2	Kamaz 5350 (Open)
+CfgVehicles	CUP_B_Kamaz_Reammo_CDF	CUP_Kamaz_5350_Reammo_Base	2	Kamaz 5350 (Ammo)
+CfgVehicles	CUP_B_Kamaz_Refuel_CDF	CUP_Kamaz_5350_Refuel_Base	2	Kamaz 5350 (Fuel)
+CfgVehicles	CUP_B_Kamaz_Repair_CDF	CUP_Kamaz_5350_Repair_Base	2	Kamaz 5350 (Repair)
+CfgVehicles	CUP_B_L39_BMB_CZ	CUP_L39_BMB_Base	1	L-39ZA (BMB)
+CfgVehicles	CUP_B_L39_CAP_CZ	CUP_L39_CAP_Base	1	L-39ZA (CAP)
+CfgVehicles	CUP_B_L39_CZ	CUP_L39_DYN_Base	2	L-39ZA (Green)
+CfgVehicles	CUP_B_L39_CZ_GREY	CUP_L39_DYN_Base	2	L-39ZA (Grey)
+CfgVehicles	CUP_B_L39_RKT_CZ	CUP_L39_RKT_Base	1	L-39ZA (RKT)
+CfgVehicles	CUP_B_LAV25M240_USMC	CUP_B_LAV25_USMC	2	LAV-25A1 (M240)
+CfgVehicles	CUP_B_LAV25M240_desert_USMC	CUP_B_LAV25M240_USMC	2	LAV-25A1 (M240) (Desert)
+CfgVehicles	CUP_B_LAV25M240_green	CUP_B_LAV25M240_USMC	2	LAV-25A1 (M240) (Olive)
+CfgVehicles	CUP_B_LAV25_HQ_USMC	CUP_B_LAV25_USMC	2	LAV-C2
+CfgVehicles	CUP_B_LAV25_HQ_desert_USMC	CUP_B_LAV25_HQ_USMC	2	LAV-C2 (Desert)
+CfgVehicles	CUP_B_LAV25_HQ_green	CUP_B_LAV25_HQ_USMC	2	LAV-C2 (Olive)
+CfgVehicles	CUP_B_LAV25_USMC	CUP_LAV25_Base	2	LAV-25A1
+CfgVehicles	CUP_B_LAV25_desert_USMC	CUP_B_LAV25_USMC	2	LAV-25A1 (Desert)
+CfgVehicles	CUP_B_LAV25_green	CUP_B_LAV25_USMC	2	LAV-25A1 (Olive)
+CfgVehicles	CUP_B_LCAC_USMC	CUP_LCAC_Base	1	LCAC
+CfgVehicles	CUP_B_LCU1600_HIL	CUP_LCU1600_Base	2	LCU-1610
+CfgVehicles	CUP_B_LCU1600_USMC	CUP_LCU1600_Base	2	LCU-1610
+CfgVehicles	CUP_B_LHD_WASP_RUNWAY_USMC	CUP_B_LHD_WASP_USMC	2	Wasp-class LHD (Standard - Clear Runway)
+CfgVehicles	CUP_B_LHD_WASP_RUNWAY_USMC_SEA_CONTROL	CUP_B_LHD_WASP_USMC_SEA_CONTROL	2	Wasp-class LHD (Sea Control - Clear Runway)
+CfgVehicles	CUP_B_LHD_WASP_USMC	CUP_B_LHD_WASP_USMC_Empty	2	Wasp-class LHD (Standard)
+CfgVehicles	CUP_B_LHD_WASP_USMC_ASSAULT	CUP_B_LHD_WASP_USMC_Empty	2	Wasp-class LHD (Assault)
+CfgVehicles	CUP_B_LHD_WASP_USMC_Empty	CUP_LHD_BASE	2	Wasp-class LHD (Empty)
+CfgVehicles	CUP_B_LHD_WASP_USMC_SEA_CONTROL	CUP_B_LHD_WASP_USMC_Empty	2	Wasp-class LHD (Sea Control)
+CfgVehicles	CUP_B_LPD_SAN_ANTONIO_USMC_Empty	CUP_LPD_BASE	2	San Antonio-class LPD
+CfgVehicles	CUP_B_LR_Ambulance_CZ_D	CUP_LR_Ambulance_Base	2	Land Rover 110 (Ambulance) Desert
+CfgVehicles	CUP_B_LR_Ambulance_CZ_W	CUP_LR_Ambulance_Base	2	Land Rover 110 (Ambulance) Woodland
+CfgVehicles	CUP_B_LR_Ambulance_GB_D	CUP_LR_Ambulance_Base	2	Land Rover 110 (Ambulance) Desert
+CfgVehicles	CUP_B_LR_Ambulance_GB_W	CUP_LR_Ambulance_Base	2	Land Rover 110 (Ambulance) Woodland
+CfgVehicles	CUP_B_LR_MG_CZ_W	CUP_LR_MG_Base	2	Land Rover 110 (M2) Woodland
+CfgVehicles	CUP_B_LR_MG_GB_D	CUP_LR_RH_MG_Base	2	Land Rover 110 (M2) Desert
+CfgVehicles	CUP_B_LR_MG_GB_W	CUP_LR_RH_MG_Base	2	Land Rover 110 (M2) Woodland
+CfgVehicles	CUP_B_LR_Special_CZ_W	CUP_LR_Special_Base	2	Land Rover 110 (Special) Woodland
+CfgVehicles	CUP_B_LR_Special_Des_CZ_D	CUP_LR_Special_Base	2	Land Rover 110 (Special) Desert
+CfgVehicles	CUP_B_LR_Special_GMG_GB_D	CUP_B_LR_Special_GMG_GB_W	2	Land Rover 110 (GMG Special) Desert
+CfgVehicles	CUP_B_LR_Special_GMG_GB_W	CUP_LR_Special_Base	2	Land Rover 110 (GMG Special) Woodland
+CfgVehicles	CUP_B_LR_Special_M2_GB_D	CUP_B_LR_Special_M2_GB_W	2	Land Rover 110 (M2 Special) Desert
+CfgVehicles	CUP_B_LR_Special_M2_GB_W	CUP_LR_Special_Base	2	Land Rover 110 (M2 Special) Woodland
+CfgVehicles	CUP_B_LR_Transport_CZ_D	CUP_LR_Transport_Base	2	Land Rover 110 (Transport) Desert
+CfgVehicles	CUP_B_LR_Transport_CZ_W	CUP_LR_Transport_Base	2	Land Rover 110 (Transport) Woodland
+CfgVehicles	CUP_B_LR_Transport_GB_D	CUP_LR_RH_Transport_Base	2	Land Rover 110 (Transport) Desert
+CfgVehicles	CUP_B_LR_Transport_GB_W	CUP_LR_RH_Transport_Base	2	Land Rover 110 (Transport) Woodland
+CfgVehicles	CUP_B_Leopard2A6DST_GER	CUP_Leopard2_Base	2	Leopard 2A6
+CfgVehicles	CUP_B_Leopard2A6Green_UA	CUP_Leopard2_ERA_Base	2	Leopard 2A6 (Green Paint)
+CfgVehicles	CUP_B_Leopard2A6_GER	CUP_Leopard2_Base	2	
+CfgVehicles	CUP_B_Leopard2A6_HIL	CUP_Leopard2_Base	2	Leopard 2A6
+CfgVehicles	CUP_B_Leopard2A6_UA	CUP_Leopard2_ERA_Base	2	Leopard 2A6 (Original Paint)
+CfgVehicles	CUP_B_Leopard_1A3DST_GER	CUP_Leopard_1A3_Base	2	Leopard 1A3 (Desert)
+CfgVehicles	CUP_B_Leopard_1A3GRNCROSS_UA	CUP_Leopard_1A3UA_Base	2	Leopard 1 (Green)
+CfgVehicles	CUP_B_Leopard_1A3GRNW_GER	CUP_Leopard_1A3_Base	2	Leopard 1A3 (Green/Snow)
+CfgVehicles	CUP_B_Leopard_1A3GRN_GER	CUP_Leopard_1A3_Base	2	Leopard 1A3 (Green)
+CfgVehicles	CUP_B_Leopard_1A3GRN_UA	CUP_Leopard_1A3UA_Base	2	Leopard 1 (Green/Emblem)
+CfgVehicles	CUP_B_Leopard_1A3SNOW_GER	CUP_Leopard_1A3_Base	2	Leopard 1A3 (Snow Leopard)
+CfgVehicles	CUP_B_Leopard_1A3WDS_GER	CUP_Leopard_1A3_Base	2	Leopard 1A3 (Woodland/Snow)
+CfgVehicles	CUP_B_Leopard_1A3_GER	CUP_Leopard_1A3_Base	2	Leopard 1A3 (Woodland)
+CfgVehicles	CUP_B_M1030	CUP_B_M1030_USMC	1	M1030
+CfgVehicles	CUP_B_M1030_USA	CUP_M1030_Base	2	M1030
+CfgVehicles	CUP_B_M1030_USMC	CUP_M1030_Base	2	M1030
+CfgVehicles	CUP_B_M1126_ICV_M2_Desert	CUP_M1126_ICV_BASE	2	M1126 ICV M2 CROWS
+CfgVehicles	CUP_B_M1126_ICV_M2_Desert_Slat	CUP_B_M1126_ICV_M2_Desert	1	M1126 ICV M2 CROWS
+CfgVehicles	CUP_B_M1126_ICV_M2_Woodland	CUP_B_M1126_ICV_M2_Desert	2	M1126 ICV M2 CROWS
+CfgVehicles	CUP_B_M1126_ICV_M2_Woodland_Slat	CUP_B_M1126_ICV_M2_Woodland	1	M1126 ICV M2 CROWS
+CfgVehicles	CUP_B_M1126_ICV_MK19_Desert	CUP_M1126_ICV_BASE	2	M1126 ICV MK19 CROWS
+CfgVehicles	CUP_B_M1126_ICV_MK19_Desert_Slat	CUP_B_M1126_ICV_MK19_Desert	1	M1126 ICV MK19 CROWS
+CfgVehicles	CUP_B_M1126_ICV_MK19_Woodland	CUP_B_M1126_ICV_MK19_Desert	2	M1126 ICV MK19 CROWS
+CfgVehicles	CUP_B_M1126_ICV_MK19_Woodland_Slat	CUP_B_M1126_ICV_MK19_Woodland	1	M1126 ICV MK19 CROWS
+CfgVehicles	CUP_B_M1128_MGS_Desert	CUP_StrykerBase	2	M1128 MGS
+CfgVehicles	CUP_B_M1128_MGS_Desert_Slat	CUP_B_M1128_MGS_Desert	1	M1128 MGS
+CfgVehicles	CUP_B_M1128_MGS_Woodland	CUP_B_M1128_MGS_Desert	2	M1128 MGS
+CfgVehicles	CUP_B_M1128_MGS_Woodland_Slat	CUP_B_M1128_MGS_Woodland	1	M1128 MGS
+CfgVehicles	CUP_B_M1129_MC_MK19_Desert	CUP_B_M1126_ICV_MK19_Desert	2	M1129 MC MK19 CROWS (Desert)
+CfgVehicles	CUP_B_M1129_MC_MK19_Desert_Slat	CUP_B_M1129_MC_MK19_Desert	1	M1129 MC MK19 CROWS (Desert)
+CfgVehicles	CUP_B_M1129_MC_MK19_Woodland	CUP_B_M1129_MC_MK19_Desert	2	M1129 MC MK19 CROWS (Woodland)
+CfgVehicles	CUP_B_M1129_MC_MK19_Woodland_Slat	CUP_B_M1129_MC_MK19_Woodland	1	M1129 MC MK19 CROWS (Woodland)
+CfgVehicles	CUP_B_M1130_CV_M2_Desert	CUP_B_M1126_ICV_M2_Desert	2	M1130 CV M2 CROWS
+CfgVehicles	CUP_B_M1130_CV_M2_Desert_Slat	CUP_B_M1130_CV_M2_Desert	1	M1130 CV M2 CROWS
+CfgVehicles	CUP_B_M1130_CV_M2_Woodland	CUP_B_M1130_CV_M2_Desert	2	M1130 CV M2 CROWS
+CfgVehicles	CUP_B_M1130_CV_M2_Woodland_Slat	CUP_B_M1130_CV_M2_Woodland	1	M1130 CV M2 CROWS
+CfgVehicles	CUP_B_M1133_MEV_Desert	CUP_M1126_ICV_BASE	2	M1133 MEV
+CfgVehicles	CUP_B_M1133_MEV_Desert_Slat	CUP_B_M1133_MEV_Desert	1	M1133 MEV
+CfgVehicles	CUP_B_M1133_MEV_Woodland	CUP_B_M1133_MEV_Desert	2	M1133 MEV
+CfgVehicles	CUP_B_M1133_MEV_Woodland_Slat	CUP_B_M1133_MEV_Woodland	1	M1133 MEV
+CfgVehicles	CUP_B_M1135_ATGMV_Desert	CUP_StrykerBase	2	M1135 ATGMV
+CfgVehicles	CUP_B_M1135_ATGMV_Desert_Slat	CUP_B_M1135_ATGMV_Desert	1	M1135 ATGMV
+CfgVehicles	CUP_B_M1135_ATGMV_Woodland	CUP_B_M1135_ATGMV_Desert	2	M1135 ATGMV
+CfgVehicles	CUP_B_M1135_ATGMV_Woodland_Slat	CUP_B_M1135_ATGMV_Woodland	1	M1135 ATGMV
+CfgVehicles	CUP_B_M113A1_HQ_USA	CUP_M113A1_HQ_Base	2	M113A1 HQ
+CfgVehicles	CUP_B_M113A1_HQ_desert_USA	CUP_M113A1_HQ_Base	2	M113A1 HQ
+CfgVehicles	CUP_B_M113A1_HQ_olive_USA	CUP_M113A1_HQ_Base	2	M113A1 HQ
+CfgVehicles	CUP_B_M113A1_Med_USA	CUP_M113A1_Med_Base	2	M113A1 MEV
+CfgVehicles	CUP_B_M113A1_Med_desert_USA	CUP_M113A1_Med_Base	2	M113A1 MEV
+CfgVehicles	CUP_B_M113A1_Med_olive_USA	CUP_M113A1_Med_Base	2	M113A1 MEV
+CfgVehicles	CUP_B_M113A1_USA	CUP_M113A1_Base	2	M113A1
+CfgVehicles	CUP_B_M113A1_desert_USA	CUP_M113A1_Base	2	M113A1
+CfgVehicles	CUP_B_M113A1_olive_USA	CUP_M113A1_Base	2	M113A1
+CfgVehicles	CUP_B_M113A3_GER	CUP_M113A3_Base	2	M113A3
+CfgVehicles	CUP_B_M113A3_HQ_GER	CUP_M113A3_HQ_Base	2	M113A3 HQ
+CfgVehicles	CUP_B_M113A3_HQ_USA	CUP_M113A3_HQ_Base	2	M113A3 HQ
+CfgVehicles	CUP_B_M113A3_HQ_desert_USA	CUP_M113A3_HQ_Base	2	M113A3 HQ
+CfgVehicles	CUP_B_M113A3_HQ_olive_USA	CUP_M113A3_HQ_Base	2	M113A3 HQ
+CfgVehicles	CUP_B_M113A3_Med_GER	CUP_M113A3_Med_Base	2	M113A3 MEV
+CfgVehicles	CUP_B_M113A3_Med_USA	CUP_M113A3_Med_Base	2	M113A3 MEV
+CfgVehicles	CUP_B_M113A3_Med_desert_USA	CUP_M113A3_Med_Base	2	M113A3 MEV
+CfgVehicles	CUP_B_M113A3_Med_olive_USA	CUP_M113A3_Med_Base	2	M113A3 MEV
+CfgVehicles	CUP_B_M113A3_Reammo_GER	CUP_M113A3_Reammo_Base	2	M113A3 (Ammo)
+CfgVehicles	CUP_B_M113A3_Reammo_USA	CUP_M113A3_Reammo_Base	2	M113A3 (Ammo)
+CfgVehicles	CUP_B_M113A3_Reammo_desert_USA	CUP_M113A3_Reammo_Base	2	M113A3 (Ammo)
+CfgVehicles	CUP_B_M113A3_Reammo_olive_USA	CUP_M113A3_Reammo_Base	2	M113A3 (Ammo)
+CfgVehicles	CUP_B_M113A3_Repair_GER	CUP_M113A3_Repair_Base	2	M113A3 (Repair)
+CfgVehicles	CUP_B_M113A3_Repair_USA	CUP_M113A3_Repair_Base	2	M113A3 (Repair)
+CfgVehicles	CUP_B_M113A3_Repair_desert_USA	CUP_M113A3_Repair_Base	2	M113A3 (Repair)
+CfgVehicles	CUP_B_M113A3_Repair_olive_USA	CUP_M113A3_Repair_Base	2	M113A3 (Repair)
+CfgVehicles	CUP_B_M113A3_USA	CUP_M113A3_Base	2	M113A3
+CfgVehicles	CUP_B_M113A3_desert_USA	CUP_M113A3_Base	2	M113A3
+CfgVehicles	CUP_B_M113A3_olive_USA	CUP_M113A3_Base	2	M113A3
+CfgVehicles	CUP_B_M113_Med_USA	CUP_M113_Med_Base	1	M113A3 Ambulance
+CfgVehicles	CUP_B_M113_USA	CUP_M113_Base	1	
+CfgVehicles	CUP_B_M113_desert_USA	CUP_M113_Base	1	M113A3 (Desert)
+CfgVehicles	CUP_B_M1151_DSRT_USMC	CUP_M1151_Unarmed_BASE	2	M1151 (Unarmed)
+CfgVehicles	CUP_B_M1151_Deploy_DSRT_USMC	CUP_M1151_Deploy_BASE	2	M1151 (M2) Deployment
+CfgVehicles	CUP_B_M1151_Deploy_NATO_T	CUP_M1151_Deploy_BASE	2	M1151 (M2) Deployment
+CfgVehicles	CUP_B_M1151_Deploy_USA	CUP_M1151_Deploy_BASE	2	M1151 (M2) Deployment
+CfgVehicles	CUP_B_M1151_Deploy_USMC	CUP_M1151_Deploy_BASE	2	M1151 (M2) Deployment
+CfgVehicles	CUP_B_M1151_Deploy_WDL_USA	CUP_M1151_Deploy_BASE	2	M1151 (M2) Deployment
+CfgVehicles	CUP_B_M1151_M2_DSRT_USMC	CUP_M1151_M2_BASE	2	M1151 (M2)
+CfgVehicles	CUP_B_M1151_M2_NATO_T	CUP_M1151_M2_BASE	2	M1151 (M2)
+CfgVehicles	CUP_B_M1151_M2_USA	CUP_M1151_M2_BASE	2	M1151 (M2)
+CfgVehicles	CUP_B_M1151_M2_USMC	CUP_M1151_M2_BASE	2	M1151 (M2)
+CfgVehicles	CUP_B_M1151_M2_WDL_USA	CUP_M1151_M2_BASE	2	M1151 (M2)
+CfgVehicles	CUP_B_M1151_Mk19_DSRT_USMC	CUP_M1151_Mk19_BASE	2	M1151 (Mk. 19)
+CfgVehicles	CUP_B_M1151_Mk19_NATO_T	CUP_M1151_Mk19_BASE	2	M1151 (Mk. 19)
+CfgVehicles	CUP_B_M1151_Mk19_USA	CUP_M1151_Mk19_BASE	2	M1151 (Mk. 19)
+CfgVehicles	CUP_B_M1151_Mk19_USMC	CUP_M1151_Mk19_BASE	2	M1151 (Mk. 19)
+CfgVehicles	CUP_B_M1151_Mk19_WDL_USA	CUP_M1151_Mk19_BASE	2	M1151 (Mk. 19)
+CfgVehicles	CUP_B_M1151_NATO_T	CUP_M1151_Unarmed_BASE	2	M1151 (Unarmed)
+CfgVehicles	CUP_B_M1151_USA	CUP_M1151_Unarmed_BASE	2	M1151 (Unarmed)
+CfgVehicles	CUP_B_M1151_USMC	CUP_M1151_Unarmed_BASE	2	M1151 (Unarmed)
+CfgVehicles	CUP_B_M1151_WDL_USA	CUP_M1151_Unarmed_BASE	2	M1151 (Unarmed)
+CfgVehicles	CUP_B_M1152_DSRT_USMC	CUP_M1152_BASE	2	M1152 ECV
+CfgVehicles	CUP_B_M1152_NATO_T	CUP_M1152_BASE	2	M1152 ECV
+CfgVehicles	CUP_B_M1152_USA	CUP_M1152_BASE	2	M1152 ECV
+CfgVehicles	CUP_B_M1152_USMC	CUP_M1152_BASE	2	M1152 ECV
+CfgVehicles	CUP_B_M1152_WDL_USA	CUP_M1152_BASE	2	M1152 ECV
+CfgVehicles	CUP_B_M1165_GMV_DSRT_USMC	CUP_M1165_GMV_BASE	2	M1165 GMV (M134)
+CfgVehicles	CUP_B_M1165_GMV_NATO_T	CUP_M1165_GMV_BASE	2	M1165 GMV (M134)
+CfgVehicles	CUP_B_M1165_GMV_USA	CUP_M1165_GMV_BASE	2	M1165 GMV (M134)
+CfgVehicles	CUP_B_M1165_GMV_USMC	CUP_M1165_GMV_BASE	2	M1165 GMV (M134)
+CfgVehicles	CUP_B_M1165_GMV_WDL_USA	CUP_M1165_GMV_BASE	2	M1165 GMV (M134)
+CfgVehicles	CUP_B_M1167_DSRT_USMC	CUP_M1167_BASE	2	M1167 (TOW-2)
+CfgVehicles	CUP_B_M1167_NATO_T	CUP_M1167_BASE	2	M1167 (TOW-2)
+CfgVehicles	CUP_B_M1167_USA	CUP_M1167_BASE	2	M1167 (TOW-2)
+CfgVehicles	CUP_B_M1167_USMC	CUP_M1167_BASE	2	M1167 (TOW-2)
+CfgVehicles	CUP_B_M1167_WDL_USA	CUP_M1167_BASE	2	M1167 (TOW-2)
+CfgVehicles	CUP_B_M151_HIL	CUP_M151_Unarmed_Base	2	M151A2
+CfgVehicles	CUP_B_M151_M2_HIL	CUP_M151_M2_Base	2	M151A2 (M2)
+CfgVehicles	CUP_B_M163_USA	CUP_M163_Base	1	M163A1 VADS
+CfgVehicles	CUP_B_M163_Vulcan_USA	CUP_M163New_Base	2	M163A1 VADS
+CfgVehicles	CUP_B_M1A1EP_TUSK_OD_USMC	CUP_M1Abrams_M1A1FEP_F_TUSK_Base	2	M1A1FEP (Full TUSK)
+CfgVehicles	CUP_B_M1A1EP_TUSK_Woodland_USMC	CUP_M1Abrams_M1A1FEP_F_TUSK_Base	2	M1A1FEP (Full TUSK)
+CfgVehicles	CUP_B_M1A1FEP_Desert_USMC	CUP_M1Abrams_M1A1FEP_Base	2	M1A1FEP
+CfgVehicles	CUP_B_M1A1FEP_OD_USMC	CUP_M1Abrams_M1A1FEP_Base	2	M1A1FEP
+CfgVehicles	CUP_B_M1A1FEP_TUSK_Desert_USMC	CUP_M1Abrams_M1A1FEP_F_TUSK_Base	2	M1A1FEP (Full TUSK)
+CfgVehicles	CUP_B_M1A1FEP_Woodland_USMC	CUP_M1Abrams_M1A1FEP_Base	2	M1A1FEP
+CfgVehicles	CUP_B_M1A1SA_Desert_TUSK_US_Army	CUP_M1Abrams_M1A1SA_TUSK_Base	2	M1A1SA (TUSK)
+CfgVehicles	CUP_B_M1A1SA_Desert_US_Army	CUP_M1Abramcs_M1A1SA_Base	2	M1A1SA
+CfgVehicles	CUP_B_M1A1SA_OD_US_Army	CUP_M1Abramcs_M1A1SA_Base	2	M1A1SA
+CfgVehicles	CUP_B_M1A1SA_TUSK_OD_US_Army	CUP_M1Abrams_M1A1SA_TUSK_Base	2	M1A1SA (TUSK)
+CfgVehicles	CUP_B_M1A1SA_TUSK_Woodland_US_Army	CUP_M1Abrams_M1A1SA_TUSK_Base	2	M1A1SA (TUSK)
+CfgVehicles	CUP_B_M1A1SA_Woodland_US_Army	CUP_M1Abramcs_M1A1SA_Base	2	M1A1SA
+CfgVehicles	CUP_B_M1A1_AFU	CUP_M1Abramcs_M1A1SA_Base	2	M1A1SA
+CfgVehicles	CUP_B_M1A1_DES_USMC	CUP_M1_Abrams_base	1	M1A1 Abrams (Desert)
+CfgVehicles	CUP_B_M1A1_DES_US_Army	CUP_M1_Abrams_base	1	M1A1 Abrams (Desert)
+CfgVehicles	CUP_B_M1A1_NATO_T	CUP_M1_Abrams_base	1	M1A1 Abrams
+CfgVehicles	CUP_B_M1A1_TUSK_AFU	CUP_M1Abrams_M1A1SA_TUSK_Base	2	M1A1SA (TUSK)
+CfgVehicles	CUP_B_M1A1_Woodland_USMC	CUP_M1_Abrams_base	1	M1A1 Abrams (Woodland)
+CfgVehicles	CUP_B_M1A1_Woodland_US_Army	CUP_M1_Abrams_base	1	M1A1 Abrams (Woodland)
+CfgVehicles	CUP_B_M1A2C_Desert_US_Army	CUP_M1A2Abrams_Base	2	M1A2SEPv3
+CfgVehicles	CUP_B_M1A2C_LDF	CUP_M1A2Abrams_Base	2	
+CfgVehicles	CUP_B_M1A2C_NATO	CUP_M1A2Abrams_Base	2	
+CfgVehicles	CUP_B_M1A2C_NATO_T	CUP_M1A2Abrams_Base	2	
+CfgVehicles	CUP_B_M1A2C_OD_US_Army	CUP_M1A2Abrams_Base	2	M1A2SEPv3
+CfgVehicles	CUP_B_M1A2C_TUSK_Desert_US_Army	CUP_M1A2Abrams_TUSK_Base	2	M1A2SEPv3 (TUSK)
+CfgVehicles	CUP_B_M1A2C_TUSK_II_Desert_US_Army	CUP_M1A2Abrams_TUSK_II_Base	2	M1A2SEPv3 (TUSK II)
+CfgVehicles	CUP_B_M1A2C_TUSK_II_LDF	CUP_M1A2Abrams_TUSK_II_Base	2	M1A2SEPv3 (TUSK II)
+CfgVehicles	CUP_B_M1A2C_TUSK_II_NATO	CUP_M1A2Abrams_TUSK_II_Base	2	M1A2SEPv3 (TUSK II)
+CfgVehicles	CUP_B_M1A2C_TUSK_II_NATO_T	CUP_M1A2Abrams_TUSK_II_Base	2	M1A2SEPv3 (TUSK II)
+CfgVehicles	CUP_B_M1A2C_TUSK_II_OD_US_Army	CUP_M1A2Abrams_TUSK_II_Base	2	M1A2SEPv3 (TUSK II)
+CfgVehicles	CUP_B_M1A2C_TUSK_II_Woodland_US_Army	CUP_M1A2Abrams_TUSK_II_Base	2	M1A2SEPv3 (TUSK II)
+CfgVehicles	CUP_B_M1A2C_TUSK_LDF	CUP_M1A2Abrams_TUSK_Base	2	M1A2SEPv3 (TUSK)
+CfgVehicles	CUP_B_M1A2C_TUSK_NATO	CUP_M1A2Abrams_TUSK_Base	2	M1A2SEPv3 (TUSK)
+CfgVehicles	CUP_B_M1A2C_TUSK_NATO_T	CUP_M1A2Abrams_TUSK_Base	2	M1A2SEPv3 (TUSK)
+CfgVehicles	CUP_B_M1A2C_TUSK_OD_US_Army	CUP_M1A2Abrams_TUSK_Base	2	M1A2SEPv3 (TUSK)
+CfgVehicles	CUP_B_M1A2C_TUSK_Woodland_US_Army	CUP_M1A2Abrams_TUSK_Base	2	M1A2SEPv3 (TUSK)
+CfgVehicles	CUP_B_M1A2C_Woodland_US_Army	CUP_M1A2Abrams_Base	2	M1A2SEPv3
+CfgVehicles	CUP_B_M1A2SEP_Desert_US_Army	CUP_M1Abrams_M1A2SEP_Base	2	M1A2SEPv1
+CfgVehicles	CUP_B_M1A2SEP_NATO	CUP_M1Abrams_M1A2SEP_Base	2	M1A2SEPv1
+CfgVehicles	CUP_B_M1A2SEP_NATO_T	CUP_M1Abrams_M1A2SEP_Base	2	M1A2SEPv1
+CfgVehicles	CUP_B_M1A2SEP_OD_US_Army	CUP_M1Abrams_M1A2SEP_Base	2	M1A2SEPv1
+CfgVehicles	CUP_B_M1A2SEP_RACS	CUP_M1Abrams_M1A2SEP_Base	2	MBT P.H. Orlando
+CfgVehicles	CUP_B_M1A2SEP_TUSK_Desert_US_Army	CUP_M1Abrams_M1A2SEP_TUSK_Base	2	M1A2SEPv1 (TUSK)
+CfgVehicles	CUP_B_M1A2SEP_TUSK_II_Desert_US_Army	CUP_M1Abrams_A2_TUSK_II_Base	2	M1A2SEPv1 (TUSK II)
+CfgVehicles	CUP_B_M1A2SEP_TUSK_II_NATO	CUP_M1Abrams_A2_TUSK_II_Base	2	M1A2SEPv1 (TUSK II)
+CfgVehicles	CUP_B_M1A2SEP_TUSK_II_NATO_T	CUP_M1Abrams_A2_TUSK_II_Base	2	M1A2SEPv1 (TUSK II)
+CfgVehicles	CUP_B_M1A2SEP_TUSK_II_OD_US_Army	CUP_M1Abrams_A2_TUSK_II_Base	2	M1A2SEPv1 (TUSK II)
+CfgVehicles	CUP_B_M1A2SEP_TUSK_II_Woodland_US_Army	CUP_M1Abrams_A2_TUSK_II_Base	2	M1A2SEPv1 (TUSK II)
+CfgVehicles	CUP_B_M1A2SEP_TUSK_NATO	CUP_M1Abrams_M1A2SEP_TUSK_Base	2	M1A2SEPv1 (TUSK)
+CfgVehicles	CUP_B_M1A2SEP_TUSK_NATO_T	CUP_M1Abrams_M1A2SEP_TUSK_Base	2	M1A2SEPv1 (TUSK)
+CfgVehicles	CUP_B_M1A2SEP_TUSK_OD_US_Army	CUP_M1Abrams_M1A2SEP_TUSK_Base	2	M1A2SEPv1 (TUSK)
+CfgVehicles	CUP_B_M1A2SEP_TUSK_RACS	CUP_M1Abrams_M1A2SEP_TUSK_Base	2	MBT P.H. Orlando (TUSK)
+CfgVehicles	CUP_B_M1A2SEP_TUSK_Woodland_US_Army	CUP_M1Abrams_M1A2SEP_TUSK_Base	2	M1A2SEPv1 (TUSK)
+CfgVehicles	CUP_B_M1A2SEP_Woodland_US_Army	CUP_M1Abrams_M1A2SEP_Base	2	M1A2SEPv1
+CfgVehicles	CUP_B_M1A2_TUSK_MG_DES_USMC	CUP_M1A2_TUSK_base	1	M1A2 Abrams TUSK (Desert)
+CfgVehicles	CUP_B_M1A2_TUSK_MG_DES_US_Army	CUP_M1A2_TUSK_base	1	M1A2 Abrams TUSK (Desert)
+CfgVehicles	CUP_B_M1A2_TUSK_MG_USMC	CUP_M1A2_TUSK_base	1	M1A2 Abrams TUSK (Woodland)
+CfgVehicles	CUP_B_M1A2_TUSK_MG_US_Army	CUP_M1A2_TUSK_base	1	M1A2 Abrams TUSK (Woodland)
+CfgVehicles	CUP_B_M1A_TUSK_NATO_T	CUP_M1A2_TUSK_base	1	M1A2 Abrams TUSK
+CfgVehicles	CUP_B_M270_DPICM_BAF_DES	CUP_M270_DPICM_Base	2	M270 MLRS (DPICM)
+CfgVehicles	CUP_B_M270_DPICM_BAF_WOOD	CUP_M270_DPICM_Base	2	M270 MLRS (DPICM)
+CfgVehicles	CUP_B_M270_DPICM_HIL	CUP_M270_DPICM_Base	2	M270 MLRS (DPICM)
+CfgVehicles	CUP_B_M270_DPICM_USA	CUP_M270_DPICM_Base	2	M270 MLRS (DPICM)
+CfgVehicles	CUP_B_M270_DPICM_USMC	CUP_M270_DPICM_Base	2	M270 MLRS (DPICM)
+CfgVehicles	CUP_B_M270_HE_BAF_DES	CUP_M270_HE_Base	2	
+CfgVehicles	CUP_B_M270_HE_BAF_WOOD	CUP_M270_HE_Base	2	
+CfgVehicles	CUP_B_M270_HE_HIL	CUP_M270_HE_Base	2	
+CfgVehicles	CUP_B_M270_HE_USA	CUP_M270_HE_Base	2	
+CfgVehicles	CUP_B_M270_HE_USMC	CUP_M270_HE_Base	2	
+CfgVehicles	CUP_B_M2A3Bradley_AFU	CUP_B_M2A3Bradley_USA_W	2	M2A3 ERA Bradley IFV
+CfgVehicles	CUP_B_M2A3Bradley_NATO_T	CUP_B_M2A3Bradley_USA_D	2	M2A3 ERA Bradley IFV
+CfgVehicles	CUP_B_M2A3Bradley_USA_D	CUP_B_M2Bradley_USA_D	2	M2A3 ERA Bradley IFV
+CfgVehicles	CUP_B_M2A3Bradley_USA_W	CUP_B_M2A3Bradley_USA_D	2	M2A3 ERA Bradley IFV
+CfgVehicles	CUP_B_M2Bradley_AFU	CUP_B_M2Bradley_USA_W	2	M2A2 Bradley
+CfgVehicles	CUP_B_M2Bradley_NATO_T	CUP_B_M2Bradley_USA_D	2	M2A2 Bradley
+CfgVehicles	CUP_B_M2Bradley_USA_D	CUP_M2Bradley_Base	2	M2A2 Bradley IFV
+CfgVehicles	CUP_B_M2Bradley_USA_W	CUP_B_M2Bradley_USA_D	2	M2A2 Bradley IFV
+CfgVehicles	CUP_B_M3A3BradleyCFV_USA_D	CUP_B_M2A3Bradley_USA_D	2	M3A3 ERA Bradley CFV
+CfgVehicles	CUP_B_M3A3BradleyCFV_USA_W	CUP_B_M3A3BradleyCFV_USA_D	2	M3A3 ERA Bradley CFV
+CfgVehicles	CUP_B_M3BradleyCFV_USA_D	CUP_B_M2Bradley_USA_D	2	M3A2 Bradley CFV
+CfgVehicles	CUP_B_M3BradleyCFV_USA_W	CUP_B_M3BradleyCFV_USA_D	2	M3A2 Bradley CFV
+CfgVehicles	CUP_B_M60A3_TTS_USMC	CUP_M60A3_TTS_Base	2	M60A3 TTS
+CfgVehicles	CUP_B_M60A3_USMC	CUP_M60A3_Base	2	
+CfgVehicles	CUP_B_M6LineBacker_AFU	CUP_B_M6LineBacker_USA_W	2	M6 Linebacker
+CfgVehicles	CUP_B_M6LineBacker_NATO_T	CUP_B_M6LineBacker_USA_D	2	M6 Linebacker
+CfgVehicles	CUP_B_M6LineBacker_USA_D	CUP_B_M2Bradley_USA_D	2	M6 Linebacker (Desert)
+CfgVehicles	CUP_B_M6LineBacker_USA_W	CUP_B_M6LineBacker_USA_D	2	M6 Linebacker (Woodland)
+CfgVehicles	CUP_B_M7Bradley_USA_D	CUP_B_M2Bradley_USA_D	2	M7 Bradley
+CfgVehicles	CUP_B_M7Bradley_USA_W	CUP_B_M2Bradley_USA_D	2	M7 Bradley
+CfgVehicles	CUP_B_MCV80_GB_D	CUP_B_MCV80_GB_D_SLAT	2	MCV-80 Warrior (Desert)
+CfgVehicles	CUP_B_MCV80_GB_D_SLAT	CUP_MCV80_Base	2	MCV-80 Warrior (SLAT - Desert)
+CfgVehicles	CUP_B_MCV80_GB_W	CUP_B_MCV80_GB_D	2	MCV-80 Warrior (Woodland)
+CfgVehicles	CUP_B_MCV80_GB_W_SLAT	CUP_B_MCV80_GB_D_SLAT	2	MCV-80 Warrior (SLAT - Woodland)
+CfgVehicles	CUP_B_MH47E_GB	CUP_B_MH47E_USA	2	Chinook HC-6
+CfgVehicles	CUP_B_MH47E_USA	CUP_MH47E_base	2	MH-47E
+CfgVehicles	CUP_B_MH60L_DAP_2x_AT_US	CUP_MH60L_Dap_2x_AT_Base	1	UH-60L DAP (ESSS2x/AT)
+CfgVehicles	CUP_B_MH60L_DAP_2x_AT_USN	CUP_MH60L_Dap_2x_AT_Base	1	MH-60S Knighthawk (ESSS2x/AT)
+CfgVehicles	CUP_B_MH60L_DAP_2x_Escort_US	CUP_MH60L_DAP_2x_Escort_Base	1	UH-60L DAP (ESSS2x/Escort)
+CfgVehicles	CUP_B_MH60L_DAP_2x_Escort_USN	CUP_MH60L_Dap_2x_Escort_Base	1	MH-60S Knighthawk (ESSS2x/Escort)
+CfgVehicles	CUP_B_MH60L_DAP_2x_Multi_US	CUP_MH60L_DAP_2x_Multi_Base	1	UH-60L DAP (ESSS2x/Multirole)
+CfgVehicles	CUP_B_MH60L_DAP_2x_Multi_USN	CUP_MH60L_Dap_2x_Multi_Base	1	MH-60S Knighthawk (ESSS2x/Multi-role)
+CfgVehicles	CUP_B_MH60L_DAP_2x_US	CUP_MH60L_Dap_2x_Dynamic_Base	2	MH-60L DAP (2 Stores)
+CfgVehicles	CUP_B_MH60L_DAP_2x_USN	CUP_UH60S_Dap_2x_Dynamic_Base	2	MH-60S Knighthawk (ESSS x2)
+CfgVehicles	CUP_B_MH60L_DAP_4x_AT_US	CUP_MH60L_Dap_4x_AT_Base	1	UH-60L DAP (ESSS4x/AT)
+CfgVehicles	CUP_B_MH60L_DAP_4x_AT_USN	CUP_MH60L_Dap_4x_AT_Base	1	MH-60S Knighthawk (ESSS4x/AT)
+CfgVehicles	CUP_B_MH60L_DAP_4x_Escort_US	CUP_MH60L_Dap_4x_Escort_Base	1	UH-60L DAP (ESSS4x/Escort)
+CfgVehicles	CUP_B_MH60L_DAP_4x_Escort_USN	CUP_MH60L_Dap_4x_Escort_Base	1	MH-60S Knighthawk (ESSS4x/Escort)
+CfgVehicles	CUP_B_MH60L_DAP_4x_Multi_US	CUP_MH60L_Dap_4x_Multi_Base	1	UH-60L DAP (ESSS4x/Multirole)
+CfgVehicles	CUP_B_MH60L_DAP_4x_Multi_USN	CUP_MH60L_Dap_4x_Multi_Base	1	MH-60S Knighthawk (ESSS4x/Multi-role)
+CfgVehicles	CUP_B_MH60L_DAP_4x_US	CUP_MH60L_Dap_4x_Dynamic_Base	2	MH-60L DAP (4 Stores)
+CfgVehicles	CUP_B_MH60L_DAP_4x_USN	CUP_UH60S_Dap_4x_Dynamic_Base	2	MH-60S Knighthawk (ESSS x4)
+CfgVehicles	CUP_B_MH60S_FFV_USMC	CUP_MH60S_FFV_Base	1	MH-60S Seahawk (FFV)
+CfgVehicles	CUP_B_MH60S_USMC	CUP_MH60S_Base	2	
+CfgVehicles	CUP_B_MH6J_OBS_USA	CUP_MH6_TRANSPORT	2	MH-6J Recon
+CfgVehicles	CUP_B_MH6J_USA	CUP_MH6_TRANSPORT	2	MH-6J Little Bird
+CfgVehicles	CUP_B_MH6M_OBS_USA	CUP_MH6_TRANSPORT	2	MH-6M Recon
+CfgVehicles	CUP_B_MH6M_USA	CUP_MH6_TRANSPORT	2	MH-6M MELB
+CfgVehicles	CUP_B_MI6A_CDF	CUP_MI6A_Base	2	
+CfgVehicles	CUP_B_MI6T_CDF	CUP_MI6T_Base	2	Mi-6T Hook
+CfgVehicles	CUP_B_MK10_GB	CUP_MK10_Base	2	LCU Mk.10
+CfgVehicles	CUP_B_MTLB_pk_AFU	CUP_MTLB_Base	2	MT-LB LV
+CfgVehicles	CUP_B_MTLB_pk_CDF	CUP_MTLB_Base	2	MT-LB LV
+CfgVehicles	CUP_B_MTLB_pk_FIA	CUP_MTLB_Base	2	MT-LB LV
+CfgVehicles	CUP_B_MTLB_pk_Winter_CDF	CUP_B_MTLB_pk_CDF	2	MT-LB LV (Winter)
+CfgVehicles	CUP_B_MTVR_Ammo_BAF_DES	CUP_MTVR_Reammo_Base	2	MTVR (Ammo)
+CfgVehicles	CUP_B_MTVR_Ammo_BAF_WOOD	CUP_MTVR_Reammo_Base	2	MTVR (Ammo)
+CfgVehicles	CUP_B_MTVR_Ammo_HIL	CUP_MTVR_Reammo_Base	2	MTVR (Ammo)
+CfgVehicles	CUP_B_MTVR_Ammo_USA	CUP_MTVR_Reammo_Base	2	MTVR (Ammo)
+CfgVehicles	CUP_B_MTVR_Ammo_USMC	CUP_MTVR_Reammo_Base	2	MTVR (Ammo)
+CfgVehicles	CUP_B_MTVR_BAF_DES	CUP_MTVR_Base	2	
+CfgVehicles	CUP_B_MTVR_BAF_WOOD	CUP_MTVR_Base	2	
+CfgVehicles	CUP_B_MTVR_HIL	CUP_MTVR_Base	2	
+CfgVehicles	CUP_B_MTVR_Refuel_BAF_DES	CUP_MTVR_Refuel_Base	2	MTVR (Refuel)
+CfgVehicles	CUP_B_MTVR_Refuel_BAF_WOOD	CUP_MTVR_Refuel_Base	2	MTVR (Refuel)
+CfgVehicles	CUP_B_MTVR_Refuel_HIL	CUP_MTVR_Refuel_Base	2	MTVR (Refuel)
+CfgVehicles	CUP_B_MTVR_Refuel_USA	CUP_MTVR_Refuel_Base	2	MTVR (Refuel)
+CfgVehicles	CUP_B_MTVR_Refuel_USMC	CUP_MTVR_Refuel_Base	2	MTVR (Refuel)
+CfgVehicles	CUP_B_MTVR_Repair_BAF_DES	CUP_MTVR_Repair_Base	2	MTVR (Repair)
+CfgVehicles	CUP_B_MTVR_Repair_BAF_WOOD	CUP_MTVR_Repair_Base	2	MTVR (Repair)
+CfgVehicles	CUP_B_MTVR_Repair_HIL	CUP_MTVR_Repair_Base	2	MTVR (Repair)
+CfgVehicles	CUP_B_MTVR_Repair_USA	CUP_MTVR_Repair_Base	2	MTVR (Repair)
+CfgVehicles	CUP_B_MTVR_Repair_USMC	CUP_MTVR_Repair_Base	2	MTVR (Repair)
+CfgVehicles	CUP_B_MTVR_USA	CUP_MTVR_Base	2	
+CfgVehicles	CUP_B_MTVR_USMC	CUP_MTVR_Base	2	
+CfgVehicles	CUP_B_MV22_USMC	Plane_Base_F	2	MV-22B Osprey
+CfgVehicles	CUP_B_MV22_USMC_GUN	CUP_B_MV22_USMC	0	MV-22B Osprey (Door Guns)
+CfgVehicles	CUP_B_MV22_USMC_RAMPGUN	CUP_B_MV22_USMC	2	MV-22B Osprey (Ramp Gun)
+CfgVehicles	CUP_B_MV22_VIV_USMC	CUP_B_MV22_USMC	2	MV-22B Osprey (VIV)
+CfgVehicles	CUP_B_Mastiff_GMG_GB_D	CUP_Mastiff_Base	2	Mastiff PPV GMG Desert
+CfgVehicles	CUP_B_Mastiff_GMG_GB_W	CUP_Mastiff_Base	2	Mastiff PPV GMG Woodland
+CfgVehicles	CUP_B_Mastiff_HMG_GB_D	CUP_Mastiff_Base	2	Mastiff PPV HMG Desert
+CfgVehicles	CUP_B_Mastiff_HMG_GB_W	CUP_Mastiff_Base	2	Mastiff PPV HMG Woodland
+CfgVehicles	CUP_B_Mastiff_LMG_GB_D	CUP_Mastiff_Base	2	Mastiff PPV LMG Desert
+CfgVehicles	CUP_B_Mastiff_LMG_GB_W	CUP_mastiff_Base	2	Mastiff PPV LMG Woodland
+CfgVehicles	CUP_B_Merlin_HC3A_Armed_GB	CUP_Merlin_HC3A_Armed_Base	2	Merlin HC3A (Armed)
+CfgVehicles	CUP_B_Merlin_HC3A_GB	CUP_Merlin_HC3A_Base	2	Merlin HC3A
+CfgVehicles	CUP_B_Merlin_HC3A_GB_Armed	CUP_B_Merlin_HC3A_Armed_GB	1	Merlin HC3A (Armed)
+CfgVehicles	CUP_B_Merlin_HC3_Armed_GB	CUP_Merlin_HC3_Armed_Base	2	Merlin HC3 (Armed)
+CfgVehicles	CUP_B_Merlin_HC3_GB	CUP_Merlin_HC3_Base	2	Merlin HC3
+CfgVehicles	CUP_B_Merlin_HC3_GB_Armed	CUP_B_Merlin_HC3_Armed_GB	1	Merlin HC3 (Armed)
+CfgVehicles	CUP_B_Merlin_HC3_VIV_GB	CUP_Merlin_HC3_VIV_Base	2	Merlin HC3 (VIV)
+CfgVehicles	CUP_B_Merlin_HC4_GB	CUP_Merlin_HM2_Base	2	Merlin HM2
+CfgVehicles	CUP_B_Merlin_HM2_GB	CUP_Merlin_HM2_Base	1	Merlin HM2
+CfgVehicles	CUP_B_Mi171Sh_ACR	CUP_Mi171Sh_Base	2	Mi-171Sh (Rockets)
+CfgVehicles	CUP_B_Mi171Sh_AFU	CUP_Mi171Sh_Base	2	Mi-171Sh (Rockets)
+CfgVehicles	CUP_B_Mi171Sh_CDF	CUP_Mi171Sh_Base	2	Mi-171Sh (Rockets)
+CfgVehicles	CUP_B_Mi171Sh_Unarmed_ACR	CUP_Mi171Sh_Unarmed_Base	2	Mi-171Sh
+CfgVehicles	CUP_B_Mi17_AFU	CUP_Mi8_Base	2	Mi-8MT
+CfgVehicles	CUP_B_Mi17_CDF	CUP_Mi8_Base	2	Mi-8MT
+CfgVehicles	CUP_B_Mi17_VIV_AFU	CUP_Mi8_VIV_Base	2	Mi-8MT (VIV)
+CfgVehicles	CUP_B_Mi17_VIV_CDF	CUP_Mi8_VIV_Base	2	Mi-8MT (VIV)
+CfgVehicles	CUP_B_Mi17_medevac_AFU	CUP_Mi8_medevac_base	2	Mi-8MT Medevac
+CfgVehicles	CUP_B_Mi17_medevac_CDF	CUP_Mi8_medevac_base	2	Mi-8MT Medevac
+CfgVehicles	CUP_B_Mi24_D_AFU	CUP_Mi24_D_Base	1	Mi-24D
+CfgVehicles	CUP_B_Mi24_D_CDF	CUP_Mi24_D_Base	1	Mi-24D
+CfgVehicles	CUP_B_Mi24_D_Dynamic_AFU	CUP_Mi24_D_Dynamic_Base	2	Mi-24D
+CfgVehicles	CUP_B_Mi24_D_Dynamic_CDF	CUP_Mi24_D_Dynamic_Base	2	Mi-24D
+CfgVehicles	CUP_B_Mi24_D_MEV_AFU	CUP_Mi24_D_MEV_Base	1	Mi-24D MEV
+CfgVehicles	CUP_B_Mi24_D_MEV_CDF	CUP_Mi24_D_MEV_Base	1	Mi-24D MEV
+CfgVehicles	CUP_B_Mi24_D_MEV_Dynamic_AFU	CUP_Mi24_D_MEV_Dynamic_Base	2	Mi-24D MEV
+CfgVehicles	CUP_B_Mi24_D_MEV_Dynamic_CDF	CUP_Mi24_D_MEV_Dynamic_Base	2	Mi-24D MEV
+CfgVehicles	CUP_B_Mi35_CZ	CUP_Mi35_Base	1	Mi-35
+CfgVehicles	CUP_B_Mi35_CZ_Dark	CUP_B_Mi35_CZ	1	Mi-35 (Dark)
+CfgVehicles	CUP_B_Mi35_CZ_Des	CUP_B_Mi35_CZ	1	Mi-35 (Desert)
+CfgVehicles	CUP_B_Mi35_CZ_Ram	CUP_B_Mi35_CZ	1	Mi-35 (Ram)
+CfgVehicles	CUP_B_Mi35_CZ_Tiger	CUP_B_Mi35_CZ	1	Mi-35 (Tiger)
+CfgVehicles	CUP_B_Mi35_Dynamic_CZ	CUP_Mi35_Dynamic_Base	2	Mi-35
+CfgVehicles	CUP_B_Mi35_Dynamic_CZ_Dark	CUP_B_Mi35_Dynamic_CZ	2	Mi-35 (Dark)
+CfgVehicles	CUP_B_Mi35_Dynamic_CZ_Des	CUP_B_Mi35_Dynamic_CZ	2	Mi-35 (Desert)
+CfgVehicles	CUP_B_Mi35_Dynamic_CZ_Ram	CUP_B_Mi35_Dynamic_CZ	2	Mi-35 (Ram)
+CfgVehicles	CUP_B_Mi35_Dynamic_CZ_Tiger	CUP_B_Mi35_Dynamic_CZ	2	Mi-35 (Tiger)
+CfgVehicles	CUP_B_P8Poseidon_RAAF	CUP_Ambient_B737_Base	2	Boeing P-8 Poseidon (Ambient)
+CfgVehicles	CUP_B_P8Poseidon_USN	CUP_Ambient_B737_Base	2	Boeing P-8 Poseidon (Ambient)
+CfgVehicles	CUP_B_Pchela1T_CDF	CUP_Pchela1T_Base	2	Pchela-1T
+CfgVehicles	CUP_B_RG31E_M2_OD_USA	CUP_RG31E_M2	2	RG-31 Mk5E M2
+CfgVehicles	CUP_B_RG31E_M2_OD_USMC	CUP_RG31E_M2	2	RG-31 Mk5E M2
+CfgVehicles	CUP_B_RG31E_M2_USA	CUP_RG31E_M2	2	RG-31 Mk5E M2
+CfgVehicles	CUP_B_RG31E_M2_USMC	CUP_RG31E_M2	2	RG-31 Mk5E M2
+CfgVehicles	CUP_B_RG31_M2_GC_USA	CUP_RG31_M2_GC	2	RG-31 Nyala M2 GC
+CfgVehicles	CUP_B_RG31_M2_GC_USMC	CUP_RG31_M2_GC	2	RG-31 Nyala M2 GC
+CfgVehicles	CUP_B_RG31_M2_OD_GC_USA	CUP_RG31_M2_GC	2	RG-31 Nyala M2 GC
+CfgVehicles	CUP_B_RG31_M2_OD_GC_USMC	CUP_RG31_M2_GC	2	RG-31 Nyala M2 GC
+CfgVehicles	CUP_B_RG31_M2_OD_USA	CUP_RG31_M2	2	RG-31 Nyala M2
+CfgVehicles	CUP_B_RG31_M2_OD_USMC	CUP_RG31_M2	2	RG-31 Nyala M2
+CfgVehicles	CUP_B_RG31_M2_USA	CUP_RG31_M2	2	RG-31 Nyala M2
+CfgVehicles	CUP_B_RG31_M2_USMC	CUP_RG31_M2	2	RG-31 Nyala M2
+CfgVehicles	CUP_B_RG31_Mk19_OD_USA	CUP_RG31_Mk19	2	RG-31 Mk.19
+CfgVehicles	CUP_B_RG31_Mk19_OD_USMC	CUP_RG31_Mk19	2	RG-31 Mk.19
+CfgVehicles	CUP_B_RG31_Mk19_USA	CUP_RG31_Mk19	2	RG-31 Mk.19
+CfgVehicles	CUP_B_RG31_Mk19_USMC	CUP_RG31_Mk19	2	RG-31 Mk.19
+CfgVehicles	CUP_B_RHIB2Turret_HIL	CUP_RHIB2Turret_Base	2	RHIB (Mk19)
+CfgVehicles	CUP_B_RHIB2Turret_USMC	CUP_RHIB2Turret_Base	2	RHIB (Mk19)
+CfgVehicles	CUP_B_RHIB_HIL	CUP_RHIB_Base	2	RHIB
+CfgVehicles	CUP_B_RHIB_USMC	CUP_RHIB_Base	2	RHIB
+CfgVehicles	CUP_B_RM70_Base	CUP_BM21_Base	1	RM-70
+CfgVehicles	CUP_B_RM70_CZ	CUP_B_RM70_Base	2	RM-70
+CfgVehicles	CUP_B_Ridgback_GMG_GB_D	CUP_Ridgback_Base	2	Ridgeback PPV GMG Desert
+CfgVehicles	CUP_B_Ridgback_GMG_GB_W	CUP_Ridgback_Base	2	Ridgeback PPV GMG Woodland
+CfgVehicles	CUP_B_Ridgback_HMG_GB_D	CUP_Ridgback_Base	2	Ridgeback PPV HMG Desert
+CfgVehicles	CUP_B_Ridgback_HMG_GB_W	CUP_Ridgback_Base	2	Ridgeback PPV HMG Woodland
+CfgVehicles	CUP_B_Ridgback_LMG_GB_D	CUP_Ridgback_Base	2	Ridgeback PPV LMG Desert
+CfgVehicles	CUP_B_Ridgback_LMG_GB_W	CUP_Ridgback_Base	2	Ridgeback PPV LMG Woodland
+CfgVehicles	CUP_B_S1203_Ambulance_CDF	CUP_S1203_Ambulance_Base	2	Škoda S1203 (Ambulance)
+CfgVehicles	CUP_B_S1203_Ambulance_CR	CUP_S1203_Ambulance_Base	2	Škoda S1203 (Ambulance)
+CfgVehicles	CUP_B_SA330_Puma_HC1_BAF	CUP_SA330_Base	2	SA-330 Puma HC1
+CfgVehicles	CUP_B_SA330_Puma_HC2_BAF	CUP_B_SA330_Puma_HC1_BAF	2	SA-330 Puma HC2
+CfgVehicles	CUP_B_SU34_AGM_CDF	CUP_SU34_AGM_Base	1	Su-34 (AGM)
+CfgVehicles	CUP_B_SU34_CDF	CUP_SU34_Dynamic_Base	2	Su-34
+CfgVehicles	CUP_B_SU34_LGB_CDF	CUP_SU34_LGB_Base	1	Su-34 (LGB)
+CfgVehicles	CUP_B_Seafox_USMC	CUP_Seafox_Base	2	Seafox (Target)
+CfgVehicles	CUP_B_Seafox_USV_USMC	CUP_B_Seafox_USMC	2	Seafox (USV)
+CfgVehicles	CUP_B_Su25_CDF	CUP_Su25_base	1	Su-25 Frogfoot
+CfgVehicles	CUP_B_Su25_Dyn_CDF	CUP_Su25_Dyn_Base	2	Su-25 Frogfoot
+CfgVehicles	CUP_B_T72_CDF	CUP_T72_Base	2	
+CfgVehicles	CUP_B_T72_CZ	CUP_T72_ACR_Base	2	T-72M4CZ
+CfgVehicles	CUP_B_T810_Armed_CZ_DES	CUP_T810_Armed_Base	2	Tatra T810 (MG/Covered)
+CfgVehicles	CUP_B_T810_Armed_CZ_WDL	CUP_T810_Armed_Base	2	Tatra T810 (MG/Covered)
+CfgVehicles	CUP_B_T810_Reammo_CZ_DES	CUP_T810_Reammo_Base	2	Tatra T810 (Ammo)
+CfgVehicles	CUP_B_T810_Reammo_CZ_WDL	CUP_T810_Reammo_Base	2	Tatra T810 (Ammo)
+CfgVehicles	CUP_B_T810_Refuel_CZ_DES	CUP_T810_Refuel_Base	2	Tatra T810 (Fuel)
+CfgVehicles	CUP_B_T810_Refuel_CZ_WDL	CUP_T810_Refuel_Base	2	Tatra T810 (Fuel)
+CfgVehicles	CUP_B_T810_Repair_CZ_DES	CUP_T810_Repair_Base	2	Tatra T810 (Repair)
+CfgVehicles	CUP_B_T810_Repair_CZ_WDL	CUP_T810_Repair_Base	2	Tatra T810 (Repair)
+CfgVehicles	CUP_B_T810_Unarmed_CZ_DES	CUP_T810_Unarmed_Base	2	Tatra T810 (Covered)
+CfgVehicles	CUP_B_T810_Unarmed_CZ_WDL	CUP_T810_Unarmed_Base	2	Tatra T810 (Covered)
+CfgVehicles	CUP_B_Tigr_233011_AFU	CUP_Tigr_233011_Base	2	GAZ-233011 Tigr (Camo)
+CfgVehicles	CUP_B_Tigr_233011_CDF	CUP_Tigr_233011_Base	2	GAZ-233011 Tigr
+CfgVehicles	CUP_B_Tigr_233011_GREEN_AFU	CUP_Tigr_233011_Base	2	GAZ-233011 Tigr (Green)
+CfgVehicles	CUP_B_Tigr_233014_AFU	CUP_Tigr_233014_u_Base	2	GAZ-233014 Tigr STS (Camo)
+CfgVehicles	CUP_B_Tigr_233014_CDF	CUP_Tigr_233014_u_Base	2	GAZ-233014 Tigr STS
+CfgVehicles	CUP_B_Tigr_233014_GREEN_AFU	CUP_Tigr_233014_u_Base	2	GAZ-233014 Tigr STS (Green)
+CfgVehicles	CUP_B_Tigr_233014_PK_AFU	CUP_Tigr_233014_PK_Base	2	GAZ-233014 Tigr STS (Camo/PK)
+CfgVehicles	CUP_B_Tigr_233014_PK_CDF	CUP_Tigr_233014_PK_Base	2	GAZ-233014 Tigr STS (PK)
+CfgVehicles	CUP_B_Tigr_233014_PK_GREEN_AFU	CUP_Tigr_233014_PK_Base	2	GAZ-233014 Tigr STS (Green/PK)
+CfgVehicles	CUP_B_Tigr_M_233114_AFU	CUP_Tigr_233114_u_Base	2	GAZ-233114 Tigr-M (Camo)
+CfgVehicles	CUP_B_Tigr_M_233114_GREEN_AFU	CUP_Tigr_233114_u_Base	2	GAZ-233114 Tigr-M (Green)
+CfgVehicles	CUP_B_Tigr_M_233114_KORD_AFU	CUP_Tigr_233114_KORD_Base	2	GAZ-233114 Tigr-M (KORD/Camo)
+CfgVehicles	CUP_B_Tigr_M_233114_KORD_GREEN_AFU	CUP_Tigr_233114_KORD_Base	2	GAZ-233114 Tigr-M (Green/KORD)
+CfgVehicles	CUP_B_Tigr_M_233114_PK_AFU	CUP_Tigr_233114_PK_Base	2	GAZ-233114 Tigr-M (PK/Camo)
+CfgVehicles	CUP_B_Tigr_M_233114_PK_GREEN_AFU	CUP_Tigr_233114_PK_Base	2	GAZ-233114 Tigr-M (Green/PK)
+CfgVehicles	CUP_B_TowingTractor_CZ	CUP_TowingTractor_Base	2	Towing Tractor
+CfgVehicles	CUP_B_TowingTractor_GB	CUP_TowingTractor_Base	2	Towing Tractor
+CfgVehicles	CUP_B_TowingTractor_NATO	CUP_TowingTractor_Base	2	Towing Tractor
+CfgVehicles	CUP_B_TowingTractor_USA	CUP_TowingTractor_Base	2	Towing Tractor
+CfgVehicles	CUP_B_TowingTractor_USMC	CUP_TowingTractor_Base	2	Towing Tractor
+CfgVehicles	CUP_B_Tractor_CDF	CUP_Tractor_Base	2	Towing Tractor
+CfgVehicles	CUP_B_Type072_Rack_Left	CUP_BoatRack_Base	2	Type 072A Boat Davit (Left)
+CfgVehicles	CUP_B_Type072_Rack_Right	CUP_BoatRack_Base	2	Type 072A Boat Davit (Right)
+CfgVehicles	CUP_B_Type072_Turret	CUP_Type072_Turret_Base	2	Type 072A Turret
+CfgVehicles	CUP_B_UAZ_AA_AFU	CUP_UAZ_AA_Base	2	UAZ-469 (AA)
+CfgVehicles	CUP_B_UAZ_AA_CDF	CUP_UAZ_AA_Base	2	UAZ-469 (AA)
+CfgVehicles	CUP_B_UAZ_AGS30_ACR	CUP_UAZ_AGS30_Base	2	UAZ-469 (AGS-30)
+CfgVehicles	CUP_B_UAZ_AGS30_AFU	CUP_UAZ_AGS30_Base	2	UAZ-469 (AGS-30)
+CfgVehicles	CUP_B_UAZ_AGS30_CDF	CUP_UAZ_AGS30_Base	2	UAZ-469 (AGS-30)
+CfgVehicles	CUP_B_UAZ_AMB_AFU	CUP_UAZ_Amb_Base	2	UAZ-469 (Medevac)
+CfgVehicles	CUP_B_UAZ_METIS_ACR	CUP_UAZ_METIS_Base	2	UAZ-469 (Metis-M)
+CfgVehicles	CUP_B_UAZ_METIS_AFU	CUP_UAZ_METIS_Base	2	UAZ-469 (Metis-M)
+CfgVehicles	CUP_B_UAZ_METIS_CDF	CUP_UAZ_METIS_Base	2	UAZ-469 (Metis-M)
+CfgVehicles	CUP_B_UAZ_MG_ACR	CUP_UAZ_MG_Base	2	UAZ-469 (DShKM)
+CfgVehicles	CUP_B_UAZ_MG_AFU	CUP_UAZ_MG_Base	2	UAZ-469 (DShKM)
+CfgVehicles	CUP_B_UAZ_MG_CDF	CUP_UAZ_MG_Base	2	UAZ-469 (DShKM)
+CfgVehicles	CUP_B_UAZ_Open_ACR	CUP_UAZ_Open_Base	2	UAZ-469 (Open)
+CfgVehicles	CUP_B_UAZ_Open_AFU	CUP_UAZ_Open_Base	2	UAZ-469 (Open)
+CfgVehicles	CUP_B_UAZ_Open_CDF	CUP_UAZ_Open_Base	2	UAZ-469 (Open)
+CfgVehicles	CUP_B_UAZ_SPG9_ACR	CUP_UAZ_SPG9_Base	2	UAZ-469 (SPG-9)
+CfgVehicles	CUP_B_UAZ_SPG9_AFU	CUP_UAZ_SPG9_Base	2	UAZ-469 (SPG-9)
+CfgVehicles	CUP_B_UAZ_SPG9_CDF	CUP_UAZ_SPG9_Base	2	UAZ-469 (SPG-9)
+CfgVehicles	CUP_B_UAZ_Unarmed_ACR	CUP_UAZ_Unarmed_Base	2	
+CfgVehicles	CUP_B_UAZ_Unarmed_AFU	CUP_UAZ_Unarmed_Base	2	
+CfgVehicles	CUP_B_UAZ_Unarmed_CDF	CUP_UAZ_Unarmed_Base	2	
+CfgVehicles	CUP_B_UH1D_GER_KSK	CUP_UH1H_base	2	UH-1D
+CfgVehicles	CUP_B_UH1D_GER_KSK_Des	CUP_UH1H_base	2	UH-1D (Desert)
+CfgVehicles	CUP_B_UH1D_armed_GER_KSK	CUP_UH1H_armed_base	2	UH-1D (Armed)
+CfgVehicles	CUP_B_UH1D_armed_GER_KSK_Des	CUP_UH1H_armed_base	2	UH-1D (Armed/Desert)
+CfgVehicles	CUP_B_UH1D_gunship_GER_KSK	CUP_UH1H_gunship_base	2	UH-1D (Gunship)
+CfgVehicles	CUP_B_UH1D_gunship_GER_KSK_Des	CUP_UH1H_gunship_base	2	UH-1D (Gunship/Desert)
+CfgVehicles	CUP_B_UH1D_slick_GER_KSK	CUP_UH1H_slick_base	2	UH-1D (Slick)
+CfgVehicles	CUP_B_UH1D_slick_GER_KSK_Des	CUP_UH1H_slick_base	2	UH-1D (Slick/Desert)
+CfgVehicles	CUP_B_UH1Y_Base	Helicopter_Base_H	0	UH-1Y Venom
+CfgVehicles	CUP_B_UH1Y_GUNSHIP_USMC	CUP_B_UH1Y_Base	1	UH-1Y Venom (Gunship)
+CfgVehicles	CUP_B_UH1Y_Gunship_Dynamic_USMC	CUP_B_UH1Y_GUNSHIP_USMC	2	UH-1Y Venom (Gunship)
+CfgVehicles	CUP_B_UH1Y_Gunship_F	CUP_B_UH1Y_GUNSHIP_USMC	1	UH-1Y Venom (Gunship)
+CfgVehicles	CUP_B_UH1Y_MEV_F	CUP_B_UH1Y_MEV_USMC	1	UH-1Y Venom (MEDVAC)
+CfgVehicles	CUP_B_UH1Y_MEV_USMC	CUP_B_UH1Y_UNA_USMC	2	UH-1Y Venom (MEDVAC)
+CfgVehicles	CUP_B_UH1Y_UNA_F	CUP_B_UH1Y_UNA_USMC	1	UH-1Y Venom (Transport)
+CfgVehicles	CUP_B_UH1Y_UNA_USMC	CUP_B_UH1Y_Base	2	UH-1Y Venom (Transport)
+CfgVehicles	CUP_B_UH1Y_Wreck	HelicopterWreck	1	
+CfgVehicles	CUP_B_UH1Y_Wreck_Gunship	HelicopterWreck	1	
+CfgVehicles	CUP_B_UH60L_FFV_US	CUP_UH60L_FFV_Base	1	UH-60L (FFV)
+CfgVehicles	CUP_B_UH60L_US	CUP_UH60L_Base	1	UH-60L
+CfgVehicles	CUP_B_UH60L_Unarmed_FFV_MEV_US	CUP_UH60L_Unarmed_FFV_Base	1	UH-60L MEDVAC (Unarmed/FFV)
+CfgVehicles	CUP_B_UH60L_Unarmed_FFV_US	CUP_UH60L_Unarmed_FFV_Base	1	UH-60L (Unarmed/FFV)
+CfgVehicles	CUP_B_UH60L_Unarmed_US	CUP_UH60L_Unarmed_Base	1	UH-60L (Unarmed)
+CfgVehicles	CUP_B_UH60M_FFV_US	CUP_UH60_FFV_Base	2	UH-60M (FFV)
+CfgVehicles	CUP_B_UH60M_US	CUP_UH60_Base	2	
+CfgVehicles	CUP_B_UH60M_Unarmed_FFV_MEV_US	CUP_UH60_Unarmed_FFV_Base	2	UH-60M MEDVAC (Unarmed/FFV)
+CfgVehicles	CUP_B_UH60M_Unarmed_FFV_US	CUP_UH60_Unarmed_FFV_Base	2	UH-60M (Unarmed/FFV)
+CfgVehicles	CUP_B_UH60M_Unarmed_US	CUP_UH60_Unarmed_Base	2	UH-60M (Unarmed)
+CfgVehicles	CUP_B_UH60S_USN	CUP_Uh60S_Base	2	MH-60S Seahawk (M3M)
+CfgVehicles	CUP_B_USMC_DYN_MQ9	CUP_MQ9_Dyn_Base	2	MQ-9 Reaper
+CfgVehicles	CUP_B_USMC_MQ9	CUP_MQ9_Base	1	MQ-9 Reaper
+CfgVehicles	CUP_B_Ural_AFU	CUP_Ural_Base	2	
+CfgVehicles	CUP_B_Ural_CDF	CUP_Ural_Base	2	
+CfgVehicles	CUP_B_Ural_Empty_AFU	CUP_Ural_Empty_Base	2	Ural (Empty)
+CfgVehicles	CUP_B_Ural_Empty_CDF	CUP_Ural_Empty_Base	2	Ural (Empty)
+CfgVehicles	CUP_B_Ural_Open_AFU	CUP_Ural_Open_Base	2	Ural (Open)
+CfgVehicles	CUP_B_Ural_Open_CDF	CUP_Ural_Open_Base	2	Ural (Open)
+CfgVehicles	CUP_B_Ural_Reammo_AFU	CUP_Ural_Reammo_Base	2	Ural (Ammo)
+CfgVehicles	CUP_B_Ural_Reammo_CDF	CUP_Ural_Reammo_Base	2	Ural (Ammo)
+CfgVehicles	CUP_B_Ural_Refuel_AFU	CUP_Ural_Refuel_Base	2	Ural (Refuel)
+CfgVehicles	CUP_B_Ural_Refuel_CDF	CUP_Ural_Refuel_Base	2	Ural (Refuel)
+CfgVehicles	CUP_B_Ural_Repair_AFU	CUP_Ural_Repair_Base	2	Ural (Repair)
+CfgVehicles	CUP_B_Ural_Repair_CDF	CUP_Ural_Repair_Base	2	Ural (Repair)
+CfgVehicles	CUP_B_Ural_ZU23_AFU	CUP_Ural_ZU23_Base	2	Ural (ZU-23)
+CfgVehicles	CUP_B_Ural_ZU23_CDF	CUP_Ural_ZU23_Base	2	Ural (ZU-23)
+CfgVehicles	CUP_B_Wildcat_Cannon_Armed_Digital_AAF	CUP_I_Wildcat_Cannon_Armed_Digital_AAF	1	AW159 Wildcat (Digital, Cannon)
+CfgVehicles	CUP_B_Wildcat_Cannon_Armed_Green_AAF	CUP_I_Wildcat_Cannon_Armed_Green_AAF	1	AW159 Wildcat (Green, Cannon)
+CfgVehicles	CUP_B_Wildcat_Hellfire_Armed_Digital_AAF	CUP_I_Wildcat_Hellfire_Armed_Digital_AAF	1	AW159 Wildcat (Digital, Hellfire)
+CfgVehicles	CUP_B_Wildcat_Hellfire_Armed_Green_AAF	CUP_I_Wildcat_Hellfire_Armed_Green_AAF	1	AW159 Wildcat (Green, Hellfire)
+CfgVehicles	CUP_B_Wildcat_Unarmed_Digital_AAF	CUP_I_Wildcat_Unarmed_Digital_AAF	1	AW159 Wildcat (Digital, Unarmed)
+CfgVehicles	CUP_B_Wildcat_Unarmed_Green_AAF	CUP_I_Wildcat_Unarmed_Green_AAF	1	AW159 Wildcat (Green, Unarmed)
+CfgVehicles	CUP_B_Wildcat_Unarmed_RN_Blackcat	CUP_B_AW159_Unarmed_RN_Blackcat	1	AW159 Wildcat (Black Cat, Unarmed)
+CfgVehicles	CUP_B_Wildcat_Unarmed_RN_Grey	CUP_B_AW159_Unarmed_RN_Grey	1	AW159 Wildcat (Grey, Unarmed)
+CfgVehicles	CUP_B_Wolfhound_GMG_GB_D	CUP_Wolfhound_Base	2	Wolfhound TSV GMG Desert
+CfgVehicles	CUP_B_Wolfhound_GMG_GB_W	CUP_Wolfhound_Base	2	Wolfhound TSV GMG Woodland
+CfgVehicles	CUP_B_Wolfhound_HMG_GB_D	CUP_Wolfhound_Base	2	Wolfhound TSV HMG Desert
+CfgVehicles	CUP_B_Wolfhound_HMG_GB_W	CUP_Wolfhound_Base	2	Wolfhound TSV HMG Woodland
+CfgVehicles	CUP_B_Wolfhound_LMG_GB_D	CUP_wolfhound_Base	2	Wolfhound TSV LMG Desert
+CfgVehicles	CUP_B_Wolfhound_LMG_GB_W	CUP_wolfhound_Base	2	Wolfhound TSV LMG Woodland
+CfgVehicles	CUP_B_ZSU23_Afghan_CDF	CUP_ZSU23_Afghan_Base	2	ZSU-23-4 Afghanski
+CfgVehicles	CUP_B_ZSU23_CDF	CUP_ZSU23_Base	2	
+CfgVehicles	CUP_B_ZUBR_CDF	CUP_ZUBR_Base	2	Zubr-Class LCAC
+CfgVehicles	CUP_B_Zodiac_USMC	Rubber_duck_base_F	2	Zodiac
+CfgVehicles	CUP_B_nM1025_M240_DF_NATO	CUP_nM1025_M240_DF_Base	2	M1025 (M240, fording equipment)
+CfgVehicles	CUP_B_nM1025_M240_DF_NATO_T	CUP_nM1025_M240_DF_Base	2	M1025 (M240, fording equipment)
+CfgVehicles	CUP_B_nM1025_M240_DF_USA_DES	CUP_nM1025_M240_DF_Base	2	M1025 (M240, fording equipment)
+CfgVehicles	CUP_B_nM1025_M240_DF_USA_WDL	CUP_nM1025_M240_DF_Base	2	M1025 (M240, fording equipment)
+CfgVehicles	CUP_B_nM1025_M240_DF_USMC_DES	CUP_nM1025_M240_DF_Base	2	M1025 (M240, fording equipment)
+CfgVehicles	CUP_B_nM1025_M240_DF_USMC_WDL	CUP_nM1025_M240_DF_Base	2	M1025 (M240, fording equipment)
+CfgVehicles	CUP_B_nM1025_M240_NATO	CUP_nM1025_M240_Base	2	M1025 (M240)
+CfgVehicles	CUP_B_nM1025_M240_NATO_T	CUP_nM1025_M240_Base	2	M1025 (M240)
+CfgVehicles	CUP_B_nM1025_M240_USA_DES	CUP_nM1025_M240_Base	2	M1025 (M240)
+CfgVehicles	CUP_B_nM1025_M240_USA_WDL	CUP_nM1025_M240_Base	2	M1025 (M240)
+CfgVehicles	CUP_B_nM1025_M240_USMC_DES	CUP_nM1025_M240_Base	2	M1025 (M240)
+CfgVehicles	CUP_B_nM1025_M240_USMC_WDL	CUP_nM1025_M240_Base	2	M1025 (M240)
+CfgVehicles	CUP_B_nM1025_M2_DF_NATO	CUP_nM1025_M2_DF_Base	2	M1025 (M2, fording equipment)
+CfgVehicles	CUP_B_nM1025_M2_DF_NATO_T	CUP_nM1025_M2_DF_Base	2	M1025 (M2, fording equipment)
+CfgVehicles	CUP_B_nM1025_M2_DF_USA_DES	CUP_nM1025_M2_DF_Base	2	M1025 (M2, fording equipment)
+CfgVehicles	CUP_B_nM1025_M2_DF_USA_WDL	CUP_nM1025_M2_DF_Base	2	M1025 (M2, fording equipment)
+CfgVehicles	CUP_B_nM1025_M2_DF_USMC_DES	CUP_nM1025_M2_DF_Base	2	M1025 (M2, fording equipment)
+CfgVehicles	CUP_B_nM1025_M2_DF_USMC_WDL	CUP_nM1025_M2_DF_Base	2	M1025 (M2, fording equipment)
+CfgVehicles	CUP_B_nM1025_M2_NATO	CUP_nM1025_M2_Base	2	M1025 (M2)
+CfgVehicles	CUP_B_nM1025_M2_NATO_T	CUP_nM1025_M2_Base	2	M1025 (M2)
+CfgVehicles	CUP_B_nM1025_M2_USA_DES	CUP_nM1025_M2_Base	2	M1025 (M2)
+CfgVehicles	CUP_B_nM1025_M2_USA_WDL	CUP_nM1025_M2_Base	2	M1025 (M2)
+CfgVehicles	CUP_B_nM1025_M2_USMC_DES	CUP_nM1025_M2_Base	2	M1025 (M2)
+CfgVehicles	CUP_B_nM1025_M2_USMC_WDL	CUP_nM1025_M2_Base	2	M1025 (M2)
+CfgVehicles	CUP_B_nM1025_Mk19_DF_NATO	CUP_nM1025_Mk19_DF_Base	2	M1025 (Mk19, fording equipment)
+CfgVehicles	CUP_B_nM1025_Mk19_DF_NATO_T	CUP_nM1025_Mk19_DF_Base	2	M1025 (Mk19, fording equipment)
+CfgVehicles	CUP_B_nM1025_Mk19_DF_USA_DES	CUP_nM1025_Mk19_DF_Base	2	M1025 (Mk19, fording equipment)
+CfgVehicles	CUP_B_nM1025_Mk19_DF_USA_WDL	CUP_nM1025_Mk19_DF_Base	2	M1025 (Mk19, fording equipment)
+CfgVehicles	CUP_B_nM1025_Mk19_DF_USMC_DES	CUP_nM1025_Mk19_DF_Base	2	M1025 (Mk19, fording equipment)
+CfgVehicles	CUP_B_nM1025_Mk19_DF_USMC_WDL	CUP_nM1025_Mk19_DF_Base	2	M1025 (Mk19, fording equipment)
+CfgVehicles	CUP_B_nM1025_Mk19_NATO	CUP_nM1025_Mk19_Base	2	M1025 (Mk19)
+CfgVehicles	CUP_B_nM1025_Mk19_NATO_T	CUP_nM1025_Mk19_Base	2	M1025 (Mk19)
+CfgVehicles	CUP_B_nM1025_Mk19_USA_DES	CUP_nM1025_Mk19_Base	2	M1025 (Mk19)
+CfgVehicles	CUP_B_nM1025_Mk19_USA_WDL	CUP_nM1025_Mk19_Base	2	M1025 (Mk19)
+CfgVehicles	CUP_B_nM1025_Mk19_USMC_DES	CUP_nM1025_Mk19_Base	2	M1025 (Mk19)
+CfgVehicles	CUP_B_nM1025_Mk19_USMC_WDL	CUP_nM1025_Mk19_Base	2	M1025 (Mk19)
+CfgVehicles	CUP_B_nM1025_SOV_M2_ION	CUP_nM1025_SOV_M2_Base	2	M1025 RECON SOV (M2)
+CfgVehicles	CUP_B_nM1025_SOV_M2_ION_WIN	CUP_nM1025_SOV_M2_Base	2	M1025 RECON SOV (M2)
+CfgVehicles	CUP_B_nM1025_SOV_M2_NATO	CUP_nM1025_SOV_M2_Base	2	M1025 RECON SOV (M2)
+CfgVehicles	CUP_B_nM1025_SOV_M2_NATO_T	CUP_nM1025_SOV_M2_Base	2	M1025 RECON SOV (M2)
+CfgVehicles	CUP_B_nM1025_SOV_M2_USA_DES	CUP_nM1025_SOV_M2_Base	2	M1025 RECON SOV (M2)
+CfgVehicles	CUP_B_nM1025_SOV_M2_USA_WDL	CUP_nM1025_SOV_M2_Base	2	M1025 RECON SOV (M2)
+CfgVehicles	CUP_B_nM1025_SOV_M2_USMC_DES	CUP_nM1025_SOV_M2_Base	2	M1025 RECON SOV (M2)
+CfgVehicles	CUP_B_nM1025_SOV_M2_USMC_WDL	CUP_nM1025_SOV_M2_Base	2	M1025 RECON SOV (M2)
+CfgVehicles	CUP_B_nM1025_SOV_Mk19_ION	CUP_nM1025_SOV_Mk19_Base	2	M1025 RECON SOV (Mk19)
+CfgVehicles	CUP_B_nM1025_SOV_Mk19_ION_WIN	CUP_nM1025_SOV_Mk19_Base	2	M1025 RECON SOV (Mk19)
+CfgVehicles	CUP_B_nM1025_SOV_Mk19_NATO	CUP_nM1025_SOV_Mk19_Base	2	M1025 RECON SOV (Mk19)
+CfgVehicles	CUP_B_nM1025_SOV_Mk19_NATO_T	CUP_nM1025_SOV_Mk19_Base	2	M1025 RECON SOV (Mk19)
+CfgVehicles	CUP_B_nM1025_SOV_Mk19_USA_DES	CUP_nM1025_SOV_Mk19_Base	2	M1025 RECON SOV (Mk19)
+CfgVehicles	CUP_B_nM1025_SOV_Mk19_USA_WDL	CUP_nM1025_SOV_Mk19_Base	2	M1025 RECON SOV (Mk19)
+CfgVehicles	CUP_B_nM1025_SOV_Mk19_USMC_DES	CUP_nM1025_SOV_Mk19_Base	2	M1025 RECON SOV (Mk19)
+CfgVehicles	CUP_B_nM1025_SOV_Mk19_USMC_WDL	CUP_nM1025_SOV_Mk19_Base	2	M1025 RECON SOV (Mk19)
+CfgVehicles	CUP_B_nM1025_Unarmed_DF_NATO	CUP_nM1025_Unarmed_DF_Base	2	M1025 (Unarmed, fording equipment)
+CfgVehicles	CUP_B_nM1025_Unarmed_DF_NATO_T	CUP_nM1025_Unarmed_DF_Base	2	M1025 (Unarmed, fording equipment)
+CfgVehicles	CUP_B_nM1025_Unarmed_DF_USA_DES	CUP_nM1025_Unarmed_DF_Base	2	M1025 (Unarmed, fording equipment)
+CfgVehicles	CUP_B_nM1025_Unarmed_DF_USA_WDL	CUP_nM1025_Unarmed_DF_Base	2	M1025 (Unarmed, fording equipment)
+CfgVehicles	CUP_B_nM1025_Unarmed_DF_USMC_DES	CUP_nM1025_Unarmed_DF_Base	2	M1025 (Unarmed, fording equipment)
+CfgVehicles	CUP_B_nM1025_Unarmed_DF_USMC_WDL	CUP_nM1025_Unarmed_DF_Base	2	M1025 (Unarmed, fording equipment)
+CfgVehicles	CUP_B_nM1025_Unarmed_NATO	CUP_nM1025_Unarmed_Base	2	M1025 (Unarmed)
+CfgVehicles	CUP_B_nM1025_Unarmed_NATO_T	CUP_nM1025_Unarmed_Base	2	M1025 (Unarmed)
+CfgVehicles	CUP_B_nM1025_Unarmed_USA_DES	CUP_nM1025_Unarmed_Base	2	M1025 (Unarmed)
+CfgVehicles	CUP_B_nM1025_Unarmed_USA_WDL	CUP_nM1025_Unarmed_Base	2	M1025 (Unarmed)
+CfgVehicles	CUP_B_nM1025_Unarmed_USMC_DES	CUP_nM1025_Unarmed_Base	2	M1025 (Unarmed)
+CfgVehicles	CUP_B_nM1025_Unarmed_USMC_WDL	CUP_nM1025_Unarmed_Base	2	M1025 (Unarmed)
+CfgVehicles	CUP_B_nM1036_TOW_DF_NATO	CUP_nM1036_TOW_DF_Base	2	M1036 (M220/TOW, Fording)
+CfgVehicles	CUP_B_nM1036_TOW_DF_NATO_T	CUP_nM1036_TOW_DF_Base	2	M1036 (M220/TOW, Fording)
+CfgVehicles	CUP_B_nM1036_TOW_DF_USA_DES	CUP_nM1036_TOW_DF_Base	2	M1036 (M220/TOW, Fording)
+CfgVehicles	CUP_B_nM1036_TOW_DF_USA_WDL	CUP_nM1036_TOW_DF_Base	2	M1036 (M220/TOW, Fording)
+CfgVehicles	CUP_B_nM1036_TOW_DF_USMC_DES	CUP_nM1036_TOW_DF_Base	2	M1036 (M220/TOW, Fording)
+CfgVehicles	CUP_B_nM1036_TOW_DF_USMC_WDL	CUP_nM1036_TOW_DF_Base	2	M1036 (M220/TOW, Fording)
+CfgVehicles	CUP_B_nM1036_TOW_NATO	CUP_nM1036_TOW_Base	2	M1036 (M220/TOW)
+CfgVehicles	CUP_B_nM1036_TOW_NATO_T	CUP_nM1036_TOW_Base	2	M1036 (M220/TOW)
+CfgVehicles	CUP_B_nM1036_TOW_USA_DES	CUP_nM1036_TOW_Base	2	M1036 (M220/TOW)
+CfgVehicles	CUP_B_nM1036_TOW_USA_WDL	CUP_nM1036_TOW_Base	2	M1036 (M220/TOW)
+CfgVehicles	CUP_B_nM1036_TOW_USMC_DES	CUP_nM1036_TOW_Base	2	M1036 (M220/TOW)
+CfgVehicles	CUP_B_nM1036_TOW_USMC_WDL	CUP_nM1036_TOW_Base	2	M1036 (M220/TOW)
+CfgVehicles	CUP_B_nM1037sc_DF_NATO	CUP_nM1037sc_DF_Base	2	M1037 (Shelter Carrier, fording)
+CfgVehicles	CUP_B_nM1037sc_DF_NATO_T	CUP_nM1037sc_DF_Base	2	M1037 (Shelter Carrier, fording)
+CfgVehicles	CUP_B_nM1037sc_DF_USA_DES	CUP_nM1037sc_DF_Base	2	M1037 (Shelter Carrier, fording)
+CfgVehicles	CUP_B_nM1037sc_DF_USA_WDL	CUP_nM1037sc_DF_Base	2	M1037 (Shelter Carrier, fording)
+CfgVehicles	CUP_B_nM1037sc_DF_USMC_DES	CUP_nM1037sc_DF_Base	2	M1037 (Shelter Carrier, fording)
+CfgVehicles	CUP_B_nM1037sc_DF_USMC_WDL	CUP_nM1037sc_DF_Base	2	M1037 (Shelter Carrier, fording)
+CfgVehicles	CUP_B_nM1037sc_NATO	CUP_nM1037sc_Base	2	M1037 (Shelter Carrier)
+CfgVehicles	CUP_B_nM1037sc_NATO_T	CUP_nM1037sc_Base	2	M1037 (Shelter Carrier)
+CfgVehicles	CUP_B_nM1037sc_USA_DES	CUP_nM1037sc_Base	2	M1037 (Shelter Carrier)
+CfgVehicles	CUP_B_nM1037sc_USA_WDL	CUP_nM1037sc_Base	2	M1037 (Shelter Carrier)
+CfgVehicles	CUP_B_nM1037sc_USMC_DES	CUP_nM1037sc_Base	2	M1037 (Shelter Carrier)
+CfgVehicles	CUP_B_nM1037sc_USMC_WDL	CUP_nM1037sc_Base	2	M1037 (Shelter Carrier)
+CfgVehicles	CUP_B_nM1038_4s_DF_NATO	CUP_nM1038_4s_DF_Base	2	M1038 (4 seater, cargo, fording)
+CfgVehicles	CUP_B_nM1038_4s_DF_NATO_T	CUP_nM1038_4s_DF_Base	2	M1038 (4 seater, cargo, fording)
+CfgVehicles	CUP_B_nM1038_4s_DF_USA_DES	CUP_nM1038_4s_DF_Base	2	M1038 (4 seater, cargo, fording)
+CfgVehicles	CUP_B_nM1038_4s_DF_USA_WDL	CUP_nM1038_4s_DF_Base	2	M1038 (4 seater, cargo, fording)
+CfgVehicles	CUP_B_nM1038_4s_DF_USMC_DES	CUP_nM1038_4s_DF_Base	2	M1038 (4 seater, cargo, fording)
+CfgVehicles	CUP_B_nM1038_4s_DF_USMC_WDL	CUP_nM1038_4s_DF_Base	2	M1038 (4 seater, cargo, fording)
+CfgVehicles	CUP_B_nM1038_4s_NATO	CUP_nM1038_4s_Base	2	M1038 (4 seater, cargo)
+CfgVehicles	CUP_B_nM1038_4s_NATO_T	CUP_nM1038_4s_Base	2	M1038 (4 seater, cargo)
+CfgVehicles	CUP_B_nM1038_4s_USA_DES	CUP_nM1038_4s_Base	2	M1038 (4 seater, cargo)
+CfgVehicles	CUP_B_nM1038_4s_USA_WDL	CUP_nM1038_4s_Base	2	M1038 (4 seater, cargo)
+CfgVehicles	CUP_B_nM1038_4s_USMC_DES	CUP_nM1038_4s_Base	2	M1038 (4 seater, cargo)
+CfgVehicles	CUP_B_nM1038_4s_USMC_WDL	CUP_nM1038_4s_Base	2	M1038 (4 seater, cargo)
+CfgVehicles	CUP_B_nM1038_Ammo_DF_NATO	CUP_nM1038_Ammo_DF_Base	2	M1038 (Ammunition, fording)
+CfgVehicles	CUP_B_nM1038_Ammo_DF_NATO_T	CUP_nM1038_Ammo_DF_Base	2	M1038 (Ammunition, fording)
+CfgVehicles	CUP_B_nM1038_Ammo_DF_USA_DES	CUP_nM1038_Ammo_DF_Base	2	M1038 (Ammunition, fording)
+CfgVehicles	CUP_B_nM1038_Ammo_DF_USA_WDL	CUP_nM1038_Ammo_DF_Base	2	M1038 (Ammunition, fording)
+CfgVehicles	CUP_B_nM1038_Ammo_DF_USMC_DES	CUP_nM1038_Ammo_DF_Base	2	M1038 (Ammunition, fording)
+CfgVehicles	CUP_B_nM1038_Ammo_DF_USMC_WDL	CUP_nM1038_Ammo_DF_Base	2	M1038 (Ammunition, fording)
+CfgVehicles	CUP_B_nM1038_Ammo_NATO	CUP_nM1038_Ammo_Base	2	M1038 (Ammunition)
+CfgVehicles	CUP_B_nM1038_Ammo_NATO_T	CUP_nM1038_Ammo_Base	2	M1038 (Ammunition)
+CfgVehicles	CUP_B_nM1038_Ammo_USA_DES	CUP_nM1038_Ammo_Base	2	M1038 (Ammunition)
+CfgVehicles	CUP_B_nM1038_Ammo_USA_WDL	CUP_nM1038_Ammo_Base	2	M1038 (Ammunition)
+CfgVehicles	CUP_B_nM1038_Ammo_USMC_DES	CUP_nM1038_Ammo_Base	2	M1038 (Ammunition)
+CfgVehicles	CUP_B_nM1038_Ammo_USMC_WDL	CUP_nM1038_Ammo_Base	2	M1038 (Ammunition)
+CfgVehicles	CUP_B_nM1038_DF_NATO	CUP_nM1038_DF_Base	2	M1038 (2 seater, cargo, fording)
+CfgVehicles	CUP_B_nM1038_DF_NATO_T	CUP_nM1038_DF_Base	2	M1038 (2 seater, cargo, fording)
+CfgVehicles	CUP_B_nM1038_DF_USA_DES	CUP_nM1038_DF_Base	2	M1038 (2 seater, cargo, fording)
+CfgVehicles	CUP_B_nM1038_DF_USA_WDL	CUP_nM1038_DF_Base	2	M1038 (2 seater, cargo, fording)
+CfgVehicles	CUP_B_nM1038_DF_USMC_DES	CUP_nM1038_DF_Base	2	M1038 (2 seater, cargo, fording)
+CfgVehicles	CUP_B_nM1038_DF_USMC_WDL	CUP_nM1038_DF_Base	2	M1038 (2 seater, cargo, fording)
+CfgVehicles	CUP_B_nM1038_NATO	CUP_nM1038_Base	2	M1038 (2 seater, cargo)
+CfgVehicles	CUP_B_nM1038_NATO_T	CUP_nM1038_Base	2	M1038 (2 seater, cargo)
+CfgVehicles	CUP_B_nM1038_Repair_DF_NATO	CUP_nM1038_Repair_DF_Base	2	M1038 (Repair, fording)
+CfgVehicles	CUP_B_nM1038_Repair_DF_NATO_T	CUP_nM1038_Repair_DF_Base	2	M1038 (Repair, fording)
+CfgVehicles	CUP_B_nM1038_Repair_DF_USA_DES	CUP_nM1038_Repair_DF_Base	2	M1038 (Repair, fording)
+CfgVehicles	CUP_B_nM1038_Repair_DF_USA_WDL	CUP_nM1038_Repair_DF_Base	2	M1038 (Repair, fording)
+CfgVehicles	CUP_B_nM1038_Repair_DF_USMC_DES	CUP_nM1038_Repair_DF_Base	2	M1038 (Repair, fording)
+CfgVehicles	CUP_B_nM1038_Repair_DF_USMC_WDL	CUP_nM1038_Repair_DF_Base	2	M1038 (Repair, fording)
+CfgVehicles	CUP_B_nM1038_Repair_NATO	CUP_nM1038_Repair_Base	2	M1038 (Repair)
+CfgVehicles	CUP_B_nM1038_Repair_NATO_T	CUP_nM1038_Repair_Base	2	M1038 (Repair)
+CfgVehicles	CUP_B_nM1038_Repair_USA_DES	CUP_nM1038_Repair_Base	2	M1038 (Repair)
+CfgVehicles	CUP_B_nM1038_Repair_USA_WDL	CUP_nM1038_Repair_Base	2	M1038 (Repair)
+CfgVehicles	CUP_B_nM1038_Repair_USMC_DES	CUP_nM1038_Repair_Base	2	M1038 (Repair)
+CfgVehicles	CUP_B_nM1038_Repair_USMC_WDL	CUP_nM1038_Repair_Base	2	M1038 (Repair)
+CfgVehicles	CUP_B_nM1038_USA_DES	CUP_nM1038_Base	2	M1038 (2 seater, cargo)
+CfgVehicles	CUP_B_nM1038_USA_WDL	CUP_nM1038_Base	2	M1038 (2 seater, cargo)
+CfgVehicles	CUP_B_nM1038_USMC_DES	CUP_nM1038_Base	2	M1038 (2 seater, cargo)
+CfgVehicles	CUP_B_nM1038_USMC_WDL	CUP_nM1038_Base	2	M1038 (2 seater, cargo)
+CfgVehicles	CUP_B_nM1097_AVENGER_AFU	CUP_nM1097_Avenger_Base	2	M1097 (Avenger)
+CfgVehicles	CUP_B_nM1097_AVENGER_NATO	CUP_nM1097_Avenger_Base	2	M1097 (Avenger)
+CfgVehicles	CUP_B_nM1097_AVENGER_NATO_T	CUP_nM1097_Avenger_Base	2	M1097 (Avenger)
+CfgVehicles	CUP_B_nM1097_AVENGER_USA_DES	CUP_nM1097_Avenger_Base	2	M1097 (Avenger, Desert)
+CfgVehicles	CUP_B_nM1097_AVENGER_USA_WDL	CUP_nM1097_Avenger_Base	2	M1097 (Avenger, Woodland)
+CfgVehicles	CUP_B_nM1097_AVENGER_USMC_DES	CUP_nM1097_Avenger_Base	2	M1097 (Avenger, Desert)
+CfgVehicles	CUP_B_nM1097_AVENGER_USMC_WDL	CUP_nM1097_Avenger_Base	2	M1097 (Avenger, Woodland)
+CfgVehicles	CUP_B_nM1151_Unarmed_AFU	CUP_ECVHMMWV_Unarmed_Base	2	M1151 (FRAG7, Unarmed)
+CfgVehicles	CUP_B_nM1151_Unarmed_DF_AFU	CUP_ECVHMMWV_Unarmed_DF_Base	2	M1151 (FRAG7, Unarmed, Fording)
+CfgVehicles	CUP_B_nM1151_Unarmed_DF_NATO	CUP_ECVHMMWV_Unarmed_DF_Base	2	M1151 (FRAG7, Unarmed, Fording)
+CfgVehicles	CUP_B_nM1151_Unarmed_DF_NATO_T	CUP_ECVHMMWV_Unarmed_DF_Base	2	M1151 (FRAG7, Unarmed, Fording)
+CfgVehicles	CUP_B_nM1151_Unarmed_DF_USA_DES	CUP_ECVHMMWV_Unarmed_DF_Base	2	M1151 (FRAG7, Unarmed, Fording)
+CfgVehicles	CUP_B_nM1151_Unarmed_DF_USA_WDL	CUP_ECVHMMWV_Unarmed_DF_Base	2	M1151 (FRAG7, Unarmed, Fording)
+CfgVehicles	CUP_B_nM1151_Unarmed_DF_USMC_DES	CUP_ECVHMMWV_Unarmed_DF_Base	2	M1151 (FRAG7, Unarmed, Fording)
+CfgVehicles	CUP_B_nM1151_Unarmed_DF_USMC_WDL	CUP_ECVHMMWV_Unarmed_DF_Base	2	M1151 (FRAG7, Unarmed, Fording)
+CfgVehicles	CUP_B_nM1151_Unarmed_NATO	CUP_ECVHMMWV_Unarmed_Base	2	M1151 (FRAG7, Unarmed)
+CfgVehicles	CUP_B_nM1151_Unarmed_NATO_T	CUP_ECVHMMWV_Unarmed_Base	2	M1151 (FRAG7, Unarmed)
+CfgVehicles	CUP_B_nM1151_Unarmed_USA_DES	CUP_ECVHMMWV_Unarmed_Base	2	M1151 (FRAG7, Unarmed)
+CfgVehicles	CUP_B_nM1151_Unarmed_USA_WDL	CUP_ECVHMMWV_Unarmed_Base	2	M1151 (FRAG7, Unarmed)
+CfgVehicles	CUP_B_nM1151_Unarmed_USMC_DES	CUP_ECVHMMWV_Unarmed_Base	2	M1151 (FRAG7, Unarmed)
+CfgVehicles	CUP_B_nM1151_Unarmed_USMC_WDL	CUP_ECVHMMWV_Unarmed_Base	2	M1151 (FRAG7, Unarmed)
+CfgVehicles	CUP_B_nM1151_mctags_m240_DF_USMC_DES	CUP_ECVHMMWV_ogpk_m240_DF_Base	2	M1151 (FRAG7, m240, O-GPK, Fording)
+CfgVehicles	CUP_B_nM1151_mctags_m240_DF_USMC_WDL	CUP_ECVHMMWV_ogpk_m240_DF_Base	2	M1151 (FRAG7, m240, O-GPK, Fording)
+CfgVehicles	CUP_B_nM1151_mctags_m240_USMC_DES	CUP_ECVHMMWV_ogpk_m240_Base	2	M1151 (FRAG7, m240, O-GPK)
+CfgVehicles	CUP_B_nM1151_mctags_m240_USMC_WDL	CUP_ECVHMMWV_ogpk_m240_Base	2	M1151 (FRAG7, m240, O-GPK)
+CfgVehicles	CUP_B_nM1151_mctags_m2_DF_USMC_DES	CUP_ECVHMMWV_ogpk_m2_DF_Base	2	M1151 (FRAG7, m2, O-GPK, Fording)
+CfgVehicles	CUP_B_nM1151_mctags_m2_DF_USMC_WDL	CUP_ECVHMMWV_ogpk_m2_DF_Base	2	M1151 (FRAG7, m2, O-GPK, Fording)
+CfgVehicles	CUP_B_nM1151_mctags_m2_USMC_DES	CUP_ECVHMMWV_ogpk_m2_Base	2	M1151 (FRAG7, m2, O-GPK)
+CfgVehicles	CUP_B_nM1151_mctags_m2_USMC_WDL	CUP_ECVHMMWV_ogpk_m2_Base	2	M1151 (FRAG7, m2, O-GPK)
+CfgVehicles	CUP_B_nM1151_mctags_mk19_DF_USMC_DES	CUP_ECVHMMWV_ogpk_mk19_DF_Base	2	M1151 (FRAG7, mk19, O-GPK, Fording)
+CfgVehicles	CUP_B_nM1151_mctags_mk19_DF_USMC_WDL	CUP_ECVHMMWV_ogpk_mk19_DF_Base	2	M1151 (FRAG7, mk19, O-GPK, Fording)
+CfgVehicles	CUP_B_nM1151_mctags_mk19_USMC_DES	CUP_ECVHMMWV_ogpk_mk19_Base	2	M1151 (FRAG7, mk19, O-GPK)
+CfgVehicles	CUP_B_nM1151_mctags_mk19_USMC_WDL	CUP_ECVHMMWV_ogpk_mk19_Base	2	M1151 (FRAG7, mk19, O-GPK)
+CfgVehicles	CUP_B_nM1151_ogpk_m240_AFU	CUP_ECVHMMWV_ogpk_m240_Base	2	M1151 (FRAG7, m240, O-GPK)
+CfgVehicles	CUP_B_nM1151_ogpk_m240_DF_AFU	CUP_ECVHMMWV_ogpk_m240_DF_Base	2	M1151 (FRAG7, m240, O-GPK, Fording)
+CfgVehicles	CUP_B_nM1151_ogpk_m240_DF_NATO	CUP_ECVHMMWV_ogpk_m240_DF_Base	2	M1151 (FRAG7, m240, O-GPK, Fording)
+CfgVehicles	CUP_B_nM1151_ogpk_m240_DF_NATO_T	CUP_ECVHMMWV_ogpk_m240_DF_Base	2	M1151 (FRAG7, m240, O-GPK, Fording)
+CfgVehicles	CUP_B_nM1151_ogpk_m240_DF_USA_DES	CUP_ECVHMMWV_ogpk_m240_DF_Base	2	M1151 (FRAG7, m240, O-GPK, Fording)
+CfgVehicles	CUP_B_nM1151_ogpk_m240_DF_USA_WDL	CUP_ECVHMMWV_ogpk_m240_DF_Base	2	M1151 (FRAG7, m240, O-GPK, Fording)
+CfgVehicles	CUP_B_nM1151_ogpk_m240_NATO	CUP_ECVHMMWV_ogpk_m240_Base	2	M1151 (FRAG7, m240, O-GPK)
+CfgVehicles	CUP_B_nM1151_ogpk_m240_NATO_T	CUP_ECVHMMWV_ogpk_m240_Base	2	M1151 (FRAG7, m240, O-GPK)
+CfgVehicles	CUP_B_nM1151_ogpk_m240_USA_DES	CUP_ECVHMMWV_ogpk_m240_Base	2	M1151 (FRAG7, m240, O-GPK)
+CfgVehicles	CUP_B_nM1151_ogpk_m240_USA_WDL	CUP_ECVHMMWV_ogpk_m240_Base	2	M1151 (FRAG7, m240, O-GPK)
+CfgVehicles	CUP_B_nM1151_ogpk_m2_AFU	CUP_ECVHMMWV_ogpk_m2_Base	2	M1151 (FRAG7, m2, O-GPK)
+CfgVehicles	CUP_B_nM1151_ogpk_m2_DF_AFU	CUP_ECVHMMWV_ogpk_m2_DF_Base	2	M1151 (FRAG7, m2, O-GPK, Fording)
+CfgVehicles	CUP_B_nM1151_ogpk_m2_DF_NATO	CUP_ECVHMMWV_ogpk_m2_DF_Base	2	M1151 (FRAG7, m2, O-GPK, Fording)
+CfgVehicles	CUP_B_nM1151_ogpk_m2_DF_NATO_T	CUP_ECVHMMWV_ogpk_m2_DF_Base	2	M1151 (FRAG7, m2, O-GPK, Fording)
+CfgVehicles	CUP_B_nM1151_ogpk_m2_DF_USA_DES	CUP_ECVHMMWV_ogpk_m2_DF_Base	2	M1151 (FRAG7, m2, O-GPK, Fording)
+CfgVehicles	CUP_B_nM1151_ogpk_m2_DF_USA_WDL	CUP_ECVHMMWV_ogpk_m2_DF_Base	2	M1151 (FRAG7, m2, O-GPK, Fording)
+CfgVehicles	CUP_B_nM1151_ogpk_m2_NATO	CUP_ECVHMMWV_ogpk_m2_Base	2	M1151 (FRAG7, m2, O-GPK)
+CfgVehicles	CUP_B_nM1151_ogpk_m2_NATO_T	CUP_ECVHMMWV_ogpk_m2_Base	2	M1151 (FRAG7, m2, O-GPK)
+CfgVehicles	CUP_B_nM1151_ogpk_m2_USA_DES	CUP_ECVHMMWV_ogpk_m2_Base	2	M1151 (FRAG7, m2, O-GPK)
+CfgVehicles	CUP_B_nM1151_ogpk_m2_USA_WDL	CUP_ECVHMMWV_ogpk_m2_Base	2	M1151 (FRAG7, m2, O-GPK)
+CfgVehicles	CUP_B_nM1151_ogpk_mk19_AFU	CUP_ECVHMMWV_ogpk_mk19_Base	2	M1151 (FRAG7, mk19, O-GPK)
+CfgVehicles	CUP_B_nM1151_ogpk_mk19_DF_AFU	CUP_ECVHMMWV_ogpk_mk19_DF_Base	2	M1151 (FRAG7, mk19, O-GPK, Fording)
+CfgVehicles	CUP_B_nM1151_ogpk_mk19_DF_NATO	CUP_ECVHMMWV_ogpk_mk19_DF_Base	2	M1151 (FRAG7, mk19, O-GPK, Fording)
+CfgVehicles	CUP_B_nM1151_ogpk_mk19_DF_NATO_T	CUP_ECVHMMWV_ogpk_mk19_DF_Base	2	M1151 (FRAG7, mk19, O-GPK, Fording)
+CfgVehicles	CUP_B_nM1151_ogpk_mk19_DF_USA_DES	CUP_ECVHMMWV_ogpk_mk19_DF_Base	2	M1151 (FRAG7, mk19, O-GPK, Fording)
+CfgVehicles	CUP_B_nM1151_ogpk_mk19_DF_USA_WDL	CUP_ECVHMMWV_ogpk_mk19_DF_Base	2	M1151 (FRAG7, mk19, O-GPK, Fording)
+CfgVehicles	CUP_B_nM1151_ogpk_mk19_NATO	CUP_ECVHMMWV_ogpk_mk19_Base	2	M1151 (FRAG7, mk19, O-GPK)
+CfgVehicles	CUP_B_nM1151_ogpk_mk19_NATO_T	CUP_ECVHMMWV_ogpk_mk19_Base	2	M1151 (FRAG7, mk19, O-GPK)
+CfgVehicles	CUP_B_nM1151_ogpk_mk19_USA_DES	CUP_ECVHMMWV_ogpk_mk19_Base	2	M1151 (FRAG7, mk19, O-GPK)
+CfgVehicles	CUP_B_nM1151_ogpk_mk19_USA_WDL	CUP_ECVHMMWV_ogpk_mk19_Base	2	M1151 (FRAG7, mk19, O-GPK)
+CfgVehicles	CUP_B_nM997_ACR	CUP_nM997_amb_Base	2	M997 (Ambulance)
+CfgVehicles	CUP_B_nM997_DF_ACR	CUP_nM997_amb_DF_Base	2	M997 (Ambulance, fording)
+CfgVehicles	CUP_B_nM997_DF_NATO	CUP_nM997_amb_DF_Base	2	M997 (Ambulance, fording)
+CfgVehicles	CUP_B_nM997_DF_NATO_T	CUP_nM997_amb_DF_Base	2	M997 (Ambulance, fording)
+CfgVehicles	CUP_B_nM997_DF_USA_DES	CUP_nM997_amb_DF_Base	2	M997 (Ambulance, fording)
+CfgVehicles	CUP_B_nM997_DF_USA_WDL	CUP_nM997_amb_DF_Base	2	M997 (Ambulance, fording)
+CfgVehicles	CUP_B_nM997_DF_USMC_DES	CUP_nM997_amb_DF_Base	2	M997 (Ambulance, fording)
+CfgVehicles	CUP_B_nM997_DF_USMC_WDL	CUP_nM997_amb_DF_Base	2	M997 (Ambulance, fording)
+CfgVehicles	CUP_B_nM997_NATO	CUP_nM997_amb_Base	2	M997 (Ambulance)
+CfgVehicles	CUP_B_nM997_NATO_T	CUP_nM997_amb_Base	2	M997 (Ambulance)
+CfgVehicles	CUP_B_nM997_USA_DES	CUP_nM997_amb_Base	2	M997 (Ambulance)
+CfgVehicles	CUP_B_nM997_USA_WDL	CUP_nM997_amb_Base	2	M997 (Ambulance)
+CfgVehicles	CUP_B_nM997_USMC_DES	CUP_nM997_amb_Base	2	M997 (Ambulance)
+CfgVehicles	CUP_B_nM997_USMC_WDL	CUP_nM997_amb_Base	2	M997 (Ambulance)
+CfgVehicles	CUP_BoatRack_Base	StaticWeapon	0	
+CfgVehicles	CUP_Boxer_Base	Wheeled_APC_F	0	
+CfgVehicles	CUP_Boxer_Base_Empty	CUP_Boxer_Base	0	
+CfgVehicles	CUP_Boxer_Base_GMG	CUP_Boxer_Base_HMG	0	
+CfgVehicles	CUP_Boxer_Base_HMG	CUP_Boxer_Base	0	
+CfgVehicles	CUP_Bus_City_base	Car_F	1	Ikarus 553
+CfgVehicles	CUP_C130JWreck	PlaneWreck	1	
+CfgVehicles	CUP_C130J_Base	Plane_Base_F	0	C-130J
+CfgVehicles	CUP_C130J_VIV_Base	CUP_C130J_Base		C-130J (VIV)
+CfgVehicles	CUP_C47_Base	CUP_DC3_Base		C-47 Skytrain
+CfgVehicles	CUP_CH47F_VIV_Base	CUP_CH47F_base		CH-47F (VIV)
+CfgVehicles	CUP_CH47F_base	Helicopter_Base_H	0	CH-47F
+CfgVehicles	CUP_CH53E_Base	Helicopter_Base_H		CH-53E Super Stallion
+CfgVehicles	CUP_CH53E_VIV_Base	CUP_CH53E_Base		CH-53E Super Stallion (VIV)
+CfgVehicles	CUP_CH53Wreck	HelicopterWreck	1	
+CfgVehicles	CUP_CH_47FWreck	HelicopterWreck	1	
+CfgVehicles	CUP_C_412	CUP_412_Civ_Base_F	2	412
+CfgVehicles	CUP_C_412_Luxury	CUP_412_Luxury_Base_F	2	412 Grand
+CfgVehicles	CUP_C_412_Medic	CUP_412_Medic_Base_F	2	412 SAR (Altis)
+CfgVehicles	CUP_C_412_Sheriff	CUP_412_Police_Base_F	2	412 (Sheriff)
+CfgVehicles	CUP_C_A300_CIV	CUP_Ambient_A330_Base	2	Airbus A330 (Ambient)
+CfgVehicles	CUP_C_AN2_AEROSCHROT_TK_CIV	CUP_AN2_Base	2	Antonov An-2 (AeroSchrot)
+CfgVehicles	CUP_C_AN2_AIRTAK_TK_CIV	CUP_AN2_Base	2	Antonov An-2 (AirTak)
+CfgVehicles	CUP_C_AN2_CIV	CUP_AN2_Base	2	Antonov An-2 (AeroSchrot)
+CfgVehicles	CUP_C_B737_CIV	CUP_Ambient_B737_Base	2	Boeing 737 (Ambient)
+CfgVehicles	CUP_C_Bus_City_CIV	CUP_Bus_City_base	2	Ikarus 553
+CfgVehicles	CUP_C_Bus_City_CRCIV	CUP_Bus_City_base	2	Ikarus 553
+CfgVehicles	CUP_C_Bus_City_TKCIV	CUP_Bus_City_base	2	Ikarus 553
+CfgVehicles	CUP_C_C47_CIV	CUP_C47_Base	2	C-47 Skytrain
+CfgVehicles	CUP_C_CESSNA_CIV	cup_cessna_base	2	Cessna 172 Skyhawk
+CfgVehicles	CUP_C_CG_412_Medic	CUP_412_Medic_Base_F	2	412 SAR (Coast Guard)
+CfgVehicles	CUP_C_Cessna_172_CIV	CUP_Ambient_Cessna172_Base	2	Cessna 172 (Ambient, Orange)
+CfgVehicles	CUP_C_Cessna_172_CIV_BLUE	CUP_Ambient_Cessna172_Base	2	Cessna 172 (Ambient, Blue)
+CfgVehicles	CUP_C_Cessna_172_CIV_GREEN	CUP_Ambient_Cessna172_Base	2	Cessna 172 (Ambient, Green)
+CfgVehicles	CUP_C_DC3_CIV	CUP_DC3_Base	2	
+CfgVehicles	CUP_C_DC3_ChernAvia_CIV	CUP_DC3_Base	2	Li-2 (Chernavia)
+CfgVehicles	CUP_C_DC3_TanoAir_CIV	CUP_DC3_Base	2	DC-3 (TanoAir)
+CfgVehicles	CUP_C_Datsun	CUP_Datsun_civil_Base	2	Datsun 620 Pickup
+CfgVehicles	CUP_C_Datsun_4seat	CUP_Datsun_civil_Base	2	Datsun 620 Pickup (5 seats)
+CfgVehicles	CUP_C_Datsun_Covered	CUP_Datsun_civil_Base	2	Datsun 620 Pickup (Covered)
+CfgVehicles	CUP_C_Datsun_Plain	CUP_Datsun_civil_Base	2	Datsun 620 Pickup (Old)
+CfgVehicles	CUP_C_Datsun_Tubeframe	CUP_Datsun_civil_Base	2	Datsun 620 Pickup (Tubeframe)
+CfgVehicles	CUP_C_Fastrope	Motorcycle	1	Fastrope Harness
+CfgVehicles	CUP_C_Fishing_Boat_Chernarus	CUP_Fishing_Boat_Base	2	Fishing Boat
+CfgVehicles	CUP_C_Golf4_Base	Car_F		Golf IV 1.9 TDI
+CfgVehicles	CUP_C_Golf4_CR_Civ	CUP_C_Golf4_Civ_Base	2	Golf IV 1.9 TDI
+CfgVehicles	CUP_C_Golf4_Civ_Base	CUP_C_Golf4_Base		Golf IV 1.9 TDI
+CfgVehicles	CUP_C_Golf4_Civ_sport_Base	CUP_C_Golf4_Civ_Base		Golf IV 1.9 TDI
+CfgVehicles	CUP_C_Golf4_Sport_CR_Civ	CUP_C_Golf4_Civ_sport_Base	2	Golf IV 1.9 TDI (Sport)
+CfgVehicles	CUP_C_Golf4_Sport_random_Civ	CUP_C_Golf4_Civ_sport_Base	2	Golf IV 1.9 TDI (Sport)
+CfgVehicles	CUP_C_Golf4_black_Civ	CUP_C_Golf4_Civ_Base	2	Golf (Black)
+CfgVehicles	CUP_C_Golf4_blue_Civ	CUP_C_Golf4_Civ_Base	2	Golf (Blue)
+CfgVehicles	CUP_C_Golf4_camo_Civ	CUP_C_Golf4_Civ_sport_Base	2	Golf (Sport/Camo)
+CfgVehicles	CUP_C_Golf4_camodark_Civ	CUP_C_Golf4_Civ_sport_Base	2	Golf (Sport/Camo Dark)
+CfgVehicles	CUP_C_Golf4_camodigital_Civ	CUP_C_Golf4_Civ_sport_Base	2	Golf (Sport/Camo Digital)
+CfgVehicles	CUP_C_Golf4_crowe_Civ	CUP_C_Golf4_Civ_sport_Base	2	Golf (Sport/Crowe)
+CfgVehicles	CUP_C_Golf4_green_Civ	CUP_C_Golf4_Civ_Base	2	Golf (Green)
+CfgVehicles	CUP_C_Golf4_kitty_Civ	CUP_C_Golf4_Civ_sport_Base	2	Golf (Sport/Kitty)
+CfgVehicles	CUP_C_Golf4_random_Civ	CUP_C_Golf4_Civ_Base	2	Golf IV 1.9 TDI
+CfgVehicles	CUP_C_Golf4_red_Civ	CUP_C_Golf4_Civ_Base	2	Golf (Red)
+CfgVehicles	CUP_C_Golf4_reptile_Civ	CUP_C_Golf4_Civ_sport_Base	2	Golf (Sport/Reptile)
+CfgVehicles	CUP_C_Golf4_white_Civ	CUP_C_Golf4_Civ_Base	2	Golf (White)
+CfgVehicles	CUP_C_Golf4_whiteblood_Civ	CUP_C_Golf4_Civ_sport_Base	2	Golf (Sport/White Blood)
+CfgVehicles	CUP_C_Golf4_yellow_Civ	CUP_C_Golf4_Civ_Base	2	Golf (Yellow)
+CfgVehicles	CUP_C_IDAP_412	CUP_412_Civ_Base_F	2	412
+CfgVehicles	CUP_C_IDAP_412_Luxury	CUP_412_Luxury_Base_F	2	412 Grand
+CfgVehicles	CUP_C_IDAP_412_Medic	CUP_412_Medic_Base_F	2	412 SAR (IDAP)
+CfgVehicles	CUP_C_IDAP_412_Utility	CUP_412_Mil_Utility_Base_F	2	412 (Utility)
+CfgVehicles	CUP_C_Ikarus_Chernarus	CUP_Ikarus_Base	2	Ikarus 260
+CfgVehicles	CUP_C_Ikarus_TKC	CUP_Ikarus_Base	2	Ikarus 260
+CfgVehicles	CUP_C_LR_Transport_CTK	CUP_LR_Transport_Base	2	
+CfgVehicles	CUP_C_Lada_CIV	CUP_Lada_Base	2	VAZ-2103
+CfgVehicles	CUP_C_Lada_GreenTK_CIV	CUP_Lada_Base	2	VAZ-2103 (Green)
+CfgVehicles	CUP_C_Lada_Red_CIV	CUP_Lada_Base	2	VAZ-2103 (Red)
+CfgVehicles	CUP_C_Lada_TK2_CIV	CUP_Lada_Base	2	VAZ-2103 (Jingle)
+CfgVehicles	CUP_C_Lada_TK_CIV	CUP_Lada_Base	2	VAZ-2103
+CfgVehicles	CUP_C_Lada_White_CIV	CUP_Lada_Base	2	VAZ-2103 (Red)
+CfgVehicles	CUP_C_MI6A_RU	CUP_MI6A_Base	2	
+CfgVehicles	CUP_C_MI6T_RU	CUP_MI6T_Base	2	Mi-6T Hook
+CfgVehicles	CUP_C_M_412_Medic	CUP_412_Medic_Base_F	2	412 SAR (Malden)
+CfgVehicles	CUP_C_Merlin_HC3_CIV_Lux	CUP_Merlin_HC3_Lux_Base	2	EH101 (Grand Vrana)
+CfgVehicles	CUP_C_Merlin_HC3_CIV_Rescue	CUP_Merlin_Rescue_Base	2	EH101 (Rescue)
+CfgVehicles	CUP_C_Merlin_HC3_IDAP_Lux	CUP_Merlin_HC3_Lux_Base	2	EH101 (Grand IDAP)
+CfgVehicles	CUP_C_Merlin_HC3_IDAP_Rescue	CUP_Merlin_Rescue_Base	2	EH101 (Rescue)
+CfgVehicles	CUP_C_Mi17_Civilian_RU	CUP_Mi8_medevac_base	2	Mi-8MT
+CfgVehicles	CUP_C_Mi17_VIV_RU	CUP_Mi8_VIV_base	2	Mi-8MT (VIV)
+CfgVehicles	CUP_C_Octavia_CIV	Car_F	2	Skoda Octavia
+CfgVehicles	CUP_C_PBX_CIV	CUP_O_PBX_RU	2	PBX
+CfgVehicles	CUP_C_Pickup_unarmed_CIV	CUP_Pickup_Base	2	Pickup
+CfgVehicles	CUP_C_Plane_Orbit	C_Plane_Civil_01_racing_F	2	Caesar BTT (Orbit Airlines)
+CfgVehicles	CUP_C_S1203_Ambulance_CIV	CUP_S1203_Ambulance_Base	2	Škoda S1203 (Ambulance)
+CfgVehicles	CUP_C_S1203_CIV	CUP_S1203_Base	2	Škoda S1203
+CfgVehicles	CUP_C_S1203_CIV_CR	CUP_S1203_Base	2	Škoda S1203
+CfgVehicles	CUP_C_S1203_Militia_CIV	CUP_S1203_LM_Base	2	Škoda S1203 (Militia)
+CfgVehicles	CUP_C_SA330_Puma_HC1_ChernAvia	CUP_B_SA330_Puma_HC1_BAF	2	IAR-330 (ChernAvia)
+CfgVehicles	CUP_C_SUV_CIV	CUP_SUV_Unarmed_Base	2	SUV (Blue/White)
+CfgVehicles	CUP_C_SUV_TK	CUP_SUV_Unarmed_Base	2	SUV
+CfgVehicles	CUP_C_Skoda_Blue_CIV	CUP_Skoda_Base	2	Škoda 105 L (Blue)
+CfgVehicles	CUP_C_Skoda_CR_CIV	CUP_Skoda_Base	2	Škoda 105 L
+CfgVehicles	CUP_C_Skoda_Green_CIV	CUP_Skoda_Base	2	Škoda 105 L (Green)
+CfgVehicles	CUP_C_Skoda_Red_CIV	CUP_Skoda_Base	2	Škoda 105 L (Red)
+CfgVehicles	CUP_C_Skoda_White_CIV	CUP_Skoda_Base	2	Škoda 105 L (White)
+CfgVehicles	CUP_C_TT650_CIV	CUP_TT650_Base	2	TT650
+CfgVehicles	CUP_C_TT650_RU	CUP_TT650_Base	2	TT650
+CfgVehicles	CUP_C_TT650_TK_CIV	CUP_TT650_Base	2	TT650
+CfgVehicles	CUP_C_Tigr_4x4_CIV	CUP_Tigr_Civilian_Base	2	GAZ Tigr 4x4
+CfgVehicles	CUP_C_TowingTractor_CIV	CUP_TowingTractor_Base	2	Towing Tractor
+CfgVehicles	CUP_C_Tractor_CIV	CUP_Tractor_Base	2	Tractor
+CfgVehicles	CUP_C_Tractor_Old_CIV	CUP_Tractor_Old_Base	2	Tractor (Old)
+CfgVehicles	CUP_C_UAZ_Open_TK_CIV	CUP_UAZ_Open_Base	2	UAZ-469 (Open)
+CfgVehicles	CUP_C_UAZ_Unarmed_TK_CIV	CUP_UAZ_Unarmed_Base	2	
+CfgVehicles	CUP_C_Ural_Civ_01	CUP_Ural_Civ_Base	2	Ural (Blue)
+CfgVehicles	CUP_C_Ural_Civ_02	CUP_C_Ural_Civ_01	2	Ural (Yellow)
+CfgVehicles	CUP_C_Ural_Civ_03	CUP_C_Ural_Civ_01	2	Ural (Worker)
+CfgVehicles	CUP_C_Ural_Open_Civ_01	CUP_Ural_Civ_Base	2	Ural (Blue) (Open)
+CfgVehicles	CUP_C_Ural_Open_Civ_02	CUP_C_Ural_Open_Civ_01	2	Ural (Yellow) (Open)
+CfgVehicles	CUP_C_Ural_Open_Civ_03	CUP_C_Ural_Open_Civ_01	2	Ural (Worker) (Open)
+CfgVehicles	CUP_C_V3S_Covered_TKC	CUP_V3S_Covered_Base	2	Praga V3S (Covered)
+CfgVehicles	CUP_C_V3S_Open_TKC	CUP_V3S_Open_Base	2	
+CfgVehicles	CUP_C_Volha_Blue_TKCIV	CUP_volha_Base	2	GAZ-24 "Volga" (Blue)
+CfgVehicles	CUP_C_Volha_CR_CIV	CUP_Volha_Base	2	GAZ-24 "Volga"
+CfgVehicles	CUP_C_Volha_Gray_TKCIV	CUP_Volha_Base	2	GAZ-24 "Volga"
+CfgVehicles	CUP_C_Volha_Limo_TKCIV	CUP_Volha_Base	2	GAZ-24 "Volga" (Limo)
+CfgVehicles	CUP_C_Zodiac_CIV	CUP_B_Zodiac_USMC	2	Zodiac
+CfgVehicles	CUP_Challenger2_base	Tank_F		FV4034 Challenger 2
+CfgVehicles	CUP_DC3_Base	Plane_Base_F	0	DC-3
+CfgVehicles	CUP_Datsun_AA_Base	CUP_Datsun_Base	0	Datsun 620 Pickup (PK)
+CfgVehicles	CUP_Datsun_Base	Car_F	0	Datsun 620 Pickup (PK)
+CfgVehicles	CUP_Datsun_PK_Base	CUP_Datsun_Base	0	Datsun 620 Pickup (PK)
+CfgVehicles	CUP_Datsun_civil_Base	CUP_Datsun_Base	0	Datsun 620 Pickup (PK)
+CfgVehicles	CUP_Dingo_Base	MRAP_01_base_F	0	Dingo 2 (MG)
+CfgVehicles	CUP_ECVHMMWV_Base	Car_F	0	M1151 (FRAG7, Unarmed)
+CfgVehicles	CUP_ECVHMMWV_DF_Base	CUP_ECVHMMWV_Base		
+CfgVehicles	CUP_ECVHMMWV_Unarmed_Base	CUP_ECVHMMWV_Base		M1151 (FRAG7, Unarmed)
+CfgVehicles	CUP_ECVHMMWV_Unarmed_DF_Base	CUP_ECVHMMWV_DF_Base		M1151 (FRAG7, Unarmed, Fording)
+CfgVehicles	CUP_ECVHMMWV_crowslp_m2_Base	CUP_ECVHMMWV_m2_Base		M1151 (FRAG7, m2, M153A1E1 LP)
+CfgVehicles	CUP_ECVHMMWV_crowslp_m2_DF_Base	CUP_ECVHMMWV_crowslp_m2_Base		M1151 (FRAG7, m2, M153A1E1 LP, Fording)
+CfgVehicles	CUP_ECVHMMWV_m240_Base	CUP_ECVHMMWV_Base		M1151 (FRAG7, m240)
+CfgVehicles	CUP_ECVHMMWV_m240_DF_Base	CUP_ECVHMMWV_DF_Base		M1151 (FRAG7, m230, Fording)
+CfgVehicles	CUP_ECVHMMWV_m2_Base	CUP_ECVHMMWV_Base		M1151 (FRAG7, m2)
+CfgVehicles	CUP_ECVHMMWV_m2_DF_Base	CUP_ECVHMMWV_DF_Base		M1151 (FRAG7, m2, Fording)
+CfgVehicles	CUP_ECVHMMWV_mk19_Base	CUP_ECVHMMWV_Base		M1151 (FRAG7, mk19)
+CfgVehicles	CUP_ECVHMMWV_mk19_DF_Base	CUP_ECVHMMWV_DF_Base		M1151 (FRAG7, mk19, Fording)
+CfgVehicles	CUP_ECVHMMWV_ogpk_m240_Base	CUP_ECVHMMWV_m240_Base		M1151 (FRAG7, m240, O-GPK)
+CfgVehicles	CUP_ECVHMMWV_ogpk_m240_DF_Base	CUP_ECVHMMWV_m240_Base		M1151 (FRAG7, m240, O-GPK, Fording)
+CfgVehicles	CUP_ECVHMMWV_ogpk_m2_Base	CUP_ECVHMMWV_m2_Base		M1151 (FRAG7, m2, O-GPK)
+CfgVehicles	CUP_ECVHMMWV_ogpk_m2_DF_Base	CUP_ECVHMMWV_m2_Base		M1151 (FRAG7, m2, O-GPK, Fording)
+CfgVehicles	CUP_ECVHMMWV_ogpk_mk19_Base	CUP_ECVHMMWV_mk19_Base		M1151 (FRAG7, mk19, O-GPK)
+CfgVehicles	CUP_ECVHMMWV_ogpk_mk19_DF_Base	CUP_ECVHMMWV_mk19_Base		M1151 (FRAG7, mk19, O-GPK, Fording)
+CfgVehicles	CUP_F35B_base	Plane	0	F-35B
+CfgVehicles	CUP_F35B_dynamic_base	CUP_F35B_base	1	F-35B Lightning II
+CfgVehicles	CUP_F35B_dynamic_stealth_base	CUP_F35B_base	1	F-35B Lightning II (Stealth)
+CfgVehicles	CUP_F35B_wreck	PlaneWreck	1	
+CfgVehicles	CUP_FV432_Bulldog_Base	Tank_F	0	
+CfgVehicles	CUP_FV510_Base	Tank_F	0	FV510 Warrior (BASE)
+CfgVehicles	CUP_Fishing_Boat_Base	Ship_F		
+CfgVehicles	CUP_Frigate_Base	Ship_F	1	ANZAC Class Frigate
+CfgVehicles	CUP_GAZ_Vodnik_AGS_Base	CUP_GAZ_Vodnik_Base		GAZ-3937 Vodnik (AGS-30/PKM)
+CfgVehicles	CUP_GAZ_Vodnik_BPPU_Base	CUP_GAZ_Vodnik_Base		GAZ-3937 Vodnik (BPPU)
+CfgVehicles	CUP_GAZ_Vodnik_Base	Wheeled_APC_F		GAZ-3937 Vodnik (2x PKM)
+CfgVehicles	CUP_GAZ_Vodnik_KPVT_Base	CUP_GAZ_Vodnik_Base		GAZ-3937 Vodnik (KPVT)
+CfgVehicles	CUP_GAZ_Vodnik_MedEvac_Base	CUP_GAZ_Vodnik_Base		GAZ-3937 Vodnik (Medical)
+CfgVehicles	CUP_GAZ_Vodnik_Unarmed_base	CUP_GAZ_Vodnik_Base		GAZ-3937 Vodnik
+CfgVehicles	CUP_GR9_DYN_Base	CUP_AV8B_Base	1	Harrier GR.9
+CfgVehicles	CUP_HMMWV_AGS_GPK_Base	CUP_HMMWV_M2_GPK_Base		HMMWV M1114 AGS
+CfgVehicles	CUP_HMMWV_Ambulance_Base	CUP_HMMWV_Base	0	HMMWV (Ambulance)
+CfgVehicles	CUP_HMMWV_Avenger_Base	CUP_HMMWV_Base	0	HMMWV Avenger
+CfgVehicles	CUP_HMMWV_Base	Car_F	0	HMMWV M2
+CfgVehicles	CUP_HMMWV_Crows_M2_Base	CUP_HMMWV_Base		HMMWV CROWS M2
+CfgVehicles	CUP_HMMWV_DSHKM_GPK_Base	CUP_HMMWV_M2_GPK_Base		HMMWV M1114 DSHKM
+CfgVehicles	CUP_HMMWV_M1114_Base	CUP_HMMWV_Base	0	HMMWV (M240)
+CfgVehicles	CUP_HMMWV_M2_Base	CUP_HMMWV_Base		HMMWV M2
+CfgVehicles	CUP_HMMWV_M2_GPK_Base	CUP_HMMWV_M2_Base		HMMWV M1151 M2
+CfgVehicles	CUP_HMMWV_MK19_Base	CUP_HMMWV_Base		HMMWV (MK19)
+CfgVehicles	CUP_HMMWV_SOV_Base	CUP_HMMWV_Base		HMMWV SOV (Mk19)
+CfgVehicles	CUP_HMMWV_SOV_M2_Base	CUP_HMMWV_Base		HMMWV SOV (M2)
+CfgVehicles	CUP_HMMWV_TOW_Base	CUP_HMMWV_Base	0	HMMWV (TOW)
+CfgVehicles	CUP_HMMWV_Terminal_Base	CUP_HMMWV_Base		HMMWV UAV Terminal
+CfgVehicles	CUP_HMMWV_Transport_Base	CUP_HMMWV_Base	0	HMMWV (Transport)
+CfgVehicles	CUP_HMMWV_Unarmed_Base	CUP_HMMWV_Base		HMMWV (Unarmed)
+CfgVehicles	CUP_HMMWV_crows_MK19_Base	CUP_HMMWV_base		HMMWV CROWS MK19
+CfgVehicles	CUP_Hilux_AGS30_Base	CUP_Hilux_Base	0	Hilux (AGS-30)
+CfgVehicles	CUP_Hilux_BMP1_base	CUP_Hilux_Base	0	Hilux (BMP-1)
+CfgVehicles	CUP_Hilux_Base	Car_F	0	Hilux
+CfgVehicles	CUP_Hilux_DSHKM_Base	CUP_Hilux_Base	0	Hilux (DShKM)
+CfgVehicles	CUP_Hilux_M2_Base	CUP_Hilux_Base	0	Hilux (M2)
+CfgVehicles	CUP_Hilux_MLRS_Base	CUP_Hilux_Base	0	Hilux (MLRS)
+CfgVehicles	CUP_Hilux_SPG9_Base	CUP_Hilux_Base	0	Hilux (SPG-9)
+CfgVehicles	CUP_Hilux_UB32_Base	CUP_Hilux_Base	0	Hilux (UB-32)
+CfgVehicles	CUP_Hilux_armored_AGS30_Base	CUP_Hilux_AGS30_Base	0	Hilux Armored (AGS-30)
+CfgVehicles	CUP_Hilux_armored_BMP1_Base	CUP_Hilux_BMP1_Base	0	Hilux Armored (BMP-1)
+CfgVehicles	CUP_Hilux_armored_BTR60_Base	CUP_Hilux_BTR60_Base	0	Hilux Armored (BTR-60)
+CfgVehicles	CUP_Hilux_armored_DSHKM_Base	CUP_Hilux_DSHKM_Base	0	Hilux Armored (DShKM)
+CfgVehicles	CUP_Hilux_armored_M2_Base	CUP_Hilux_M2_Base	0	Hilux Armored (M2)
+CfgVehicles	CUP_Hilux_armored_MLRS_Base	CUP_Hilux_MLRS_Base	0	Hilux Armored (MLRS)
+CfgVehicles	CUP_Hilux_armored_SPG9_Base	CUP_Hilux_SPG9_Base	0	Hilux Armored (SPG-9)
+CfgVehicles	CUP_Hilux_armored_UB32_Base	CUP_Hilux_UB32_Base	0	Hilux Armored (UB-32)
+CfgVehicles	CUP_Hilux_armored_igla_Base	CUP_Hilux_igla_Base	0	Hilux Armored (Igla)
+CfgVehicles	CUP_Hilux_armored_metis_Base	CUP_Hilux_metis_Base	0	Hilux Armored (Metis)
+CfgVehicles	CUP_Hilux_armored_podnos_Base	CUP_Hilux_podnos_Base	0	Hilux Armored (Podnos)
+CfgVehicles	CUP_Hilux_armored_unarmed_Base	CUP_Hilux_unarmed_Base	0	Hilux Full Armor Mode
+CfgVehicles	CUP_Hilux_armored_zu23_Base	CUP_Hilux_zu23_Base	0	Hilux Armored (ZU-23-2)
+CfgVehicles	CUP_Hilux_btr60_base	CUP_Hilux_Base	0	Hilux (BTR-60)
+CfgVehicles	CUP_Hilux_igla_Base	CUP_Hilux_Base	0	Hilux (Igla)
+CfgVehicles	CUP_Hilux_metis_Base	CUP_Hilux_Base	0	Hilux (Metis)
+CfgVehicles	CUP_Hilux_podnos_Base	CUP_Hilux_Base	0	Hilux (Podnos)
+CfgVehicles	CUP_Hilux_unarmed_Base	CUP_Hilux_Base	0	Hilux
+CfgVehicles	CUP_Hilux_zu23_Base	CUP_Hilux_Base	0	Hilux (ZU-23-2)
+CfgVehicles	CUP_Hovercraft_Base	Ship_F	1	TEST
+CfgVehicles	CUP_I_412_Mil_Transport_AAF	CUP_412_Mil_Transport_Base_F	2	CH-146 Griffon (Transport)
+CfgVehicles	CUP_I_412_Mil_Transport_PMC	CUP_412_Mil_Transport_Base_F	2	CH-146 Griffon (Transport)
+CfgVehicles	CUP_I_412_Mil_Utility_AAF	CUP_412_Mil_Utility_Base_F	2	CH-146 Griffon (Utility)
+CfgVehicles	CUP_I_412_Mil_Utility_PMC	CUP_412_Mil_Utility_Base_F	2	CH-146 Griffon (Utility)
+CfgVehicles	CUP_I_412_Military_Armed_AAF	CUP_412_Military_Armed_Base_F	2	CH-146 Griffon (Armed)
+CfgVehicles	CUP_I_412_Military_Armed_AT_AAF	CUP_412_Military_Armed_AT_Base_F	2	CH-146 Griffon (AT)
+CfgVehicles	CUP_I_412_Military_Armed_AT_PMC	CUP_412_Military_Armed_AT_Base_F	2	CH-146 Griffon (AT)
+CfgVehicles	CUP_I_412_Military_Armed_PMC	CUP_412_Military_Armed_Base_F	2	CH-146 Griffon (Armed)
+CfgVehicles	CUP_I_412_Military_Radar_AAF	CUP_412_Military_Radar_Base_F	2	CH-146 Griffon (Radar)
+CfgVehicles	CUP_I_412_Military_Radar_PMC	CUP_412_Military_Radar_Base_F	2	CH-146 Griffon (Radar)
+CfgVehicles	CUP_I_412_dynamicLoadout_AAF	CUP_412_dynamicLoadout_Base_F	2	CH-146 Griffon (Dynamic Loadout)
+CfgVehicles	CUP_I_412_dynamicLoadout_PMC	CUP_412_dynamicLoadout_Base_F	2	CH-146 Griffon (Dynamic Loadout)
+CfgVehicles	CUP_I_4WD_AT_ION	I_C_Offroad_02_AT_F	2	MB 4WD (AT)
+CfgVehicles	CUP_I_4WD_LMG_ION	I_C_Offroad_02_LMG_F	2	MB 4WD (LMG)
+CfgVehicles	CUP_I_4WD_unarmed_ION	I_C_Offroad_02_unarmed_F	2	MB 4WD
+CfgVehicles	CUP_I_AAV_RACS	CUP_AAV_Base	2	
+CfgVehicles	CUP_I_AAV_Unarmed_RACS	CUP_B_AAV_Unarmed_USMC	2	AAVC7/A1 (Command)
+CfgVehicles	CUP_I_AH1Z_AAF	CUP_B_AH1Z	1	AH-1Z (Default)
+CfgVehicles	CUP_I_AH1Z_AT_AAF	CUP_B_AH1Z_AT	1	AH-1Z (AT)
+CfgVehicles	CUP_I_AH1Z_Dynamic_AAF	CUP_AH1Z_Dynamic_Base	2	AH-1Z
+CfgVehicles	CUP_I_AH1Z_Escort_AAF	CUP_B_AH1Z_Escort	1	AH-1Z (Escort)
+CfgVehicles	CUP_I_AH6J_AT_RACS	CUP_B_AH6J_AT_USA	1	AH-6J (Anti-Tank)
+CfgVehicles	CUP_I_AH6J_Escort19_RACS	CUP_B_AH6J_Escort19_USA	1	AH-6J (Escort/Large Pods)
+CfgVehicles	CUP_I_AH6J_Escort_RACS	CUP_B_AH6J_Escort_USA	1	AH-6J (Escort)
+CfgVehicles	CUP_I_AH6J_MP_RACS	CUP_B_AH6J_MP_USA	1	AH-6J (Multi-Role)
+CfgVehicles	CUP_I_AH6J_RACS	CUP_B_AH6M_USA	2	AH-6J
+CfgVehicles	CUP_I_AV8B_AGM_AAF	CUP_B_AV8B_AGM_USMC	1	AV-8B Harrier II (AGM-65)
+CfgVehicles	CUP_I_AV8B_CAP_AAF	CUP_B_AV8B_CAP_USMC	1	AV-8B Harrier II (CAP)
+CfgVehicles	CUP_I_AV8B_DYN_AAF	CUP_B_AV8B_DYN_USMC	2	AV-8B Harrier II
+CfgVehicles	CUP_I_AV8B_GBU12_AAF	CUP_B_AV8B_GBU12_USMC	1	AV-8B Harrier II (GBU-12)
+CfgVehicles	CUP_I_AV8B_MK82_AAF	CUP_B_AV8B_MK82_USMC	1	AV-8B Harrier II (Mk82)
+CfgVehicles	CUP_I_BMP1_TK_GUE	CUP_BMP1_Base	2	
+CfgVehicles	CUP_I_BMP2_AMB_NAPA	CUP_BMP2_Ambul_Base	2	BMP-2 Ambulance
+CfgVehicles	CUP_I_BMP2_AMB_UN	CUP_BMP2_Ambul_Base	2	BMP-2 Ambulance
+CfgVehicles	CUP_I_BMP2_NAPA	CUP_BMP2_Base	2	BMP-2
+CfgVehicles	CUP_I_BMP2_UN	CUP_BMP2_Base	2	BMP-2
+CfgVehicles	CUP_I_BMP_HQ_NAPA	CUP_BMP2_HQ_Base	2	BMP-2K
+CfgVehicles	CUP_I_BMP_HQ_UN	CUP_BMP2_HQ_Base	2	BMP-2K
+CfgVehicles	CUP_I_BRDM2_ATGM_NAPA	CUP_BRDM2_ATGM_Base	2	BRDM-2 (ATGM)
+CfgVehicles	CUP_I_BRDM2_ATGM_TK_Gue	CUP_BRDM2_ATGM_Base	2	BRDM-2 (ATGM)
+CfgVehicles	CUP_I_BRDM2_HQ_NAPA	CUP_BRDM2_HQ_Base	2	BRDM-2 (HQ)
+CfgVehicles	CUP_I_BRDM2_HQ_TK_Gue	CUP_BRDM2_HQ_Base	2	BRDM-2 (HQ)
+CfgVehicles	CUP_I_BRDM2_HQ_UN	CUP_BRDM2_HQ_Base	2	BRDM-2 (HQ)
+CfgVehicles	CUP_I_BRDM2_NAPA	CUP_BRDM2_Base	2	
+CfgVehicles	CUP_I_BRDM2_TK_Gue	CUP_BRDM2_Base	2	
+CfgVehicles	CUP_I_BRDM2_UN	CUP_BRDM2_Base	2	
+CfgVehicles	CUP_I_BTR40_MG_TKG	CUP_BTR40_MG_Base	2	
+CfgVehicles	CUP_I_BTR40_TKG	CUP_BTR40_base	2	BTR-40 (Unarmed)
+CfgVehicles	CUP_I_BTR60_UN	CUP_BTR60_Base	2	
+CfgVehicles	CUP_I_BTR80A_ION	CUP_BTR80A_Base	2	BTR-80A
+CfgVehicles	CUP_I_BTR80A_UN	CUP_BTR80A_Base	2	BTR-80A
+CfgVehicles	CUP_I_BTR80_ION	CUP_BTR80_Base	2	BTR-80
+CfgVehicles	CUP_I_BTR80_UN	CUP_BTR80_Base	2	BTR-80
+CfgVehicles	CUP_I_C130J_AAF	CUP_C130J_Base	2	
+CfgVehicles	CUP_I_C130J_Cargo_AAF	CUP_C130J_VIV_Base	2	C-130J (VIV)
+CfgVehicles	CUP_I_C130J_Cargo_RACS	CUP_C130J_VIV_Base	2	C-130J (VIV)
+CfgVehicles	CUP_I_C130J_RACS	CUP_C130J_Base	2	
+CfgVehicles	CUP_I_CESSNA_T41_ARMED_HIL	cup_cessna_t41_armed_base	2	T-41 Mescalero (Armed)
+CfgVehicles	CUP_I_CESSNA_T41_ARMED_ION	cup_cessna_t41_armed_base	2	T-41 Mescalero (Armed)
+CfgVehicles	CUP_I_CESSNA_T41_ARMED_RACS	cup_cessna_t41_armed_base	2	T-41 Mescalero (Armed)
+CfgVehicles	CUP_I_CESSNA_T41_UNARMED_HIL	cup_cessna_t41_base	2	T-41 Mescalero
+CfgVehicles	CUP_I_CESSNA_T41_UNARMED_ION	cup_cessna_t41_base	2	T-41 Mescalero
+CfgVehicles	CUP_I_CESSNA_T41_UNARMED_LDF	cup_cessna_t41_base	2	T-41 Mescalero
+CfgVehicles	CUP_I_CESSNA_T41_UNARMED_RACS	cup_cessna_t41_base	2	T-41 Mescalero
+CfgVehicles	CUP_I_CH47F_RACS	CUP_CH47F_base	2	
+CfgVehicles	CUP_I_CH47F_VIV_RACS	CUP_CH47F_VIV_base	2	CH-47F (VIV)
+CfgVehicles	CUP_I_Datsun_4seat	CUP_C_Datsun_4seat	2	Datsun 620 Pickup Woodland
+CfgVehicles	CUP_I_Datsun_4seat_TK	CUP_C_Datsun_4seat	2	Datsun 620 Pickup Desert
+CfgVehicles	CUP_I_Datsun_AA	CUP_O_Datsun_AA	2	Datsun 620 Pickup (AA)
+CfgVehicles	CUP_I_Datsun_AA_Random	CUP_O_Datsun_AA_Random	2	Datsun 620 Pickup (AA) Woodland
+CfgVehicles	CUP_I_Datsun_AA_TK	CUP_I_Datsun_AA	2	Datsun 620 Pickup (AA)
+CfgVehicles	CUP_I_Datsun_AA_TK_Random	CUP_I_Datsun_AA_Random	2	Datsun 620 Pickup (AA) Desert
+CfgVehicles	CUP_I_Datsun_PK	CUP_Datsun_PK_Base	2	Datsun 620 Pickup (PK)
+CfgVehicles	CUP_I_Datsun_PK_Random	CUP_Datsun_PK_Base	2	Datsun 620 Pickup (PK) Woodland
+CfgVehicles	CUP_I_Datsun_PK_TK	CUP_Datsun_PK_Base	2	Datsun 620 Pickup (PK)
+CfgVehicles	CUP_I_Datsun_PK_TK_Random	CUP_Datsun_PK_Base	2	Datsun 620 Pickup (PK) Desert
+CfgVehicles	CUP_I_FENNEK_GMG_ION	MRAP_03_gmg_base_F	2	Fennek GMG
+CfgVehicles	CUP_I_FENNEK_HMG_ION	MRAP_03_hmg_base_F	2	Fennek HMG
+CfgVehicles	CUP_I_FENNEK_ION	MRAP_03_base_F	2	Fennek
+CfgVehicles	CUP_I_Frigate_AAF	CUP_Frigate_Base	2	MEKO 200 Frigate
+CfgVehicles	CUP_I_Frigate_RACS	CUP_Frigate_Base	2	MEKO 200 Frigate
+CfgVehicles	CUP_I_Hilux_AGS30_IND_G_F	CUP_Hilux_AGS30_Base	2	Hilux (AGS-30)
+CfgVehicles	CUP_I_Hilux_AGS30_NAPA	CUP_Hilux_AGS30_Base	2	Hilux (AGS-30)
+CfgVehicles	CUP_I_Hilux_AGS30_TK	CUP_Hilux_AGS30_Base	2	Hilux (AGS-30)
+CfgVehicles	CUP_I_Hilux_BMP1_IND_G_F	CUP_Hilux_BMP1_Base	2	Hilux (BMP-1)
+CfgVehicles	CUP_I_Hilux_BMP1_NAPA	CUP_Hilux_BMP1_Base	2	Hilux (BMP-1)
+CfgVehicles	CUP_I_Hilux_BMP1_TK	CUP_Hilux_BMP1_Base	2	Hilux (BMP-1)
+CfgVehicles	CUP_I_Hilux_DSHKM_IND_G_F	CUP_Hilux_DSHKM_Base	2	Hilux (DShKM)
+CfgVehicles	CUP_I_Hilux_DSHKM_NAPA	CUP_Hilux_DSHKM_Base	2	Hilux (DShKM)
+CfgVehicles	CUP_I_Hilux_DSHKM_TK	CUP_Hilux_DSHKM_Base	2	Hilux (DShKM)
+CfgVehicles	CUP_I_Hilux_M2_IND_G_F	CUP_Hilux_M2_Base	2	Hilux (M2)
+CfgVehicles	CUP_I_Hilux_M2_TK	CUP_Hilux_M2_Base	2	Hilux (M2)
+CfgVehicles	CUP_I_Hilux_MLRS_IND_G_F	CUP_Hilux_MLRS_Base	2	Hilux (MLRS)
+CfgVehicles	CUP_I_Hilux_MLRS_NAPA	CUP_Hilux_MLRS_Base	2	Hilux (MLRS)
+CfgVehicles	CUP_I_Hilux_MLRS_TK	CUP_Hilux_MLRS_Base	2	Hilux (MLRS)
+CfgVehicles	CUP_I_Hilux_SPG9_IND_G_F	CUP_Hilux_SPG9_Base	2	Hilux (SPG-9)
+CfgVehicles	CUP_I_Hilux_SPG9_NAPA	CUP_Hilux_SPG9_Base	2	Hilux (SPG-9)
+CfgVehicles	CUP_I_Hilux_SPG9_TK	CUP_Hilux_SPG9_Base	2	Hilux (SPG-9)
+CfgVehicles	CUP_I_Hilux_UB32_IND_G_F	CUP_Hilux_UB32_Base	2	Hilux (UB-32)
+CfgVehicles	CUP_I_Hilux_UB32_NAPA	CUP_Hilux_UB32_Base	2	Hilux (UB-32)
+CfgVehicles	CUP_I_Hilux_UB32_TK	CUP_Hilux_UB32_Base	2	Hilux (UB-32)
+CfgVehicles	CUP_I_Hilux_armored_AGS30_IND_G_F	CUP_Hilux_armored_AGS30_Base	2	Hilux Armored (AGS-30)
+CfgVehicles	CUP_I_Hilux_armored_AGS30_NAPA	CUP_Hilux_armored_AGS30_Base	2	Hilux Armored (AGS-30)
+CfgVehicles	CUP_I_Hilux_armored_AGS30_TK	CUP_Hilux_armored_AGS30_Base	2	Hilux Armored (AGS-30)
+CfgVehicles	CUP_I_Hilux_armored_BMP1_IND_G_F	CUP_Hilux_armored_BMP1_Base	2	Hilux Armored (BMP-1)
+CfgVehicles	CUP_I_Hilux_armored_BMP1_NAPA	CUP_Hilux_armored_BMP1_Base	2	Hilux Armored (BMP-1)
+CfgVehicles	CUP_I_Hilux_armored_BMP1_TK	CUP_Hilux_armored_BMP1_Base	2	Hilux Armored (BMP-1)
+CfgVehicles	CUP_I_Hilux_armored_BTR60_IND_G_F	CUP_Hilux_armored_BTR60_Base	2	Hilux Armored (BTR-60)
+CfgVehicles	CUP_I_Hilux_armored_BTR60_NAPA	CUP_Hilux_armored_BTR60_Base	2	Hilux Armored (BTR-60)
+CfgVehicles	CUP_I_Hilux_armored_BTR60_TK	CUP_Hilux_armored_BTR60_Base	2	Hilux Armored (BTR-60)
+CfgVehicles	CUP_I_Hilux_armored_DSHKM_IND_G_F	CUP_Hilux_armored_DSHKM_Base	2	Hilux Armored (DShKM)
+CfgVehicles	CUP_I_Hilux_armored_DSHKM_NAPA	CUP_Hilux_armored_DSHKM_Base	2	Hilux Armored (DShKM)
+CfgVehicles	CUP_I_Hilux_armored_DSHKM_TK	CUP_Hilux_armored_DSHKM_Base	2	Hilux Armored (DShKM)
+CfgVehicles	CUP_I_Hilux_armored_M2_IND_G_F	CUP_Hilux_armored_M2_Base	2	Hilux Armored (M2)
+CfgVehicles	CUP_I_Hilux_armored_M2_TK	CUP_Hilux_armored_M2_Base	2	Hilux Armored (M2)
+CfgVehicles	CUP_I_Hilux_armored_MLRS_IND_G_F	CUP_Hilux_armored_MLRS_Base	2	Hilux Armored (MLRS)
+CfgVehicles	CUP_I_Hilux_armored_MLRS_NAPA	CUP_Hilux_armored_MLRS_Base	2	Hilux Armored (MLRS)
+CfgVehicles	CUP_I_Hilux_armored_MLRS_TK	CUP_Hilux_armored_MLRS_Base	2	Hilux Armored (MLRS)
+CfgVehicles	CUP_I_Hilux_armored_SPG9_IND_G_F	CUP_Hilux_armored_SPG9_Base	2	Hilux Armored (SPG-9)
+CfgVehicles	CUP_I_Hilux_armored_SPG9_NAPA	CUP_Hilux_armored_SPG9_Base	2	Hilux Armored (SPG-9)
+CfgVehicles	CUP_I_Hilux_armored_SPG9_TK	CUP_Hilux_armored_SPG9_Base	2	Hilux Armored (SPG-9)
+CfgVehicles	CUP_I_Hilux_armored_UB32_IND_G_F	CUP_Hilux_armored_UB32_Base	2	Hilux Armored (UB-32)
+CfgVehicles	CUP_I_Hilux_armored_UB32_NAPA	CUP_Hilux_armored_UB32_Base	2	Hilux Armored (UB-32)
+CfgVehicles	CUP_I_Hilux_armored_UB32_TK	CUP_Hilux_armored_UB32_Base	2	Hilux Armored (UB-32)
+CfgVehicles	CUP_I_Hilux_armored_igla_IND_G_F	CUP_Hilux_armored_igla_Base	2	Hilux Armored (Igla)
+CfgVehicles	CUP_I_Hilux_armored_igla_NAPA	CUP_Hilux_armored_igla_Base	2	Hilux Armored (Igla)
+CfgVehicles	CUP_I_Hilux_armored_igla_TK	CUP_Hilux_armored_igla_Base	2	Hilux Armored (Igla)
+CfgVehicles	CUP_I_Hilux_armored_metis_IND_G_F	CUP_Hilux_armored_metis_Base	2	Hilux Armored (Metis)
+CfgVehicles	CUP_I_Hilux_armored_metis_NAPA	CUP_Hilux_armored_metis_Base	2	Hilux Armored (Metis)
+CfgVehicles	CUP_I_Hilux_armored_metis_TK	CUP_Hilux_armored_metis_Base	2	Hilux Armored (Metis)
+CfgVehicles	CUP_I_Hilux_armored_podnos_IND_G_F	CUP_Hilux_armored_podnos_Base	2	Hilux Armored (Podnos)
+CfgVehicles	CUP_I_Hilux_armored_podnos_NAPA	CUP_Hilux_armored_podnos_Base	2	Hilux Armored (Podnos)
+CfgVehicles	CUP_I_Hilux_armored_podnos_TK	CUP_Hilux_armored_podnos_Base	2	Hilux Armored (Podnos)
+CfgVehicles	CUP_I_Hilux_armored_unarmed_IND_G_F	CUP_Hilux_armored_unarmed_Base	2	Hilux Full Armor Mode
+CfgVehicles	CUP_I_Hilux_armored_unarmed_NAPA	CUP_Hilux_armored_unarmed_Base	2	Hilux Full Armor Mode
+CfgVehicles	CUP_I_Hilux_armored_unarmed_TK	CUP_Hilux_armored_unarmed_Base	2	Hilux Full Armor Mode
+CfgVehicles	CUP_I_Hilux_armored_zu23_IND_G_F	CUP_Hilux_armored_zu23_Base	2	Hilux Armored (ZU-23-2)
+CfgVehicles	CUP_I_Hilux_armored_zu23_NAPA	CUP_Hilux_armored_zu23_Base	2	Hilux Armored (ZU-23-2)
+CfgVehicles	CUP_I_Hilux_armored_zu23_TK	CUP_Hilux_armored_zu23_Base	2	Hilux Armored (ZU-23-2)
+CfgVehicles	CUP_I_Hilux_btr60_IND_G_F	CUP_Hilux_btr60_Base	2	Hilux (BTR-60)
+CfgVehicles	CUP_I_Hilux_btr60_NAPA	CUP_Hilux_btr60_Base	2	Hilux (BTR-60)
+CfgVehicles	CUP_I_Hilux_btr60_TK	CUP_Hilux_btr60_Base	2	Hilux (BTR-60)
+CfgVehicles	CUP_I_Hilux_igla_IND_G_F	CUP_Hilux_igla_Base	2	Hilux (Igla)
+CfgVehicles	CUP_I_Hilux_igla_NAPA	CUP_Hilux_igla_Base	2	Hilux (Igla)
+CfgVehicles	CUP_I_Hilux_igla_TK	CUP_Hilux_igla_Base	2	Hilux (Igla)
+CfgVehicles	CUP_I_Hilux_metis_IND_G_F	CUP_Hilux_metis_Base	2	Hilux (Metis)
+CfgVehicles	CUP_I_Hilux_metis_NAPA	CUP_Hilux_metis_Base	2	Hilux (Metis)
+CfgVehicles	CUP_I_Hilux_metis_TK	CUP_Hilux_metis_Base	2	Hilux (Metis)
+CfgVehicles	CUP_I_Hilux_podnos_IND_G_F	CUP_Hilux_podnos_Base	2	Hilux (Podnos)
+CfgVehicles	CUP_I_Hilux_podnos_NAPA	CUP_Hilux_podnos_Base	2	Hilux (Podnos)
+CfgVehicles	CUP_I_Hilux_podnos_TK	CUP_Hilux_podnos_Base	2	Hilux (Podnos)
+CfgVehicles	CUP_I_Hilux_unarmed_IND_G_F	CUP_Hilux_unarmed_Base	2	Hilux
+CfgVehicles	CUP_I_Hilux_unarmed_NAPA	CUP_Hilux_unarmed_Base	2	Hilux
+CfgVehicles	CUP_I_Hilux_unarmed_TK	CUP_Hilux_unarmed_Base	2	Hilux
+CfgVehicles	CUP_I_Hilux_zu23_IND_G_F	CUP_Hilux_zu23_Base	2	Hilux (ZU-23-2)
+CfgVehicles	CUP_I_Hilux_zu23_NAPA	CUP_Hilux_zu23_Base	2	Hilux (ZU-23-2)
+CfgVehicles	CUP_I_Hilux_zu23_TK	CUP_Hilux_zu23_Base	2	Hilux (ZU-23-2)
+CfgVehicles	CUP_I_JAS39_RACS	Plane_Fighter_04_Base_F	2	A-149 Gryphon
+CfgVehicles	CUP_I_Ka60_Blk_ION	CUP_Ka60_Base	2	Ka-60 Kasatka Black (Rockets)
+CfgVehicles	CUP_I_Ka60_Digi_AAF	CUP_Ka60_Base	2	Ka-60 Kasatka Digital (Rockets)
+CfgVehicles	CUP_I_Ka60_GL_Blk_ION	CUP_Ka60_GL_BASE	2	Ka-60 Kasatka Black (Rockets - M32)
+CfgVehicles	CUP_I_Ka60_GL_Digi_AAF	CUP_Ka60_GL_BASE	2	Ka-60 Kasatka Digital (Rockets - M32)
+CfgVehicles	CUP_I_L39_AAF	CUP_L39_DYN_Base	2	L-39ZA
+CfgVehicles	CUP_I_L39_BMB_AAF	CUP_L39_BMB_Base	1	L-39ZA (BMB)
+CfgVehicles	CUP_I_L39_CAP_AAF	CUP_L39_CAP_Base	1	L-39ZA (CAP)
+CfgVehicles	CUP_I_L39_RKT_AAF	CUP_L39_RKT_Base	1	L-39ZA (RKT)
+CfgVehicles	CUP_I_LAV25M240_RACS	CUP_B_LAV25M240_USMC	2	LAV-25A1 (M240)
+CfgVehicles	CUP_I_LAV25_HQ_RACS	CUP_B_LAV25_HQ_USMC	2	LAV-C2
+CfgVehicles	CUP_I_LAV25_RACS	CUP_B_LAV25_USMC	2	LAV-25A1
+CfgVehicles	CUP_I_LCU1600_RACS	CUP_LCU1600_Base	2	LCU-1610
+CfgVehicles	CUP_I_LCVP_RACS	CUP_LCVP_Base	2	LCVP
+CfgVehicles	CUP_I_LCVP_VIV_RACS	CUP_LCVP_VIV_Base	2	LCVP (VIV)
+CfgVehicles	CUP_I_LR_AA_AAF	CUP_LR_AA_Base	2	Land Rover 110 (AA)
+CfgVehicles	CUP_I_LR_AA_RACS	CUP_LR_AA_Base	2	Land Rover 110 (AA)
+CfgVehicles	CUP_I_LR_Ambulance_AAF	CUP_LR_Ambulance_Base	2	Land Rover 110 (Ambulance)
+CfgVehicles	CUP_I_LR_Ambulance_RACS	CUP_LR_Ambulance_Base	2	Land Rover 110 (Ambulance)
+CfgVehicles	CUP_I_LR_MG_AAF	CUP_LR_MG_Base	2	Land Rover 110 (M2)
+CfgVehicles	CUP_I_LR_MG_RACS	CUP_LR_MG_Base	2	Land Rover 110 (M2)
+CfgVehicles	CUP_I_LR_SF_GMG_AAF	CUP_LR_Special_Base	2	Land Rover 110 (SF GMG)
+CfgVehicles	CUP_I_LR_SF_HMG_AAF	CUP_LR_Special_Base	2	Land Rover 110 (SF HMG)
+CfgVehicles	CUP_I_LR_Transport_AAF	CUP_LR_Transport_Base	2	
+CfgVehicles	CUP_I_LR_Transport_RACS	CUP_LR_Transport_Base	2	
+CfgVehicles	CUP_I_LSV_02_AT_ION	O_T_LSV_02_AT_F	2	Qilin (Armed)
+CfgVehicles	CUP_I_LSV_02_Minigun_ION	O_LSV_02_armed_F	2	Qilin (Minigun)
+CfgVehicles	CUP_I_LSV_02_unarmed_ION	O_LSV_02_unarmed_F	2	Qilin (Unarmed)
+CfgVehicles	CUP_I_M113A1_Med_RACS	CUP_M113A1_Med_Base	2	M113A1 MEV
+CfgVehicles	CUP_I_M113A1_RACS	CUP_M113A1_Base	2	M113A1
+CfgVehicles	CUP_I_M113A1_RACS_URB	CUP_M113A1_Base	2	M113A1
+CfgVehicles	CUP_I_M113A3_AAF	CUP_M113A3_Base	2	M113A3
+CfgVehicles	CUP_I_M113A3_HQ_AAF	CUP_M113A3_HQ_Base	2	M113A3 HQ
+CfgVehicles	CUP_I_M113A3_HQ_UN	CUP_M113A3_HQ_Base	2	M113A3 HQ
+CfgVehicles	CUP_I_M113A3_Med_AAF	CUP_B_M113A3_Med_USA	2	M113A3 MEV
+CfgVehicles	CUP_I_M113A3_Med_UN	CUP_B_M113A3_Med_USA	2	M113A3 MEV
+CfgVehicles	CUP_I_M113A3_Reammo_AAF	CUP_M113A3_Reammo_Base	2	M113A3 (Ammo)
+CfgVehicles	CUP_I_M113A3_Reammo_RACS	CUP_M113A3_Reammo_Base	2	M113A3 (Ammo)
+CfgVehicles	CUP_I_M113A3_Reammo_UN	CUP_M113A3_Reammo_Base	2	M113A3 (Ammo)
+CfgVehicles	CUP_I_M113A3_Repair_AAF	CUP_M113A3_Repair_Base	2	M113A3 (Repair)
+CfgVehicles	CUP_I_M113A3_Repair_RACS	CUP_M113A3_Repair_Base	2	M113A3 (Repair)
+CfgVehicles	CUP_I_M113A3_Repair_UN	CUP_M113A3_Repair_Base	2	M113A3 (Repair)
+CfgVehicles	CUP_I_M113A3_UN	CUP_M113A3_Base	2	M113A3
+CfgVehicles	CUP_I_M113_AAF	CUP_M113_Base	1	
+CfgVehicles	CUP_I_M113_Med_AAF	CUP_M113_Med_Base	1	M113A3 Ambulance
+CfgVehicles	CUP_I_M113_Med_RACS	CUP_M113_Med_Base	1	M113A3 Medi-Gavin
+CfgVehicles	CUP_I_M113_Med_UN	CUP_M113_Med_Base	1	M113A3 Ambulance
+CfgVehicles	CUP_I_M113_RACS	CUP_M113_Base	1	M113A3 Super-Gavin
+CfgVehicles	CUP_I_M113_RACS_URB	CUP_M113_Base	1	M113A3 Super-Gavin (Urban)
+CfgVehicles	CUP_I_M113_UN	CUP_M113_Base	1	
+CfgVehicles	CUP_I_M1240_ION	CUP_M1240_Unarmed_Base	2	M1240 (Black)
+CfgVehicles	CUP_I_M1240_ION_WIN	CUP_M1240_Unarmed_Base	2	M1240 (Winter)
+CfgVehicles	CUP_I_M1240_M134_ION	CUP_M1240_M134_Base	2	M1240 (M134, Black)
+CfgVehicles	CUP_I_M1240_M134_ION_WIN	CUP_M1240_M134_Base	2	M1240 (M134, Winter)
+CfgVehicles	CUP_I_M151_M2_SYND	CUP_M151_M2_Base	2	M151A2 (M2)
+CfgVehicles	CUP_I_M151_SYND	CUP_M151_Unarmed_Base	2	M151A2
+CfgVehicles	CUP_I_M163_AAF	CUP_M163_Base	1	M163A1 VADS
+CfgVehicles	CUP_I_M163_RACS	CUP_M163_Base	1	M163A1 Vulcan-Gavin
+CfgVehicles	CUP_I_M163_Vulcan_AAF	CUP_M163New_Base	2	M163A1 VADS
+CfgVehicles	CUP_I_M163_Vulcan_RACS	CUP_M163New_Base	2	M163A1 VADS
+CfgVehicles	CUP_I_M270_DPICM_AAF	CUP_M270_DPICM_Base	2	M270 MLRS (DPICM)
+CfgVehicles	CUP_I_M270_DPICM_RACS	CUP_M270_DPICM_Base	2	M270 MLRS (DPICM)
+CfgVehicles	CUP_I_M270_HE_AAF	CUP_M270_HE_Base	2	
+CfgVehicles	CUP_I_M270_HE_RACS	CUP_M270_HE_Base	2	
+CfgVehicles	CUP_I_M60A3_RACS	CUP_M60A3_Base	2	
+CfgVehicles	CUP_I_M60A3_TTS_RACS	CUP_M60A3_TTS_Base	2	M60A3 TTS
+CfgVehicles	CUP_I_MATV_GMG_ION	B_MRAP_01_gmg_F	2	M-ATV (GMG)
+CfgVehicles	CUP_I_MATV_HMG_ION	B_MRAP_01_hmg_F	2	M-ATV (HMG)
+CfgVehicles	CUP_I_MATV_ION	B_MRAP_01_F	2	M-ATV
+CfgVehicles	CUP_I_MH6J_RACS	CUP_B_MH6J_USA	2	MH-6J Little Bird
+CfgVehicles	CUP_I_MH6M_ION	CUP_B_MH6M_USA	2	MH-6M MELB
+CfgVehicles	CUP_I_MH6M_ION_OBS	CUP_B_MH6M_OBS_USA	2	MH-6M Recon
+CfgVehicles	CUP_I_MI6A_UN	CUP_MI6A_Base	2	
+CfgVehicles	CUP_I_MI6T_UN	CUP_MI6T_Base	2	Mi-6T Hook
+CfgVehicles	CUP_I_MTLB_pk_NAPA	CUP_MTLB_Base	2	
+CfgVehicles	CUP_I_MTLB_pk_SYNDIKAT	CUP_MTLB_Base	2	
+CfgVehicles	CUP_I_MTLB_pk_UN	CUP_MTLB_Base	2	
+CfgVehicles	CUP_I_MTVR_Ammo_RACS	CUP_MTVR_Reammo_Base	2	MTVR (Ammo)
+CfgVehicles	CUP_I_MTVR_RACS	CUP_MTVR_Base	2	
+CfgVehicles	CUP_I_MTVR_Refuel_RACS	CUP_MTVR_Refuel_Base	2	MTVR (Refuel)
+CfgVehicles	CUP_I_MTVR_Repair_RACS	CUP_MTVR_Repair_Base	2	MTVR (Repair)
+CfgVehicles	CUP_I_Merlin_HC3_PMC_Lux_3C	CUP_Merlin_HC3_Lux_Base	2	EH101 (Grand 3C)
+CfgVehicles	CUP_I_Merlin_HC3_PMC_Lux_black	CUP_Merlin_HC3_Lux_Base	2	EH101 (Grand black)
+CfgVehicles	CUP_I_Merlin_HC3_PMC_Transport_3C	CUP_B_Merlin_HC3_GB	2	EH101 (Transport 3C)
+CfgVehicles	CUP_I_Merlin_HC3_PMC_Transport_black	CUP_B_Merlin_HC3_GB	2	EH101 (Transport black)
+CfgVehicles	CUP_I_Mi17_UN	CUP_Mi8_base	2	Mi-8MT
+CfgVehicles	CUP_I_Mi17_VIV_UN	CUP_Mi8_VIV_base	2	Mi-8MT (VIV)
+CfgVehicles	CUP_I_Mi24_D_AAF	CUP_Mi24_D_Base	1	Mi-24D
+CfgVehicles	CUP_I_Mi24_D_Dynamic_AAF	CUP_Mi24_D_Dynamic_Base	2	Mi-24D
+CfgVehicles	CUP_I_Mi24_D_Dynamic_ION	CUP_Mi24_D_Dynamic_Base	2	Mi-24D
+CfgVehicles	CUP_I_Mi24_D_Dynamic_UN	CUP_Mi24_D_Dynamic_Base	2	Mi-24D
+CfgVehicles	CUP_I_Mi24_D_ION	CUP_Mi24_D_Base	1	Mi-24D
+CfgVehicles	CUP_I_Mi24_D_UN	CUP_Mi24_D_Base	1	Mi-24D
+CfgVehicles	CUP_I_Mi24_Mk3_AAF	CUP_Mi35_TOH_Dynamic_Base	2	Mi-24 Superhind Mk.III
+CfgVehicles	CUP_I_Mi24_Mk3_AT_AAF	CUP_Mi35_AT_Base	1	Mi-24 Superhind Mk.III (AT)
+CfgVehicles	CUP_I_Mi24_Mk3_AT_ION	CUP_Mi35_AT_Base	1	Mi-24 Superhind Mk.III (AT)
+CfgVehicles	CUP_I_Mi24_Mk3_AT_UN	CUP_Mi35_AT_Base	1	Mi-24 Superhind Mk.III (AT)
+CfgVehicles	CUP_I_Mi24_Mk3_Empty_AAF	CUP_Mi35_Empty_Base	1	Mi-24 Superhind Mk.III (GI-2)
+CfgVehicles	CUP_I_Mi24_Mk3_Empty_ION	CUP_Mi35_Empty_Base	1	Mi-24 Superhind Mk.III (GI-2)
+CfgVehicles	CUP_I_Mi24_Mk3_Empty_UN	CUP_Mi35_Empty_Base	1	Mi-24 Superhind Mk.III (GI-2)
+CfgVehicles	CUP_I_Mi24_Mk3_FAB_AAF	CUP_Mi35_FAB_Base	1	Mi-24 Superhind Mk.III (FAB-250)
+CfgVehicles	CUP_I_Mi24_Mk3_FAB_ION	CUP_Mi35_FAB_Base	1	Mi-24 Superhind Mk.III (FAB-250)
+CfgVehicles	CUP_I_Mi24_Mk3_FAB_UN	CUP_Mi35_FAB_Base	1	Mi-24 Superhind Mk.III (FAB-250)
+CfgVehicles	CUP_I_Mi24_Mk3_ION	CUP_Mi35_TOH_Dynamic_Base	2	Mi-24 Superhind Mk.III
+CfgVehicles	CUP_I_Mi24_Mk3_S8_GSh_AAF	CUP_Mi35_S8_GSh_Base	1	Mi-24 Superhind Mk.III (S8/GSh-23)
+CfgVehicles	CUP_I_Mi24_Mk3_S8_GSh_ION	CUP_Mi35_S8_GSh_Base	1	Mi-24 Superhind Mk.III (S8/GSh-23)
+CfgVehicles	CUP_I_Mi24_Mk3_S8_GSh_UN	CUP_Mi35_S8_GSh_Base	1	Mi-24 Superhind Mk.III (S8/GSh-23)
+CfgVehicles	CUP_I_Mi24_Mk3_UN	CUP_Mi35_TOH_Dynamic_Base	2	Mi-24 Superhind Mk.III
+CfgVehicles	CUP_I_Mi24_Mk4_AAF	CUP_I_Mi24_Mk3_AAF	2	Mi-24 Superhind Mk.IV (S8)
+CfgVehicles	CUP_I_Mi24_Mk4_AT_AAF	CUP_I_Mi24_Mk3_AT_AAF	1	Mi-24 Superhind Mk.IV (AT)
+CfgVehicles	CUP_I_Mi24_Mk4_AT_ION	CUP_I_Mi24_Mk3_AT_ION	1	Mi-24 Superhind Mk.IV (AT)
+CfgVehicles	CUP_I_Mi24_Mk4_AT_UN	CUP_I_Mi24_Mk3_AT_UN	1	Mi-24 Superhind Mk.IV (AT)
+CfgVehicles	CUP_I_Mi24_Mk4_Empty_AAF	CUP_I_Mi24_Mk3_Empty_AAF	1	Mi-24 Superhind Mk.IV (GI-2)
+CfgVehicles	CUP_I_Mi24_Mk4_Empty_ION	CUP_I_Mi24_Mk3_Empty_ION	1	Mi-24 Superhind Mk.IV (GI-2)
+CfgVehicles	CUP_I_Mi24_Mk4_Empty_UN	CUP_I_Mi24_Mk3_Empty_UN	1	Mi-24 Superhind Mk.IV (GI-2)
+CfgVehicles	CUP_I_Mi24_Mk4_FAB_AAF	CUP_I_Mi24_Mk3_FAB_AAF	1	Mi-24 Superhind Mk.IV (FAB-250)
+CfgVehicles	CUP_I_Mi24_Mk4_FAB_ION	CUP_I_Mi24_Mk3_FAB_ION	1	Mi-24 Superhind Mk.IV (FAB-250)
+CfgVehicles	CUP_I_Mi24_Mk4_FAB_UN	CUP_I_Mi24_Mk3_FAB_UN	1	Mi-24 Superhind Mk.IV (FAB-250)
+CfgVehicles	CUP_I_Mi24_Mk4_ION	CUP_I_Mi24_Mk3_ION	2	Mi-24 Superhind Mk.IV (S8)
+CfgVehicles	CUP_I_Mi24_Mk4_S8_GSh_AAF	CUP_I_Mi24_Mk3_S8_GSh_AAF	1	Mi-24 Superhind Mk.IV (S8/GSh-23)
+CfgVehicles	CUP_I_Mi24_Mk4_S8_GSh_ION	CUP_I_Mi24_Mk3_S8_GSh_ION	1	Mi-24 Superhind Mk.IV (S8/GSh-23)
+CfgVehicles	CUP_I_Mi24_Mk4_S8_GSh_UN	CUP_I_Mi24_Mk3_S8_GSh_UN	1	Mi-24 Superhind Mk.IV (S8/GSh-23)
+CfgVehicles	CUP_I_Mi24_Mk4_UN	CUP_I_Mi24_Mk3_UN	2	Mi-24 Superhind Mk.IV (S8)
+CfgVehicles	CUP_I_Pickup_Unarmed_PMC	CUP_Pickup_Base	2	Pickup
+CfgVehicles	CUP_I_Plane_ION	C_Plane_Civil_01_racing_F	2	Caesar BTT (black)
+CfgVehicles	CUP_I_RG31E_M2_ION	CUP_RG31E_M2	2	RG-31 Mk5E M2
+CfgVehicles	CUP_I_RG31E_M2_W_ION	CUP_RG31E_M2	2	RG-31 Mk5E M2
+CfgVehicles	CUP_I_RG31_M2_GC_ION	CUP_RG31_M2_GC	2	RG-31 Nyala M2 GC
+CfgVehicles	CUP_I_RG31_M2_ION	CUP_RG31_M2	2	RG-31 Nyala M2
+CfgVehicles	CUP_I_RG31_M2_W_GC_ION	CUP_RG31_M2_GC	2	RG-31 Nyala M2 GC
+CfgVehicles	CUP_I_RG31_M2_W_ION	CUP_RG31_M2	2	RG-31 Nyala M2
+CfgVehicles	CUP_I_RG31_Mk19_ION	CUP_RG31_Mk19	2	RG-31 Mk.19
+CfgVehicles	CUP_I_RG31_Mk19_W_ION	CUP_RG31_Mk19	2	RG-31 Mk.19
+CfgVehicles	CUP_I_RHIB2Turret_RACS	CUP_RHIB2Turret_Base	2	RHIB (Mk19)
+CfgVehicles	CUP_I_RHIB_RACS	CUP_RHIB_Base	2	RHIB
+CfgVehicles	CUP_I_SA330_Puma_HC1_RACS	CUP_B_SA330_Puma_HC1_BAF	2	SA-330 Puma HC1
+CfgVehicles	CUP_I_SA330_Puma_HC2_RACS	CUP_B_SA330_Puma_HC2_BAF	2	SA-330 Puma HC2
+CfgVehicles	CUP_I_SU34_AAF	CUP_SU34_Dynamic_Base	2	Su-34
+CfgVehicles	CUP_I_SU34_AGM_AAF	CUP_SU34_AGM_Base	1	Su-34 (AGM)
+CfgVehicles	CUP_I_SU34_LGB_AAF	CUP_SU34_LGB_Base	1	Su-34 (LGB)
+CfgVehicles	CUP_I_SUV_Armored_ION	CUP_SUV_Armored_Base	2	Armored SUV
+CfgVehicles	CUP_I_SUV_ION	CUP_SUV_Unarmed_Base	2	SUV
+CfgVehicles	CUP_I_SUV_UNO	CUP_SUV_Unarmed_Base	2	SUV
+CfgVehicles	CUP_I_T34_NAPA	CUP_T34_Base	2	
+CfgVehicles	CUP_I_T34_TK_GUE	CUP_T34_Base	2	
+CfgVehicles	CUP_I_T55_NAPA	CUP_T55_Base	2	
+CfgVehicles	CUP_I_T55_TK_GUE	CUP_T55_Base	2	
+CfgVehicles	CUP_I_T72_NAPA	CUP_T72_Base	2	
+CfgVehicles	CUP_I_T72_RACS	CUP_T72_Base	2	
+CfgVehicles	CUP_I_T810_Reammo_LDF	CUP_T810_Reammo_Base	2	Tatra T810 (Ammo)
+CfgVehicles	CUP_I_T810_Refuel_LDF	CUP_T810_Refuel_Base	2	Tatra T810 (Fuel)
+CfgVehicles	CUP_I_T810_Repair_LDF	CUP_T810_Repair_Base	2	Tatra T810 (Repair)
+CfgVehicles	CUP_I_T810_Unarmed_LDF	CUP_T810_Unarmed_Base	2	Tatra T810 (Covered)
+CfgVehicles	CUP_I_TT650_NAPA	CUP_TT650_Base	2	TT650
+CfgVehicles	CUP_I_Tigr_233011_UN	CUP_Tigr_233011_Base	2	GAZ-233011 Tigr
+CfgVehicles	CUP_I_Tigr_233014_PK_UN	CUP_Tigr_233014_PK_Base	2	GAZ-233014 Tigr STS (PK)
+CfgVehicles	CUP_I_Tigr_233014_UN	CUP_Tigr_233014_u_Base	2	GAZ-233014 Tigr STS
+CfgVehicles	CUP_I_Tigr_M_233114_ION	CUP_Tigr_233114_u_Base	2	Tiger
+CfgVehicles	CUP_I_Tigr_M_233114_ION_WIN	CUP_Tigr_233114_u_Base	2	Snow Tiger
+CfgVehicles	CUP_I_Tigr_M_233114_KORD_ION	CUP_Tigr_233114_KORD_Base	2	Tiger (KORD)
+CfgVehicles	CUP_I_Tigr_M_233114_KORD_ION_WIN	CUP_Tigr_233114_KORD_Base	2	Snow Tiger (KORD)
+CfgVehicles	CUP_I_Tigr_M_233114_PK_ION	CUP_Tigr_233114_PK_Base	2	Tiger (PK)
+CfgVehicles	CUP_I_Tigr_M_233114_PK_ION_WIN	CUP_Tigr_233114_PK_Base	2	Snow Tiger (PK)
+CfgVehicles	CUP_I_TowingTractor_AAF	CUP_TowingTractor_Base	2	Towing Tractor
+CfgVehicles	CUP_I_TowingTractor_ION	CUP_TowingTractor_Base	2	Towing Tractor
+CfgVehicles	CUP_I_TowingTractor_RACS	CUP_TowingTractor_Base	2	Towing Tractor
+CfgVehicles	CUP_I_Tractor_Old_SYND	CUP_Tractor_Old_Base	2	Towing Tractor
+CfgVehicles	CUP_I_Tractor_UN	CUP_Tractor_Base	2	Towing Tractor
+CfgVehicles	CUP_I_Type072_Rack_Left	CUP_B_Type072_Rack_Left	2	Type 072A Boat Davit (Left)
+CfgVehicles	CUP_I_Type072_Rack_Right	CUP_B_Type072_Rack_Right	2	Type 072A Boat Davit (Right)
+CfgVehicles	CUP_I_Type072_Turret	CUP_B_Type072_Turret	2	Type 072A Turret
+CfgVehicles	CUP_I_UAZ_AA_UN	CUP_UAZ_AA_Base	2	UAZ-469 (AA)
+CfgVehicles	CUP_I_UAZ_AGS30_UN	CUP_UAZ_AGS30_Base	2	UAZ-469 (AGS-30)
+CfgVehicles	CUP_I_UAZ_MG_UN	CUP_UAZ_MG_Base	2	UAZ-469 (DShKM)
+CfgVehicles	CUP_I_UAZ_Open_UN	CUP_UAZ_Open_Base	2	UAZ-469 (Open)
+CfgVehicles	CUP_I_UAZ_SPG9_UN	CUP_UAZ_SPG9_Base	2	UAZ-469 (SPG-9)
+CfgVehicles	CUP_I_UAZ_Unarmed_UN	CUP_UAZ_Unarmed_Base	2	
+CfgVehicles	CUP_I_UH1H_Armed_RACS	CUP_UH1H_armed_base	2	UH-1H (Armed)
+CfgVehicles	CUP_I_UH1H_RACS	CUP_UH1H_base	2	
+CfgVehicles	CUP_I_UH1H_Slick_RACS	CUP_UH1H_slick_base	2	UH-1H (Slick)
+CfgVehicles	CUP_I_UH1H_TK_GUE	CUP_UH1H_base	2	
+CfgVehicles	CUP_I_UH1H_armed_TK_GUE	CUP_UH1H_armed_base	2	UH-1H (Armed)
+CfgVehicles	CUP_I_UH1H_gunship_RACS	CUP_UH1H_gunship_base	2	UH-1H (Gunship)
+CfgVehicles	CUP_I_UH1H_gunship_TK_GUE	CUP_UH1H_gunship_base	2	UH-1H (Gunship)
+CfgVehicles	CUP_I_UH1H_slick_TK_GUE	CUP_UH1H_slick_base	2	UH-1H (Slick)
+CfgVehicles	CUP_I_UH60L_FFV_RACS	CUP_UH60L_FFV_Base	2	UH-60L (FFV)
+CfgVehicles	CUP_I_UH60L_RACS	CUP_UH60L_Base	2	UH-60L
+CfgVehicles	CUP_I_UH60L_Unarmed_FFV_MEV_Racs	CUP_UH60L_Unarmed_FFV_Base	2	UH-60L MEDVAC (Unarmed/FFV)
+CfgVehicles	CUP_I_UH60L_Unarmed_FFV_Racs	CUP_UH60L_Unarmed_FFV_Base	2	UH-60L (Unarmed/FFV)
+CfgVehicles	CUP_I_UH60L_Unarmed_RACS	CUP_UH60L_Unarmed_Base	2	UH-60L (Unarmed)
+CfgVehicles	CUP_I_Ural_Empty_UN	CUP_Ural_Empty_Base	2	Ural (Empty)
+CfgVehicles	CUP_I_Ural_Reammo_UN	CUP_Ural_Reammo_Base	2	Ural (Ammo)
+CfgVehicles	CUP_I_Ural_Repair_UN	CUP_Ural_Repair_Base	2	Ural (Repair)
+CfgVehicles	CUP_I_Ural_UN	CUP_Ural_Base	2	
+CfgVehicles	CUP_I_Ural_ZU23_NAPA	CUP_Ural_ZU23_Base	2	Ural (ZU-23)
+CfgVehicles	CUP_I_Ural_ZU23_TK_Gue	CUP_Ural_ZU23_Base	2	Ural (ZU-23)
+CfgVehicles	CUP_I_V3S_Covered_TKG	CUP_V3S_Covered_Base	2	Praga V3S (Covered)
+CfgVehicles	CUP_I_V3S_Open_TKG	CUP_V3S_Open_Base	2	
+CfgVehicles	CUP_I_V3S_Rearm_TKG	CUP_V3S_Rearm_Base	2	Praga V3S (Rearm)
+CfgVehicles	CUP_I_V3S_Refuel_TKG	CUP_V3S_Refuel_Base	2	Praga V3S (Refuel)
+CfgVehicles	CUP_I_V3S_Repair_TKG	CUP_V3S_Repair_Base	2	Praga V3S (Repair)
+CfgVehicles	CUP_I_Van_Cargo_ION	Van_02_vehicle_base_F	2	Van Transport (ViV)
+CfgVehicles	CUP_I_Van_Repair_ION	CUP_I_Van_Cargo_ION	2	Van (Repair)
+CfgVehicles	CUP_I_Van_Transport_ION	Van_02_transport_base_F	2	Van Transport
+CfgVehicles	CUP_I_Van_ammo_ION	CUP_I_Van_Cargo_ION	2	Van (Ammo)
+CfgVehicles	CUP_I_Wildcat_Cannon_Armed_Digital_AAF	CUP_AW159_Unarmed_Base	1	AW159 Wildcat (Digital, Cannon)
+CfgVehicles	CUP_I_Wildcat_Cannon_Armed_Green_AAF	CUP_AW159_Unarmed_Base	1	AW159 Wildcat (Green, Cannon)
+CfgVehicles	CUP_I_Wildcat_Digital_AAF	CUP_I_Wildcat_Green_AAF	2	AW159 Wildcat (Digital)
+CfgVehicles	CUP_I_Wildcat_Green_AAF	CUP_AW159_Dynamic_Base	2	AW159 Wildcat (Green)
+CfgVehicles	CUP_I_Wildcat_Hellfire_Armed_Digital_AAF	CUP_AW159_Unarmed_Base	1	AW159 Wildcat (Digital, Hellfire)
+CfgVehicles	CUP_I_Wildcat_Hellfire_Armed_Green_AAF	CUP_AW159_Unarmed_Base	1	AW159 Wildcat (Green, Hellfire)
+CfgVehicles	CUP_I_Wildcat_Unarmed_Digital_AAF	CUP_AW159_Unarmed_Base	2	AW159 Wildcat (Digital, Unarmed)
+CfgVehicles	CUP_I_Wildcat_Unarmed_Green_AAF	CUP_AW159_Unarmed_Base	2	AW159 Wildcat (Green, Unarmed)
+CfgVehicles	CUP_I_ZSU23_AAF	CUP_ZSU23_Base	2	
+CfgVehicles	CUP_I_ZSU23_Afghan_AAF	CUP_ZSU23_Afghan_Base	2	ZSU-23-4 Afghanski
+CfgVehicles	CUP_I_ZUBR_AAF	CUP_ZUBR_Base	2	Zubr-Class LCAC
+CfgVehicles	CUP_I_ZUBR_UN	CUP_ZUBR_Base	2	Zubr-Class LCAC
+CfgVehicles	CUP_I_nM1025_M240_DF_ION	CUP_nM1025_M240_DF_Base	2	M1025 (M240, fording equipment)
+CfgVehicles	CUP_I_nM1025_M240_DF_ION_WIN	CUP_nM1025_M240_DF_Base	2	M1025 (M240, fording equipment)
+CfgVehicles	CUP_I_nM1025_M240_ION	CUP_nM1025_M240_Base	2	M1025 (M240)
+CfgVehicles	CUP_I_nM1025_M240_ION_WIN	CUP_nM1025_M240_Base	2	M1025 (M240)
+CfgVehicles	CUP_I_nM1025_M2_DF_ION	CUP_nM1025_M2_DF_Base	2	M1025 (M2, fording equipment)
+CfgVehicles	CUP_I_nM1025_M2_DF_ION_WIN	CUP_nM1025_M2_DF_Base	2	M1025 (M2, fording equipment)
+CfgVehicles	CUP_I_nM1025_M2_ION	CUP_nM1025_M2_Base	2	M1025 (M2)
+CfgVehicles	CUP_I_nM1025_M2_ION_WIN	CUP_nM1025_M2_Base	2	M1025 (M2)
+CfgVehicles	CUP_I_nM1025_Mk19_DF_ION	CUP_nM1025_Mk19_DF_Base	2	M1025 (Mk19, fording equipment)
+CfgVehicles	CUP_I_nM1025_Mk19_DF_ION_WIN	CUP_nM1025_Mk19_DF_Base	2	M1025 (Mk19, fording equipment)
+CfgVehicles	CUP_I_nM1025_Mk19_ION	CUP_nM1025_Mk19_Base	2	M1025 (Mk19)
+CfgVehicles	CUP_I_nM1025_Mk19_ION_WIN	CUP_nM1025_Mk19_Base	2	M1025 (Mk19)
+CfgVehicles	CUP_I_nM1025_Unarmed_DF_ION	CUP_nM1025_Unarmed_DF_Base	2	M1025 (Unarmed, fording equipment)
+CfgVehicles	CUP_I_nM1025_Unarmed_DF_ION_WIN	CUP_nM1025_Unarmed_DF_Base	2	M1025 (Unarmed, fording equipment)
+CfgVehicles	CUP_I_nM1025_Unarmed_ION	CUP_nM1025_Unarmed_Base	2	M1025 (Unarmed)
+CfgVehicles	CUP_I_nM1025_Unarmed_ION_WIN	CUP_nM1025_Unarmed_Base	2	M1025 (Unarmed)
+CfgVehicles	CUP_I_nM1035_amb_DF_ION	CUP_nM1035_amb_DF_BASE	2	M1035 (2-litter ambulance, fording)
+CfgVehicles	CUP_I_nM1035_amb_DF_ION_WIN	CUP_nM1035_amb_DF_BASE	2	M1035 (2-litter ambulance, fording)
+CfgVehicles	CUP_I_nM1035_amb_ION	CUP_nM1035_amb_BASE	2	M1035 (2-litter ambulance)
+CfgVehicles	CUP_I_nM1035_amb_ION_WIN	CUP_nM1035_amb_BASE	2	M1035 (2-litter ambulance)
+CfgVehicles	CUP_I_nM1036_TOW_DF_ION	CUP_nM1036_TOW_DF_Base	2	M1036 (M220/TOW, Fording)
+CfgVehicles	CUP_I_nM1036_TOW_DF_ION_WIN	CUP_nM1036_TOW_DF_Base	2	M1036 (M220/TOW, Fording)
+CfgVehicles	CUP_I_nM1036_TOW_ION	CUP_nM1036_TOW_Base	2	M1036 (M220/TOW)
+CfgVehicles	CUP_I_nM1036_TOW_ION_WIN	CUP_nM1036_TOW_Base	2	M1036 (M220/TOW)
+CfgVehicles	CUP_I_nM1037sc_DF_ION	CUP_nM1037sc_DF_Base	2	M1037 (Shelter Carrier, fording)
+CfgVehicles	CUP_I_nM1037sc_DF_ION_WIN	CUP_nM1037sc_DF_Base	2	M1037 (Shelter Carrier, fording)
+CfgVehicles	CUP_I_nM1037sc_ION	CUP_nM1037sc_Base	2	M1037 (Shelter Carrier)
+CfgVehicles	CUP_I_nM1037sc_ION_WIN	CUP_nM1037sc_Base	2	M1037 (Shelter Carrier)
+CfgVehicles	CUP_I_nM1038_4s_DF_ION	CUP_nM1038_4s_DF_Base	2	M1038 (4 seater, cargo, fording)
+CfgVehicles	CUP_I_nM1038_4s_DF_ION_WIN	CUP_nM1038_4s_DF_Base	2	M1038 (4 seater, cargo, fording)
+CfgVehicles	CUP_I_nM1038_4s_ION	CUP_nM1038_4s_Base	2	M1038 (4 seater, cargo)
+CfgVehicles	CUP_I_nM1038_4s_ION_WIN	CUP_nM1038_4s_Base	2	M1038 (4 seater, cargo)
+CfgVehicles	CUP_I_nM1038_Ammo_DF_ION	CUP_nM1038_Ammo_DF_Base	2	M1038 (Ammunition, fording)
+CfgVehicles	CUP_I_nM1038_Ammo_DF_ION_WIN	CUP_nM1038_Ammo_DF_Base	2	M1038 (Ammunition, fording)
+CfgVehicles	CUP_I_nM1038_Ammo_ION	CUP_nM1038_Ammo_Base	2	M1038 (Ammunition)
+CfgVehicles	CUP_I_nM1038_Ammo_ION_WIN	CUP_nM1038_Ammo_Base	2	M1038 (Ammunition)
+CfgVehicles	CUP_I_nM1038_DF_ION	CUP_nM1038_DF_Base	2	M1038 (2 seater, cargo, fording)
+CfgVehicles	CUP_I_nM1038_DF_ION_WIN	CUP_nM1038_DF_Base	2	M1038 (2 seater, cargo, fording)
+CfgVehicles	CUP_I_nM1038_ION	CUP_nM1038_Base	2	M1038 (2 seater, cargo)
+CfgVehicles	CUP_I_nM1038_ION_WIN	CUP_nM1038_Base	2	M1038 (2 seater, cargo)
+CfgVehicles	CUP_I_nM1038_Repair_DF_ION	CUP_nM1038_Repair_DF_Base	2	M1038 (Repair, fording)
+CfgVehicles	CUP_I_nM1038_Repair_DF_ION_WIN	CUP_nM1038_Repair_DF_Base	2	M1038 (Repair, fording)
+CfgVehicles	CUP_I_nM1038_Repair_ION	CUP_nM1038_Repair_Base	2	M1038 (Repair)
+CfgVehicles	CUP_I_nM1038_Repair_ION_WIN	CUP_nM1038_Repair_Base	2	M1038 (Repair)
+CfgVehicles	CUP_I_nM1151_Unarmed_DF_ION	CUP_ECVHMMWV_Unarmed_DF_Base	2	M1151 (FRAG7, Unarmed, Fording)
+CfgVehicles	CUP_I_nM1151_Unarmed_DF_ION_WIN	CUP_ECVHMMWV_Unarmed_DF_Base	2	M1151 (FRAG7, Unarmed, Fording)
+CfgVehicles	CUP_I_nM1151_Unarmed_ION	CUP_ECVHMMWV_Unarmed_Base	2	M1151 (FRAG7, Unarmed)
+CfgVehicles	CUP_I_nM1151_Unarmed_ION_WIN	CUP_ECVHMMWV_Unarmed_Base	2	M1151 (FRAG7, Unarmed)
+CfgVehicles	CUP_I_nM1151_crowslp_m2_DF_ION	CUP_ECVHMMWV_crowslp_m2_DF_Base	2	M1151 (FRAG7, m2, M153A1E1 LP, Fording)
+CfgVehicles	CUP_I_nM1151_crowslp_m2_DF_ION_WIN	CUP_ECVHMMWV_crowslp_m2_DF_Base	2	M1151 (FRAG7, m2, M153A1E1 LP, Fording)
+CfgVehicles	CUP_I_nM1151_crowslp_m2_ION	CUP_ECVHMMWV_crowslp_m2_Base	2	M1151 (FRAG7, m2, M153A1E1 LP)
+CfgVehicles	CUP_I_nM1151_crowslp_m2_ION_WIN	CUP_ECVHMMWV_crowslp_m2_Base	2	M1151 (FRAG7, m2, M153A1E1 LP)
+CfgVehicles	CUP_I_nM1151_ogpk_m240_DF_ION	CUP_ECVHMMWV_ogpk_m240_DF_Base	2	M1151 (FRAG7, m240, O-GPK, Fording)
+CfgVehicles	CUP_I_nM1151_ogpk_m240_DF_ION_WIN	CUP_ECVHMMWV_ogpk_m240_DF_Base	2	M1151 (FRAG7, m240, O-GPK, Fording)
+CfgVehicles	CUP_I_nM1151_ogpk_m240_ION	CUP_ECVHMMWV_ogpk_m240_Base	2	M1151 (FRAG7, m240, O-GPK)
+CfgVehicles	CUP_I_nM1151_ogpk_m240_ION_WIN	CUP_ECVHMMWV_ogpk_m240_Base	2	M1151 (FRAG7, m240, O-GPK)
+CfgVehicles	CUP_I_nM1151_ogpk_m2_DF_ION	CUP_ECVHMMWV_ogpk_m2_DF_Base	2	M1151 (FRAG7, m2, O-GPK, Fording)
+CfgVehicles	CUP_I_nM1151_ogpk_m2_DF_ION_WIN	CUP_ECVHMMWV_ogpk_m2_DF_Base	2	M1151 (FRAG7, m2, O-GPK, Fording)
+CfgVehicles	CUP_I_nM1151_ogpk_m2_ION	CUP_ECVHMMWV_ogpk_m2_Base	2	M1151 (FRAG7, m2, O-GPK)
+CfgVehicles	CUP_I_nM1151_ogpk_m2_ION_WIN	CUP_ECVHMMWV_ogpk_m2_Base	2	M1151 (FRAG7, m2, O-GPK)
+CfgVehicles	CUP_I_nM1151_ogpk_mk19_DF_ION	CUP_ECVHMMWV_ogpk_mk19_DF_Base	2	M1151 (FRAG7, mk19, O-GPK, Fording)
+CfgVehicles	CUP_I_nM1151_ogpk_mk19_DF_ION_WIN	CUP_ECVHMMWV_ogpk_mk19_DF_Base	2	M1151 (FRAG7, mk19, O-GPK, Fording)
+CfgVehicles	CUP_I_nM1151_ogpk_mk19_ION	CUP_ECVHMMWV_ogpk_mk19_Base	2	M1151 (FRAG7, mk19, O-GPK)
+CfgVehicles	CUP_I_nM1151_ogpk_mk19_ION_WIN	CUP_ECVHMMWV_ogpk_mk19_Base	2	M1151 (FRAG7, mk19, O-GPK)
+CfgVehicles	CUP_Ikarus_Base	Car_F	0	Ikarus 260
+CfgVehicles	CUP_KA50_AA_Base	CUP_KA50_Base		Ka-50 Black Shark (AA)
+CfgVehicles	CUP_KA50_Base	Helicopter_Base_H	0	Ka-50 Black Shark (AT)
+CfgVehicles	CUP_KA50_Dynamic_Base	CUP_KA50_Base	1	Ka-50 Black Shark
+CfgVehicles	CUP_KA60_Wreck	HelicopterWreck	1	
+CfgVehicles	CUP_Ka52Wreck	HelicopterWreck	1	
+CfgVehicles	CUP_Ka52_Base	Helicopter_Base_H		Ka-52
+CfgVehicles	CUP_Ka52_Dynamic_Base	CUP_Ka52_Base	0	
+CfgVehicles	CUP_Ka60_Base	Helicopter_Base_H	1	Ka-60
+CfgVehicles	CUP_Ka60_GL_BASE	CUP_Ka60_Base		
+CfgVehicles	CUP_Kamaz_5350_Base	Truck_02_base_F		Kamaz 5350
+CfgVehicles	CUP_Kamaz_5350_Open_Base	Truck_02_transport_base_F		Kamaz 5350 (Open)
+CfgVehicles	CUP_Kamaz_5350_ReAmmo_Base	CUP_Kamaz_5350_Base		Kamaz 5350 (Ammo)
+CfgVehicles	CUP_Kamaz_5350_Refuel_Base	Truck_02_fuel_base_F		Kamaz 5350 (Fuel)
+CfgVehicles	CUP_Kamaz_5350_Repair_Base	Truck_02_box_base_F		Kamaz 5350 (Repair)
+CfgVehicles	CUP_L39Wreck	PlaneWreck	1	
+CfgVehicles	CUP_L39_BMB_Base	CUP_L39_Base		L-39ZA (BMB)
+CfgVehicles	CUP_L39_CAP_Base	CUP_L39_Base		L-39ZA (CAP)
+CfgVehicles	CUP_L39_DYN_Base	CUP_L39_Base		L-39ZA
+CfgVehicles	CUP_L39_RKT_Base	CUP_L39_Base		L-39ZA (RKT)
+CfgVehicles	CUP_L39_base	Plane_Base_F	0	L-39ZA
+CfgVehicles	CUP_LADA_LM_Base	CUP_Lada_Base	0	VAZ-2103 (Militia)
+CfgVehicles	CUP_LADA_LM_CIV	CUP_LADA_LM_Base	2	VAZ-2103 (Militia)
+CfgVehicles	CUP_LAV25_Base	Wheeled_APC_F	0	
+CfgVehicles	CUP_LCAC_Base	Tank_F		LCAC
+CfgVehicles	CUP_LCU1600_Base	Ship_F		LCU-1610
+CfgVehicles	CUP_LCVP_Base	Ship_F		LCVP
+CfgVehicles	CUP_LCVP_VIV_Base	CUP_LCVP_Base		LCVP (VIV)
+CfgVehicles	CUP_LHD_1	CUP_ShipPart	1	-
+CfgVehicles	CUP_LHD_2	CUP_LHD_1	1	-
+CfgVehicles	CUP_LHD_3	CUP_LHD_1	1	-
+CfgVehicles	CUP_LHD_4	CUP_LHD_1	1	-
+CfgVehicles	CUP_LHD_5	CUP_LHD_1	1	-
+CfgVehicles	CUP_LHD_5a	CUP_LHD_5	1	-
+CfgVehicles	CUP_LHD_6	CUP_LHD_1	1	-
+CfgVehicles	CUP_LHD_7	CUP_LHD_1	1	-
+CfgVehicles	CUP_LHD_BASE	CUP_StaticShip		
+CfgVehicles	CUP_LHD_Int_1	CUP_LHD_1	1	-
+CfgVehicles	CUP_LHD_Int_2	CUP_LHD_Int_1	1	-
+CfgVehicles	CUP_LHD_Int_3	CUP_LHD_Int_1	1	-
+CfgVehicles	CUP_LHD_Light	CUP_LHD_1	1	-
+CfgVehicles	CUP_LHD_Light2	CUP_LHD_Light	1	-
+CfgVehicles	CUP_LHD_Light_Green	CUP_LHD_Light	1	-
+CfgVehicles	CUP_LHD_Light_Red	CUP_LHD_Light	1	-
+CfgVehicles	CUP_LHD_Monitor	Land_FlatTV_01_F	2	LHD Monitor
+CfgVehicles	CUP_LHD_elev_1	CUP_LHD_1	1	-
+CfgVehicles	CUP_LHD_elev_2	CUP_LHD_1	1	-
+CfgVehicles	CUP_LHD_house_1	CUP_LHD_1	1	-
+CfgVehicles	CUP_LHD_house_2	CUP_LHD_1	1	-
+CfgVehicles	CUP_LPD_1	CUP_ShipPart	1	-
+CfgVehicles	CUP_LPD_2	CUP_LPD_1	1	-
+CfgVehicles	CUP_LPD_3	CUP_LPD_1	1	-
+CfgVehicles	CUP_LPD_BASE	CUP_StaticLPDShip		
+CfgVehicles	CUP_LPD_Monitor	Land_FlatTV_01_F	2	LHD Monitor
+CfgVehicles	CUP_LR_AA_Base	CUP_LR_SPG9_Base		Land Rover 110 (AA)
+CfgVehicles	CUP_LR_Ambulance_Base	CUP_LR_Base		Land Rover 110 (Ambulance)
+CfgVehicles	CUP_LR_Base	Car_F	0	Land Rover 110 (Transport)
+CfgVehicles	CUP_LR_MG_Base	CUP_LR_Base		Land Rover 110 (M2)
+CfgVehicles	CUP_LR_RH_MG_Base	CUP_LR_MG_Base		Land Rover 110 (M2)
+CfgVehicles	CUP_LR_RH_Transport_Base	CUP_LR_Transport_Base		
+CfgVehicles	CUP_LR_SPG9_Base	CUP_LR_Base		Land Rover 110 (SPG-9)
+CfgVehicles	CUP_LR_Special_Base	CUP_LR_Base		Land Rover 110 (Special) Woodland
+CfgVehicles	CUP_LR_Special_Des_Base	CUP_LR_Special_Base	0	Land Rover 110 (Special) Desert
+CfgVehicles	CUP_LR_Transport_Base	CUP_LR_Base		
+CfgVehicles	CUP_Lada_Base	Car_F	0	VAZ-2103
+CfgVehicles	CUP_Leopard2_Base	Tank_F	0	Leopard 2A6
+CfgVehicles	CUP_Leopard2_ERA_Base	CUP_Leopard2_Base		
+CfgVehicles	CUP_Leopard_1A3UA_Base	CUP_Leopard_1A3_Base		Leopard 1A3
+CfgVehicles	CUP_M1030	CUP_B_M1030	1	M1030
+CfgVehicles	CUP_M1030_Base	Motorcycle	1	M1030
+CfgVehicles	CUP_M1126_ICV_BASE	CUP_StrykerBase	0	M1126 ICV BASE (Desert)
+CfgVehicles	CUP_M113A1_Base	CUP_M113New_Base		M113A1
+CfgVehicles	CUP_M113A1_HQ_Base	CUP_M113New_HQ_Base	0	M113A1 HQ
+CfgVehicles	CUP_M113A1_Med_Base	CUP_M113New_Med_Base	0	M113A1 MEV
+CfgVehicles	CUP_M113A3_Base	CUP_M113New_Base		M113A3
+CfgVehicles	CUP_M113A3_HQ_Base	CUP_M113New_HQ_Base	0	M113A3 HQ
+CfgVehicles	CUP_M113A3_Med_Base	CUP_M113New_Med_Base	0	M113A3 MEV
+CfgVehicles	CUP_M113A3_Reammo_Base	CUP_M113New_HQ_Base	0	M113A3 (Ammo)
+CfgVehicles	CUP_M113A3_Repair_Base	CUP_M113New_HQ_Base	0	M113A3 (Repair)
+CfgVehicles	CUP_M113New_Base	Tank_F	0	M113A3
+CfgVehicles	CUP_M113New_HQ_Base	CUP_M113New_Base	0	M113A3 HQ
+CfgVehicles	CUP_M113New_Med_Base	CUP_M113New_Base	0	M113A3 Ambulance
+CfgVehicles	CUP_M113_Base	Tank_F	0	M113A3
+CfgVehicles	CUP_M113_Med_Base	CUP_M113_Base	0	M113A3 Ambulance
+CfgVehicles	CUP_M1151_Deploy_BASE	CUP_M1151_M2_BASE	0	M1151 (M2) Deployment
+CfgVehicles	CUP_M1151_M2_BASE	CUP_UpHMMWV_Base	0	M1151 (M2)
+CfgVehicles	CUP_M1151_Mk19_BASE	CUP_UpHMMWV_Base	0	M1151 (Mk. 19)
+CfgVehicles	CUP_M1151_Unarmed_BASE	CUP_UpHMMWV_Base	0	M1151 (Unarmed)
+CfgVehicles	CUP_M1152_BASE	CUP_UpHMMWV_Base	0	M1152 ECV
+CfgVehicles	CUP_M1165_GMV_BASE	CUP_UpHMMWV_Base	0	M1165 GMV (M134)
+CfgVehicles	CUP_M1167_BASE	CUP_UpHMMWV_Base	0	M1167 (TOW-2)
+CfgVehicles	CUP_M1240A1_AFU	CUP_M1240A1_Unarmed_Base	2	M1240A1 (Unarmed)
+CfgVehicles	CUP_M1240A1_LDF	CUP_M1240A1_Unarmed_Base	2	Myśliwy (Unarmed)
+CfgVehicles	CUP_M1240A1_M134_Base	CUP_M1240_M134_Base		M1240A1 (Mk44 Minigun)
+CfgVehicles	CUP_M1240A1_M2_Base	CUP_M1240_M2_Base		M1240A1 (M2)
+CfgVehicles	CUP_M1240A1_Mk19_Base	CUP_M1240_Mk19_Base		M1240A1 (Mk19)
+CfgVehicles	CUP_M1240A1_NATO	CUP_M1240A1_Unarmed_Base	2	Hunter Mk2 (Unarmed, open)
+CfgVehicles	CUP_M1240A1_NATO_T	CUP_M1240A1_Unarmed_Base	2	Hunter Mk2 (Unarmed, open)
+CfgVehicles	CUP_M1240A1_OGPK_M240_Base	CUP_M1240_OGPK_M240_Base		M1240A1 (OGPK/M240)
+CfgVehicles	CUP_M1240A1_OGPK_M2_Base	CUP_M1240_OGPK_M2_Base		M1240A1 (OGPK/M2)
+CfgVehicles	CUP_M1240A1_OGPK_Mk19_Base	CUP_M1240_OGPK_Mk19_Base		M1240A1 (OGPK/Mk19)
+CfgVehicles	CUP_M1240A1_USA_Desert	CUP_M1240A1_Unarmed_Base	2	M1240A1 (Unarmed)
+CfgVehicles	CUP_M1240A1_USA_WDL	CUP_M1240A1_Unarmed_Base	2	M1240A1 (Unarmed)
+CfgVehicles	CUP_M1240A1_Unarmed_Base	CUP_M1240_Unarmed_Base		M1240A1 (Unarmed)
+CfgVehicles	CUP_M1240_AFU	CUP_M1240_Unarmed_Base	2	
+CfgVehicles	CUP_M1240_Base	Car_F	0	M1240 (Unarmed)
+CfgVehicles	CUP_M1240_M134_AFU	CUP_M1240_M134_Base	2	M1240 (Mk44 Minigun)
+CfgVehicles	CUP_M1240_M134_Base	CUP_M1240_Base		M1240 (Mk44 Minigun)
+CfgVehicles	CUP_M1240_M134_NATO	CUP_M1240_M134_Base	2	Hunter (M134, open)
+CfgVehicles	CUP_M1240_M134_NATO_T	CUP_M1240_M134_Base	2	Hunter (M134, open)
+CfgVehicles	CUP_M1240_M134_USA_Desert	CUP_M1240_M134_Base	2	M1240 (Mk44 Minigun)
+CfgVehicles	CUP_M1240_M134_USA_WDL	CUP_M1240_M134_Base	2	M1240 (Mk44 Minigun)
+CfgVehicles	CUP_M1240_M240_Base	CUP_M1240_Base		M1240 (M240)
+CfgVehicles	CUP_M1240_M2_Base	CUP_M1240_Base		M1240 (M2)
+CfgVehicles	CUP_M1240_Mk19_Base	CUP_M1240_Base		M1240 (Mk19)
+CfgVehicles	CUP_M1240_NATO	CUP_M1240_Unarmed_Base	2	Hunter (Unarmed, open)
+CfgVehicles	CUP_M1240_NATO_T	CUP_M1240_Unarmed_Base	2	Hunter (Unarmed, open)
+CfgVehicles	CUP_M1240_OGPK_M240_AFU	CUP_M1240_OGPK_M240_Base	2	M1240 (OGPK/M240)
+CfgVehicles	CUP_M1240_OGPK_M240_Base	CUP_M1240_M240_Base		M1240 (OGPK/M240)
+CfgVehicles	CUP_M1240_OGPK_M240_NATO	CUP_M1240_OGPK_M240_Base	2	Hunter (M240, open)
+CfgVehicles	CUP_M1240_OGPK_M240_NATO_T	CUP_M1240_OGPK_M240_Base	2	Hunter (M240, open)
+CfgVehicles	CUP_M1240_OGPK_M240_RACS	CUP_M1240_OGPK_M240_Base	2	Cazador (M240)
+CfgVehicles	CUP_M1240_OGPK_M240_USA_Desert	CUP_M1240_OGPK_M240_Base	2	M1240 (OGPK/M240)
+CfgVehicles	CUP_M1240_OGPK_M240_USA_WDL	CUP_M1240_OGPK_M240_Base	2	M1240 (OGPK/M240)
+CfgVehicles	CUP_M1240_OGPK_M2_AFU	CUP_M1240_OGPK_M2_Base	2	M1240 (OGPK/M2)
+CfgVehicles	CUP_M1240_OGPK_M2_Base	CUP_M1240_M2_Base		M1240 (OGPK/M2)
+CfgVehicles	CUP_M1240_OGPK_M2_NATO	CUP_M1240_OGPK_M2_Base	2	Hunter (M2, open)
+CfgVehicles	CUP_M1240_OGPK_M2_NATO_T	CUP_M1240_OGPK_M2_Base	2	Hunter (M2, open)
+CfgVehicles	CUP_M1240_OGPK_M2_RACS	CUP_M1240_OGPK_M2_Base	2	Cazador (M2)
+CfgVehicles	CUP_M1240_OGPK_M2_USA_Desert	CUP_M1240_OGPK_M2_Base	2	M1240 (OGPK/M2)
+CfgVehicles	CUP_M1240_OGPK_M2_USA_WDL	CUP_M1240_OGPK_M2_Base	2	M1240 (OGPK/M2)
+CfgVehicles	CUP_M1240_OGPK_Mk19_AFU	CUP_M1240_OGPK_Mk19_Base	2	M1240 (OGPK/Mk19)
+CfgVehicles	CUP_M1240_OGPK_Mk19_Base	CUP_M1240_Mk19_Base		M1240 (OGPK/Mk19)
+CfgVehicles	CUP_M1240_OGPK_Mk19_NATO	CUP_M1240_OGPK_Mk19_Base	2	Hunter (Mk19, open)
+CfgVehicles	CUP_M1240_OGPK_Mk19_NATO_T	CUP_M1240_OGPK_Mk19_Base	2	Hunter (Mk19, open)
+CfgVehicles	CUP_M1240_OGPK_Mk19_USA_Desert	CUP_M1240_OGPK_Mk19_Base	2	M1240 (OGPK/Mk19)
+CfgVehicles	CUP_M1240_OGPK_Mk19_USA_WDL	CUP_M1240_OGPK_Mk19_Base	2	M1240 (OGPK/Mk19)
+CfgVehicles	CUP_M1240_RACS	CUP_M1240_Unarmed_Base	2	Cazador (Unarmed)
+CfgVehicles	CUP_M1240_USA_Desert	CUP_M1240_Unarmed_Base	2	
+CfgVehicles	CUP_M1240_USA_WDL	CUP_M1240_Unarmed_Base	2	
+CfgVehicles	CUP_M1240_Unarmed_Base	CUP_M1240_Base		
+CfgVehicles	CUP_M1245_Base	CUP_M1240_Base		M1245 SOV
+CfgVehicles	CUP_M1245_CROWS_Base	CUP_M1245_Base		M1245 (CROWS/M2)
+CfgVehicles	CUP_M1245_CROWS_M134_AFU	CUP_M1245_CROWS_M134_Base	2	M1245 (CROWS/M134)
+CfgVehicles	CUP_M1245_CROWS_M134_Base	CUP_M1245_CROWS_Base		M1245 (CROWS/M134)
+CfgVehicles	CUP_M1245_CROWS_M134_USA_Desert	CUP_M1245_CROWS_M134_Base	2	M1245 (CROWS/M134)
+CfgVehicles	CUP_M1245_CROWS_M134_USA_WDL	CUP_M1245_CROWS_M134_Base	2	M1245 (CROWS/M134)
+CfgVehicles	CUP_M1245_CROWS_M2_AFU	CUP_M1245_CROWS_M2_Base	2	M1245 (CROWS/M2)
+CfgVehicles	CUP_M1245_CROWS_M2_Arid_CTRG	CUP_M1245_CROWS_M2_Base	2	Hunter SOV (M2 CROWS)
+CfgVehicles	CUP_M1245_CROWS_M2_Base	CUP_M1245_CROWS_Base		M1245 (CROWS/M2)
+CfgVehicles	CUP_M1245_CROWS_M2_CTRG	CUP_M1245_CROWS_M2_Base	2	Hunter SOV (Tropic/M2 CROWS)
+CfgVehicles	CUP_M1245_CROWS_M2_USA_Desert	CUP_M1245_CROWS_M2_Base	2	M1245 (CROWS/M2)
+CfgVehicles	CUP_M1245_CROWS_M2_USA_WDL	CUP_M1245_CROWS_M2_Base	2	M1245 (CROWS/M2)
+CfgVehicles	CUP_M1245_CROWS_M2_Urban_CTRG	CUP_M1245_CROWS_M2_Base	2	Hunter SOV (Urban/M2 CROWS)
+CfgVehicles	CUP_M1245_CROWS_Mk19_AFU	CUP_M1245_CROWS_Mk19_Base	2	M1245 (CROWS/Mk19)
+CfgVehicles	CUP_M1245_CROWS_Mk19_Arid_CTRG	CUP_M1245_CROWS_Mk19_Base	2	Hunter SOV (Mk19 CROWS)
+CfgVehicles	CUP_M1245_CROWS_Mk19_Base	CUP_M1245_CROWS_Base		M1245 (CROWS/Mk19)
+CfgVehicles	CUP_M1245_CROWS_Mk19_CTRG	CUP_M1245_CROWS_Mk19_Base	2	Hunter SOV (Tropic/Mk19 CROWS)
+CfgVehicles	CUP_M1245_CROWS_Mk19_USA_Desert	CUP_M1245_CROWS_Mk19_Base	2	M1245 (CROWS/Mk19)
+CfgVehicles	CUP_M1245_CROWS_Mk19_USA_WDL	CUP_M1245_CROWS_Mk19_Base	2	M1245 (CROWS/Mk19)
+CfgVehicles	CUP_M1245_CROWS_Mk19_Urban_CTRG	CUP_M1245_CROWS_Mk19_Base	2	Hunter SOV (Urban/Mk19 CROWS)
+CfgVehicles	CUP_M1245_RearM240_AFU	CUP_M1245_RearM240_Base	2	M1245 SOV (Rear-Mounted Weapons)
+CfgVehicles	CUP_M1245_RearM240_Arid_CTRG	CUP_M1245_RearM240_Base	2	Hunter SOV (rear guns)
+CfgVehicles	CUP_M1245_RearM240_Base	CUP_M1245_Base		M1245 SOV (Rear-Mounted Weapons)
+CfgVehicles	CUP_M1245_RearM240_CTRG	CUP_M1245_RearM240_Base	2	Hunter SOV (Tropic/rear guns)
+CfgVehicles	CUP_M1245_RearM240_RACS	CUP_M1245_RearM240_Base	2	Cazador VDOE (Armed)
+CfgVehicles	CUP_M1245_RearM240_USA_Desert	CUP_M1245_RearM240_Base	2	M1245 SOV (Rear-Mounted Weapons)
+CfgVehicles	CUP_M1245_RearM240_USA_WDL	CUP_M1245_RearM240_Base	2	M1245 SOV (Rear-Mounted Weapons)
+CfgVehicles	CUP_M1245_RearM240_Urban_CTRG	CUP_M1245_RearM240_Base	2	Hunter SOV (Urban/rear guns)
+CfgVehicles	CUP_M1245_Unarmed_AFU	CUP_M1245_Unarmed_Base	2	M1245 SOV
+CfgVehicles	CUP_M1245_Unarmed_Arid_CTRG	CUP_M1245_Unarmed_Base	2	Hunter SOV (unarmed)
+CfgVehicles	CUP_M1245_Unarmed_Base	CUP_M1245_Base		M1245 SOV
+CfgVehicles	CUP_M1245_Unarmed_CTRG	CUP_M1245_Unarmed_Base	2	Hunter SOV (Tropic/unarmed)
+CfgVehicles	CUP_M1245_Unarmed_RACS	CUP_M1245_Unarmed_Base	2	Cazador VDOE (Unarmed)
+CfgVehicles	CUP_M1245_Unarmed_USA_Desert	CUP_M1245_Unarmed_Base	2	M1245 SOV
+CfgVehicles	CUP_M1245_Unarmed_USA_WDL	CUP_M1245_Unarmed_Base	2	M1245 SOV
+CfgVehicles	CUP_M1245_Unarmed_Urban_CTRG	CUP_M1245_Unarmed_Base	2	Hunter SOV (Urban/unarmed)
+CfgVehicles	CUP_M1277_Base	CUP_M1240_Base		M1277 (CROWS)
+CfgVehicles	CUP_M1277_M134_AFU	CUP_M1277_M134_Base	2	M1277 (CROWS/Mk44 Minigun)
+CfgVehicles	CUP_M1277_M134_Base	CUP_M1277_Base		M1277 (CROWS/Mk44 Minigun)
+CfgVehicles	CUP_M1277_M134_USA_Desert	CUP_M1277_M134_Base	2	M1277 (CROWS/Mk44 Minigun)
+CfgVehicles	CUP_M1277_M134_USA_WDL	CUP_M1277_M134_Base	2	M1277 (CROWS/Mk44 Minigun)
+CfgVehicles	CUP_M1277_M2_AFU	CUP_M1277_M2_Base	2	M1277 (CROWS/M2)
+CfgVehicles	CUP_M1277_M2_Base	CUP_M1277_Base		M1277 (CROWS/M2)
+CfgVehicles	CUP_M1277_M2_LDF	CUP_M1277_M2_Base	2	Myśliwy (M2 CROWS)
+CfgVehicles	CUP_M1277_M2_USA_Desert	CUP_M1277_M2_Base	2	M1277 (CROWS/M2)
+CfgVehicles	CUP_M1277_M2_USA_WDL	CUP_M1277_M2_Base	2	M1277 (CROWS/M2)
+CfgVehicles	CUP_M1277_Mk19_AFU	CUP_M1277_Mk19_Base	2	M1277 (CROWS/Mk19)
+CfgVehicles	CUP_M1277_Mk19_Base	CUP_M1277_Base		M1277 (CROWS/Mk19)
+CfgVehicles	CUP_M1277_Mk19_LDFt	CUP_M1277_Mk19_Base	2	Myśliwy (Mk19 CROWS)
+CfgVehicles	CUP_M1277_Mk19_USA_Desert	CUP_M1277_Mk19_Base	2	M1277 (CROWS/Mk19)
+CfgVehicles	CUP_M1277_Mk19_USA_WDL	CUP_M1277_Mk19_Base	2	M1277 (CROWS/Mk19)
+CfgVehicles	CUP_M151_M2_Base	CUP_M151_base		M151A2 (M2)
+CfgVehicles	CUP_M151_Unarmed_Base	CUP_M151_Base		M151A2
+CfgVehicles	CUP_M151_base	Car_F		M151A2
+CfgVehicles	CUP_M163New_Base	CUP_M113New_Base		M163A1 VADS
+CfgVehicles	CUP_M163_Base	CUP_M113_Base		M163A1 VADS
+CfgVehicles	CUP_M1A2Abrams_Base	Tank_F		M1A2SEPv3
+CfgVehicles	CUP_M1A2Abrams_TUSK_Base	CUP_M1A2Abrams_Base		M1A2C (TUSK)
+CfgVehicles	CUP_M1A2Abrams_TUSK_II_Base	CUP_M1A2Abrams_TUSK_Base		M1A2C (TUSK II)
+CfgVehicles	CUP_M1A2_TUSK_base	CUP_M1_Abrams_base		
+CfgVehicles	CUP_M1Abramcs_M1A1SA_Base	CUP_M1Abrams_Base		M1A1SA
+CfgVehicles	CUP_M1Abrams_A2_Base	CUP_M1Abrams_Base		M1A2SEPv1
+CfgVehicles	CUP_M1Abrams_A2_TUSK_Base	CUP_M1Abrams_A2_Base		M1A2SEPv1 (TUSK)
+CfgVehicles	CUP_M1Abrams_A2_TUSK_II_Base	CUP_M1Abrams_A2_TUSK_Base		M1A2SEPv1 (TUSK II)
+CfgVehicles	CUP_M1Abrams_Base	Tank_F		M1A1SA
+CfgVehicles	CUP_M1Abrams_M1A1FEP_Base	CUP_M1Abrams_Base		M1A1FEP
+CfgVehicles	CUP_M1Abrams_M1A1FEP_F_TUSK_Base	CUP_M1Abrams_TUSK_Base		M1A1FEP (Full TUSK)
+CfgVehicles	CUP_M1Abrams_M1A1SA_TUSK_Base	CUP_M1Abrams_TUSK_Base		M1A1SA (TUSK)
+CfgVehicles	CUP_M1Abrams_M1A2SEP_Base	CUP_M1Abrams_A2_Base		M1A2SEPv1
+CfgVehicles	CUP_M1Abrams_M1A2SEP_TUSK_Base	CUP_M1Abrams_A2_TUSK_Base		M1A2SEPv1 (TUSK)
+CfgVehicles	CUP_M1Abrams_TUSK_Base	CUP_M1Abrams_Base		M1A2SA (TUSK)
+CfgVehicles	CUP_M1_Abrams_base	Tank_F		M1 Abrams
+CfgVehicles	CUP_M270_DPICM_Base	CUP_M270_HE_Base		M270 MLRS (DPICM)
+CfgVehicles	CUP_M270_HE_Base	Tank_F	0	M270 MLRS (HE)
+CfgVehicles	CUP_M2Bradley_Base	Tank_F	0	Bradley
+CfgVehicles	CUP_M60A3_Base	Tank_F	0	M60A3
+CfgVehicles	CUP_M60A3_TTS_Base	CUP_M60A3_Base		M60A3 TTS
+CfgVehicles	CUP_MCV80_Base	Tank_F	0	MCV-80 Warrior (BASE)
+CfgVehicles	CUP_MH47E_Wreck	Static	2	MH-47E Wreck (Water Wreck)
+CfgVehicles	CUP_MH47E_Wreck2	CUP_MH47E_Wreck	2	MH-47E Wreck (Light Damage)
+CfgVehicles	CUP_MH47E_base	Helicopter_Base_H	1	-
+CfgVehicles	CUP_MH60L_Dap_2x_AT_Base	CUP_MH60L_Dap_2x_Base		UH-60L DAP (ESSS2x/AT)
+CfgVehicles	CUP_MH60L_Dap_2x_Base	CUP_MH60L_Dap_4x_Base		MH-60L DAP (2 Stores)
+CfgVehicles	CUP_MH60L_Dap_2x_Dynamic_Base	CUP_Uh60_Base		MH-60L DAP (2 Stores)
+CfgVehicles	CUP_MH60L_Dap_2x_Escort_Base	CUP_MH60L_Dap_2x_Base		UH-60L DAP (ESSS2x/Escort)
+CfgVehicles	CUP_MH60L_Dap_2x_Multi_Base	CUP_MH60L_Dap_2x_Base		UH-60L DAP (ESSS2x/Multirole)
+CfgVehicles	CUP_MH60L_Dap_4x_AT_Base	CUP_MH60L_Dap_4x_Base		UH-60L DAP (ESSS4x/AT)
+CfgVehicles	CUP_MH60L_Dap_4x_Base	CUP_Uh60_Base		MH-60L DAP (4 Stores)
+CfgVehicles	CUP_MH60L_Dap_4x_Dynamic_Base	CUP_Uh60_Base		MH-60L DAP (4 Stores)
+CfgVehicles	CUP_MH60L_Dap_4x_Escort_Base	CUP_MH60L_Dap_4x_Base		UH-60L DAP (ESSS4x/Escort)
+CfgVehicles	CUP_MH60L_Dap_4x_Multi_Base	CUP_MH60L_Dap_4x_Base		UH-60L DAP (ESSS4x/Multirole)
+CfgVehicles	CUP_MH60S_Base	Helicopter_Base_H		MH-60S Seahawk
+CfgVehicles	CUP_MH60S_FFV_Base	CUP_MH60S_Base		MH-60S Seahawk (FFV)
+CfgVehicles	CUP_MH60S_Unarmed_Base	CUP_UH60_Unarmed_Base		UH-60M (Unarmed)
+CfgVehicles	CUP_MH60S_Unarmed_FFV_Base	CUP_Uh60_Unarmed_FFV_Base		UH-60M (Unarmed/FFV)
+CfgVehicles	CUP_MH60S_Unarmed_FFV_USN	CUP_MH60S_Unarmed_FFV_Base	2	MH-60S Seahawk (Unarmed/FFV)
+CfgVehicles	CUP_MH60S_Unarmed_USN	CUP_UH60_Unarmed_Base	2	MH-60S Seahawk (Unarmed)
+CfgVehicles	CUP_MH6_TRANSPORT	CUP_AH6_BASE	1	
+CfgVehicles	CUP_MI35_TOH_Base	CUP_Mi24_Base	0	
+CfgVehicles	CUP_MI6A_Base	Helicopter_Base_H	0	Mi-6A Hook (VIV)
+CfgVehicles	CUP_MI6T_Base	CUP_MI6A_Base		Mi-6T Hook
+CfgVehicles	CUP_MK10_Base	Ship_F		LCU Mk.10
+CfgVehicles	CUP_MQ9PredatorWreck	PlaneWreck	1	
+CfgVehicles	CUP_MQ9_Base	UAV		
+CfgVehicles	CUP_MQ9_Dyn_Base	CUP_MQ9_Base		MQ-9 Reaper
+CfgVehicles	CUP_MTLB_Base	Tank_F		MT-LB LV
+CfgVehicles	CUP_MTVR_Base	Car_F	0	MTVR
+CfgVehicles	CUP_MTVR_Reammo_Base	CUP_MTVR_Base	0	MTVR (Ammo)
+CfgVehicles	CUP_MTVR_Refuel_Base	CUP_MTVR_Base	0	MTVR (Refuel)
+CfgVehicles	CUP_MTVR_Repair_Base	CUP_MTVR_Base	0	MTVR (Repair)
+CfgVehicles	CUP_MV22Wreck	PlaneWreck	1	
+CfgVehicles	CUP_Mastiff_Base	Wheeled_APC_F		CUP_Mastiff_Base
+CfgVehicles	CUP_MerlinHC3_int_BAF_Wreck	HelicopterWreck	1	
+CfgVehicles	CUP_Merlin_HC3	CUP_B_Merlin_HC3_GB	1	Merlin HC3
+CfgVehicles	CUP_Merlin_HC3A_Armed_Base	CUP_Merlin_HC3_Armed_Base	1	Merlin HC3A (Armed)
+CfgVehicles	CUP_Merlin_HC3A_Base	CUP_Merlin_HC3_Base	1	Merlin HC3A
+CfgVehicles	CUP_Merlin_HC3_Armed_Base	CUP_Merlin_HC3_Base	1	Merlin HC3 (Armed)
+CfgVehicles	CUP_Merlin_HC3_Base	Helicopter_Base_H	1	Merlin HC3
+CfgVehicles	CUP_Merlin_HC3_FFV	CUP_B_Merlin_HC3_GB	1	Merlin HC3
+CfgVehicles	CUP_Merlin_HC3_Lux_Base	Helicopter_Base_H	1	EH101 Luxus Base
+CfgVehicles	CUP_Merlin_HC3_MED	CUP_B_Merlin_HC3_GB	1	Merlin HC3
+CfgVehicles	CUP_Merlin_HC3_VIV_Base	CUP_Merlin_HC3_Base	1	Merlin HC3 (VIV)
+CfgVehicles	CUP_Merlin_HM2_Base	CUP_Merlin_HC3_Base	1	Merlin HM2
+CfgVehicles	CUP_Merlin_Rescue_Base	Helicopter_Base_H	1	Merlin HC3
+CfgVehicles	CUP_Mi171Sh_Base	CUP_Mi8_base	0	Mi-8AMTSh (Rockets)
+CfgVehicles	CUP_Mi171Sh_Unarmed_Base	CUP_Mi171Sh_Base	0	Mi-8AMTSh (Unarmed)
+CfgVehicles	CUP_Mi24Wreck	HelicopterWreck	1	
+CfgVehicles	CUP_Mi24_Base	Helicopter_Base_H	0	Mi-24
+CfgVehicles	CUP_Mi24_D_Base	CUP_Mi24_Base	0	Mi-24D
+CfgVehicles	CUP_Mi24_D_Dynamic_Base	CUP_Mi24_Dynamic_Base	0	Mi-24D
+CfgVehicles	CUP_Mi24_D_MEV_Base	CUP_Mi24_Base	0	Mi-24D MEV
+CfgVehicles	CUP_Mi24_D_MEV_Dynamic_Base	CUP_Mi24_Dynamic_Base	0	Mi-24D MEV
+CfgVehicles	CUP_Mi24_Dynamic_Base	CUP_Mi24_Base	0	Mi-24D MEV
+CfgVehicles	CUP_Mi24_P_Base	CUP_Mi24_Base	0	Mi-24P
+CfgVehicles	CUP_Mi24_P_Dynamic_Base	CUP_Mi24_Dynamic_Base	0	Mi-24P
+CfgVehicles	CUP_Mi24_V_Base	CUP_Mi24_Base	0	Mi-24V
+CfgVehicles	CUP_Mi24_V_Dynamic_Base	CUP_Mi24_Dynamic_Base	0	Mi-24V
+CfgVehicles	CUP_Mi35_AT_Base	CUP_MI35_TOH_Base		Mi-24 Superhind Mk.III (Ataka)
+CfgVehicles	CUP_Mi35_Base	CUP_Mi24_Base	0	Mi-35
+CfgVehicles	CUP_Mi35_Dynamic_Base	CUP_Mi24_Dynamic_Base	0	Mi-35
+CfgVehicles	CUP_Mi35_Empty_Base	CUP_MI35_TOH_Base		Mi-24 Superhind Mk.III (Empty)
+CfgVehicles	CUP_Mi35_FAB_Base	CUP_MI35_TOH_Base		Mi-24 Superhind Mk.III (FAB-250)
+CfgVehicles	CUP_Mi35_S8_Base	CUP_MI35_TOH_Base		Mi-24 Superhind Mk.III (S8)
+CfgVehicles	CUP_Mi35_S8_GSh_Base	CUP_MI35_TOH_Base		Mi-24 Superhind Mk.III (S8/GSh-23)
+CfgVehicles	CUP_Mi35_TOH_Dynamic_Base	CUP_MI35_TOH_Base		Mi-24 Superhind Mk.III
+CfgVehicles	CUP_Mi6Wreck	HelicopterWreck	1	
+CfgVehicles	CUP_Mi8Wreck	HelicopterWreck	1	
+CfgVehicles	CUP_Mi8_MTV3_base	CUP_Mi8_base	0	Mi-8MTV3
+CfgVehicles	CUP_Mi8_VIV_base	CUP_Mi8_medevac_base		Mi-8AMT (VIV)
+CfgVehicles	CUP_Mi8_base	Helicopter_Base_H	0	STR_CUP_dn_Mi8MT_Kord_base
+CfgVehicles	CUP_Mi8_kord_base	CUP_Mi8_base	0	Mi-8MT (6P49)
+CfgVehicles	CUP_Mi8_medevac_base	CUP_Mi8_base		Mi-8AMT Medevac
+CfgVehicles	CUP_O_2S6M_RU	CUP_2S6M_Base	2	2S6M Tunguska-M
+CfgVehicles	CUP_O_2S6_RU	CUP_2S6_Base	2	
+CfgVehicles	CUP_O_AN2_TK	CUP_AN2_Base	2	Antonov An-2
+CfgVehicles	CUP_O_BM21_CHDKZ	CUP_BM21_Base	2	BM-21
+CfgVehicles	CUP_O_BM21_RU	CUP_BM21_Base	2	BM-21
+CfgVehicles	CUP_O_BM21_SLA	CUP_BM21_Base	2	BM-21
+CfgVehicles	CUP_O_BM21_TKA	CUP_BM21_Base	2	BM-21
+CfgVehicles	CUP_O_BMP1P_CSAT	CUP_BMP1P_Base	2	BMP-1P
+CfgVehicles	CUP_O_BMP1P_CSAT_T	CUP_BMP1P_Base	2	BMP-1P
+CfgVehicles	CUP_O_BMP1P_TKA	CUP_BMP1P_Base	2	BMP-1P
+CfgVehicles	CUP_O_BMP1_CSAT	CUP_BMP1_Base	2	
+CfgVehicles	CUP_O_BMP1_CSAT_T	CUP_BMP1_Base	2	
+CfgVehicles	CUP_O_BMP1_TKA	CUP_BMP1_Base	2	
+CfgVehicles	CUP_O_BMP2_AMB_CHDKZ	CUP_BMP2_Ambul_Base	2	BMP-2 Ambulance
+CfgVehicles	CUP_O_BMP2_AMB_CSAT	CUP_BMP2_Ambul_Base	2	BMP-2 Ambulance
+CfgVehicles	CUP_O_BMP2_AMB_CSAT_T	CUP_BMP2_Ambul_Base	2	BMP-2 Ambulance
+CfgVehicles	CUP_O_BMP2_AMB_RU	CUP_BMP2_Ambul_Base	2	BMP-2 Ambulance
+CfgVehicles	CUP_O_BMP2_AMB_TKA	CUP_BMP2_Ambul_Base	2	BMP-2 Ambulance
+CfgVehicles	CUP_O_BMP2_AMB_sla	CUP_BMP2_Ambul_Base	2	BMP-2 Ambulance
+CfgVehicles	CUP_O_BMP2_CHDKZ	CUP_BMP2_Base	2	BMP-2
+CfgVehicles	CUP_O_BMP2_CSAT	CUP_BMP2_Base	2	BMP-2
+CfgVehicles	CUP_O_BMP2_CSAT_T	CUP_BMP2_Base	2	BMP-2
+CfgVehicles	CUP_O_BMP2_RU	CUP_BMP2_Base	2	BMP-2
+CfgVehicles	CUP_O_BMP2_SLA	CUP_BMP2_Base	2	BMP-2
+CfgVehicles	CUP_O_BMP2_TKA	CUP_BMP2_Base	2	BMP-2
+CfgVehicles	CUP_O_BMP2_ZU_CSAT	CUP_BMP2_ZU_Base	2	BMP-2 ZU-23
+CfgVehicles	CUP_O_BMP2_ZU_CSAT_T	CUP_BMP2_ZU_Base	2	BMP-2 ZU-23
+CfgVehicles	CUP_O_BMP2_ZU_TKA	CUP_BMP2_ZU_Base	2	BMP-2 ZU-23
+CfgVehicles	CUP_O_BMP3_CSAT_T	CUP_BMP3_Base	2	
+CfgVehicles	CUP_O_BMP3_RU	CUP_BMP3_Base	2	
+CfgVehicles	CUP_O_BMP_HQ_CHDKZ	CUP_BMP2_HQ_Base	2	BMP-2K
+CfgVehicles	CUP_O_BMP_HQ_CSAT	CUP_BMP2_HQ_Base	2	BMP-2K
+CfgVehicles	CUP_O_BMP_HQ_CSAT_T	CUP_BMP2_HQ_Base	2	BMP-2K
+CfgVehicles	CUP_O_BMP_HQ_RU	CUP_BMP2_HQ_Base	2	BMP-2K
+CfgVehicles	CUP_O_BMP_HQ_TKA	CUP_BMP2_HQ_Base	2	BMP-2K
+CfgVehicles	CUP_O_BMP_HQ_sla	CUP_BMP2_HQ_Base	2	BMP-2K
+CfgVehicles	CUP_O_BRDM2_ATGM_CHDKZ	CUP_BRDM2_ATGM_Base	2	BRDM-2 (ATGM)
+CfgVehicles	CUP_O_BRDM2_ATGM_CSAT	CUP_BRDM2_ATGM_Base	2	BRDM-2 (ATGM)
+CfgVehicles	CUP_O_BRDM2_ATGM_CSAT_T	CUP_BRDM2_ATGM_Base	2	BRDM-2 (ATGM)
+CfgVehicles	CUP_O_BRDM2_ATGM_RUS	CUP_BRDM2_ATGM_Base	2	BRDM-2 (ATGM)
+CfgVehicles	CUP_O_BRDM2_ATGM_SLA	CUP_BRDM2_ATGM_Base	2	BRDM-2 (ATGM)
+CfgVehicles	CUP_O_BRDM2_ATGM_TKA	CUP_BRDM2_ATGM_Base	2	BRDM-2 (ATGM)
+CfgVehicles	CUP_O_BRDM2_CHDKZ	CUP_BRDM2_Base	2	
+CfgVehicles	CUP_O_BRDM2_CSAT	CUP_BRDM2_Base	2	
+CfgVehicles	CUP_O_BRDM2_CSAT_T	CUP_BRDM2_Base	2	
+CfgVehicles	CUP_O_BRDM2_HQ_CHDKZ	CUP_BRDM2_HQ_Base	2	BRDM-2 (HQ)
+CfgVehicles	CUP_O_BRDM2_HQ_CSAT	CUP_BRDM2_HQ_Base	2	BRDM-2 (HQ)
+CfgVehicles	CUP_O_BRDM2_HQ_CSAT_T	CUP_BRDM2_HQ_Base	2	BRDM-2 (HQ)
+CfgVehicles	CUP_O_BRDM2_HQ_RUS	CUP_BRDM2_HQ_Base	2	BRDM-2 (HQ)
+CfgVehicles	CUP_O_BRDM2_HQ_SLA	CUP_BRDM2_HQ_Base	2	BRDM-2 (HQ)
+CfgVehicles	CUP_O_BRDM2_HQ_TKA	CUP_BRDM2_HQ_Base	2	BRDM-2 (HQ)
+CfgVehicles	CUP_O_BRDM2_RUS	CUP_BRDM2_Base	2	
+CfgVehicles	CUP_O_BRDM2_SLA	CUP_BRDM2_Base	2	
+CfgVehicles	CUP_O_BRDM2_TKA	CUP_BRDM2_Base	2	
+CfgVehicles	CUP_O_BTR40_MG_TKA	CUP_BTR40_MG_base	2	
+CfgVehicles	CUP_O_BTR40_MG_TKM	CUP_BTR40_MG_base	2	
+CfgVehicles	CUP_O_BTR40_TKA	CUP_BTR40_base	2	BTR-40 (Unarmed)
+CfgVehicles	CUP_O_BTR40_TKM	CUP_BTR40_base	2	BTR-40 (Unarmed)
+CfgVehicles	CUP_O_BTR60_CHDKZ	CUP_BTR60_Base	2	BTR-60PB
+CfgVehicles	CUP_O_BTR60_CSAT	CUP_BTR60_Base	2	
+CfgVehicles	CUP_O_BTR60_Green_RU	CUP_BTR60_Base	2	BTR-60PB (Green)
+CfgVehicles	CUP_O_BTR60_RU	CUP_BTR60_Base	2	BTR-60PB (Woodland)
+CfgVehicles	CUP_O_BTR60_SLA	CUP_BTR60_Base	2	
+CfgVehicles	CUP_O_BTR60_TK	CUP_BTR60_Base	2	
+CfgVehicles	CUP_O_BTR60_Winter_RU	CUP_BTR60_Base	2	BTR-60PB (Winter)
+CfgVehicles	CUP_O_BTR80A_CAMO_RU	CUP_O_BTR80A_GREEN_RU	2	BTR-80A (Camo)
+CfgVehicles	CUP_O_BTR80A_CHDKZ	CUP_BTR80A_Base	2	BTR-80A
+CfgVehicles	CUP_O_BTR80A_CSAT	CUP_BTR80A_Base	2	BTR-80A
+CfgVehicles	CUP_O_BTR80A_CSAT_T	CUP_BTR80A_Base	2	BTR-80A
+CfgVehicles	CUP_O_BTR80A_DESERT_RU	CUP_O_BTR80A_GREEN_RU	2	BTR-80A (Desert)
+CfgVehicles	CUP_O_BTR80A_GREEN_RU	CUP_BTR80A_Base	2	BTR-80A (Green)
+CfgVehicles	CUP_O_BTR80A_SLA	CUP_BTR80A_Base	2	BTR-80A
+CfgVehicles	CUP_O_BTR80A_TK	CUP_BTR80A_Base	2	BTR-80A
+CfgVehicles	CUP_O_BTR80A_WINTER_RU	CUP_O_BTR80A_GREEN_RU	2	BTR-80A (Winter)
+CfgVehicles	CUP_O_BTR80_CAMO_RU	CUP_O_BTR80_GREEN_RU	2	BTR-80 (Camo)
+CfgVehicles	CUP_O_BTR80_CHDKZ	CUP_BTR80_Base	2	BTR-80
+CfgVehicles	CUP_O_BTR80_CSAT	CUP_BTR80_Base	2	BTR-80
+CfgVehicles	CUP_O_BTR80_CSAT_T	CUP_BTR80_Base	2	BTR-80
+CfgVehicles	CUP_O_BTR80_DESERT_RU	CUP_O_BTR80_GREEN_RU	2	BTR-80 (Desert)
+CfgVehicles	CUP_O_BTR80_GREEN_RU	CUP_BTR80_Base	2	BTR-80 (Green)
+CfgVehicles	CUP_O_BTR80_SLA	CUP_BTR80_Base	2	BTR-80
+CfgVehicles	CUP_O_BTR80_TK	CUP_BTR80_Base	2	BTR-80
+CfgVehicles	CUP_O_BTR80_WINTER_RU	CUP_O_BTR80_GREEN_RU	2	BTR-80 (Winter)
+CfgVehicles	CUP_O_BTR90_HQ_RU	CUP_BTR90_HQ_Base	2	BTR-90 (HQ)
+CfgVehicles	CUP_O_BTR90_RU	CUP_BTR90_base	2	BTR-90
+CfgVehicles	CUP_O_C130J_Cargo_TKA	CUP_C130J_VIV_Base	2	C-130J (VIV)
+CfgVehicles	CUP_O_C130J_TKA	CUP_C130J_Base	2	
+CfgVehicles	CUP_O_C47_SLA	CUP_C47_Base	2	Li-2
+CfgVehicles	CUP_O_Datsun_4seat	CUP_C_Datsun_4seat	2	Datsun 620 Pickup Woodland
+CfgVehicles	CUP_O_Datsun_AA	CUP_Datsun_AA_Base	2	Datsun 620 Pickup (AA)
+CfgVehicles	CUP_O_Datsun_AA_Random	CUP_O_Datsun_AA	2	Datsun 620 Pickup (AA) Woodland
+CfgVehicles	CUP_O_Datsun_PK	CUP_Datsun_PK_Base	2	Datsun 620 Pickup (PK)
+CfgVehicles	CUP_O_Datsun_PK_Random	CUP_Datsun_PK_Base	2	Datsun 620 Pickup (PK) Woodland
+CfgVehicles	CUP_O_GAZ_Vodnik_AGS_RU	CUP_GAZ_Vodnik_AGS_Base	2	GAZ-3937 Vodnik (AGS-30/PKM)
+CfgVehicles	CUP_O_GAZ_Vodnik_BPPU_RU	CUP_GAZ_Vodnik_BPPU_Base	2	GAZ-3937 Vodnik (BPPU)
+CfgVehicles	CUP_O_GAZ_Vodnik_KPVT_RU	CUP_GAZ_Vodnik_KPVT_Base	2	GAZ-3937 Vodnik (KPVT)
+CfgVehicles	CUP_O_GAZ_Vodnik_MedEvac_RU	CUP_GAZ_Vodnik_MedEvac_Base	2	GAZ-3937 Vodnik (Medical)
+CfgVehicles	CUP_O_GAZ_Vodnik_PK_RU	CUP_GAZ_Vodnik_Base	2	
+CfgVehicles	CUP_O_GAZ_Vodnik_Unarmed_RU	CUP_GAZ_Vodnik_Unarmed_Base	2	GAZ-3937 Vodnik
+CfgVehicles	CUP_O_Hilux_AGS30_CHDKZ	CUP_Hilux_AGS30_Base	2	Hilux (AGS-30)
+CfgVehicles	CUP_O_Hilux_AGS30_OPF_G_F	CUP_Hilux_AGS30_Base	2	Hilux (AGS-30)
+CfgVehicles	CUP_O_Hilux_AGS30_TK_INS	CUP_Hilux_AGS30_Base	2	Hilux (AGS-30)
+CfgVehicles	CUP_O_Hilux_BMP1_OPF_G_F	CUP_Hilux_BMP1_Base	2	Hilux (BMP-1)
+CfgVehicles	CUP_O_Hilux_BMP1_TK_INS	CUP_Hilux_BMP1_Base	2	Hilux (BMP-1)
+CfgVehicles	CUP_O_Hilux_DSHKM_CHDKZ	CUP_Hilux_DSHKM_Base	2	Hilux (DShKM)
+CfgVehicles	CUP_O_Hilux_DSHKM_OPF_G_F	CUP_Hilux_DSHKM_Base	2	Hilux (DShKM)
+CfgVehicles	CUP_O_Hilux_DSHKM_TK_INS	CUP_Hilux_DSHKM_Base	2	Hilux (DShKM)
+CfgVehicles	CUP_O_Hilux_M2_OPF_G_F	CUP_Hilux_M2_Base	2	Hilux (M2)
+CfgVehicles	CUP_O_Hilux_M2_TK_INS	CUP_Hilux_M2_Base	2	Hilux (M2)
+CfgVehicles	CUP_O_Hilux_MLRS_CHDKZ	CUP_Hilux_MLRS_Base	2	Hilux (MLRS)
+CfgVehicles	CUP_O_Hilux_MLRS_OPF_G_F	CUP_Hilux_MLRS_Base	2	Hilux (MLRS)
+CfgVehicles	CUP_O_Hilux_MLRS_TK_INS	CUP_Hilux_MLRS_Base	2	Hilux (MLRS)
+CfgVehicles	CUP_O_Hilux_SPG9_CHDKZ	CUP_Hilux_SPG9_Base	2	Hilux (SPG-9)
+CfgVehicles	CUP_O_Hilux_SPG9_OPF_G_F	CUP_Hilux_SPG9_Base	2	Hilux (SPG-9)
+CfgVehicles	CUP_O_Hilux_SPG9_TK_INS	CUP_Hilux_SPG9_Base	2	Hilux (SPG-9)
+CfgVehicles	CUP_O_Hilux_UB32_CHDKZ	CUP_Hilux_UB32_Base	2	Hilux (UB-32)
+CfgVehicles	CUP_O_Hilux_UB32_OPF_G_F	CUP_Hilux_UB32_Base	2	Hilux (UB-32)
+CfgVehicles	CUP_O_Hilux_UB32_TK_INS	CUP_Hilux_UB32_Base	2	Hilux (UB-32)
+CfgVehicles	CUP_O_Hilux_armored_AGS30_OPF_G_F	CUP_Hilux_armored_AGS30_Base	2	Hilux Armored (AGS-30)
+CfgVehicles	CUP_O_Hilux_armored_AGS30_TK_INS	CUP_Hilux_armored_AGS30_Base	2	Hilux Armored (AGS-30)
+CfgVehicles	CUP_O_Hilux_armored_BMP1_OPF_G_F	CUP_Hilux_armored_BMP1_Base	2	Hilux Armored (BMP-1)
+CfgVehicles	CUP_O_Hilux_armored_BMP1_TK_INS	CUP_Hilux_armored_BMP1_Base	2	Hilux Armored (BMP-1)
+CfgVehicles	CUP_O_Hilux_armored_BTR60_OPF_G_F	CUP_Hilux_armored_BTR60_Base	2	Hilux Armored (BTR-60)
+CfgVehicles	CUP_O_Hilux_armored_BTR60_TK_INS	CUP_Hilux_armored_BTR60_Base	2	Hilux Armored (BTR-60)
+CfgVehicles	CUP_O_Hilux_armored_DSHKM_OPF_G_F	CUP_Hilux_armored_DSHKM_Base	2	Hilux Armored (DShKM)
+CfgVehicles	CUP_O_Hilux_armored_DSHKM_TK_INS	CUP_Hilux_armored_DSHKM_Base	2	Hilux Armored (DShKM)
+CfgVehicles	CUP_O_Hilux_armored_M2_OPF_G_F	CUP_Hilux_armored_M2_Base	2	Hilux Armored (M2)
+CfgVehicles	CUP_O_Hilux_armored_M2_TK_INS	CUP_Hilux_armored_M2_Base	2	Hilux Armored (M2)
+CfgVehicles	CUP_O_Hilux_armored_MLRS_OPF_G_F	CUP_Hilux_armored_MLRS_Base	2	Hilux Armored (MLRS)
+CfgVehicles	CUP_O_Hilux_armored_MLRS_TK_INS	CUP_Hilux_armored_MLRS_Base	2	Hilux Armored (MLRS)
+CfgVehicles	CUP_O_Hilux_armored_SPG9_OPF_G_F	CUP_Hilux_armored_SPG9_Base	2	Hilux Armored (SPG-9)
+CfgVehicles	CUP_O_Hilux_armored_SPG9_TK_INS	CUP_Hilux_armored_SPG9_Base	2	Hilux Armored (SPG-9)
+CfgVehicles	CUP_O_Hilux_armored_UB32_OPF_G_F	CUP_Hilux_armored_UB32_Base	2	Hilux Armored (UB-32)
+CfgVehicles	CUP_O_Hilux_armored_UB32_TK_INS	CUP_Hilux_armored_UB32_Base	2	Hilux Armored (UB-32)
+CfgVehicles	CUP_O_Hilux_armored_igla_OPF_G_F	CUP_Hilux_armored_igla_Base	2	Hilux Armored (Igla)
+CfgVehicles	CUP_O_Hilux_armored_igla_TK_INS	CUP_Hilux_armored_igla_Base	2	Hilux Armored (Igla)
+CfgVehicles	CUP_O_Hilux_armored_metis_OPF_G_F	CUP_Hilux_armored_metis_Base	2	Hilux Armored (Metis)
+CfgVehicles	CUP_O_Hilux_armored_metis_TK_INS	CUP_Hilux_armored_metis_Base	2	Hilux Armored (Metis)
+CfgVehicles	CUP_O_Hilux_armored_podnos_OPF_G_F	CUP_Hilux_armored_podnos_Base	2	Hilux Armored (Podnos)
+CfgVehicles	CUP_O_Hilux_armored_podnos_TK_INS	CUP_Hilux_armored_podnos_Base	2	Hilux Armored (Podnos)
+CfgVehicles	CUP_O_Hilux_armored_unarmed_OPF_G_F	CUP_Hilux_armored_unarmed_Base	2	Hilux Full Armor Mode
+CfgVehicles	CUP_O_Hilux_armored_unarmed_TK_INS	CUP_Hilux_armored_unarmed_Base	2	Hilux Full Armor Mode
+CfgVehicles	CUP_O_Hilux_armored_zu23_OPF_G_F	CUP_Hilux_armored_zu23_Base	2	Hilux Armored (ZU-23-2)
+CfgVehicles	CUP_O_Hilux_armored_zu23_TK_INS	CUP_Hilux_armored_zu23_Base	2	Hilux Armored (ZU-23-2)
+CfgVehicles	CUP_O_Hilux_btr60_OPF_G_F	CUP_Hilux_btr60_Base	2	Hilux (BTR-60)
+CfgVehicles	CUP_O_Hilux_btr60_TK_INS	CUP_Hilux_btr60_Base	2	Hilux (BTR-60)
+CfgVehicles	CUP_O_Hilux_igla_CHDKZ	CUP_Hilux_igla_Base	2	Hilux (Igla)
+CfgVehicles	CUP_O_Hilux_igla_OPF_G_F	CUP_Hilux_igla_Base	2	Hilux (Igla)
+CfgVehicles	CUP_O_Hilux_igla_TK_INS	CUP_Hilux_igla_Base	2	Hilux (Igla)
+CfgVehicles	CUP_O_Hilux_metis_CHDKZ	CUP_Hilux_metis_Base	2	Hilux (Metis)
+CfgVehicles	CUP_O_Hilux_metis_OPF_G_F	CUP_Hilux_metis_Base	2	Hilux (Metis)
+CfgVehicles	CUP_O_Hilux_metis_TK_INS	CUP_Hilux_metis_Base	2	Hilux (Metis)
+CfgVehicles	CUP_O_Hilux_podnos_CHDKZ	CUP_Hilux_podnos_Base	2	Hilux (Podnos)
+CfgVehicles	CUP_O_Hilux_podnos_OPF_G_F	CUP_Hilux_podnos_Base	2	Hilux (Podnos)
+CfgVehicles	CUP_O_Hilux_podnos_TK_INS	CUP_Hilux_podnos_Base	2	Hilux (Podnos)
+CfgVehicles	CUP_O_Hilux_unarmed_CHDKZ	CUP_Hilux_unarmed_Base	2	Hilux
+CfgVehicles	CUP_O_Hilux_unarmed_CR_CIV	CUP_Hilux_unarmed_Base	2	Hilux
+CfgVehicles	CUP_O_Hilux_unarmed_CR_CIV_Red	CUP_O_Hilux_unarmed_CR_CIV	2	Hilux (Red)
+CfgVehicles	CUP_O_Hilux_unarmed_CR_CIV_Tan	CUP_O_Hilux_unarmed_CR_CIV	2	Hilux (Tan)
+CfgVehicles	CUP_O_Hilux_unarmed_CR_CIV_White	CUP_O_Hilux_unarmed_CR_CIV	2	Hilux (White)
+CfgVehicles	CUP_O_Hilux_unarmed_OPF_G_F	CUP_Hilux_unarmed_Base	2	Hilux
+CfgVehicles	CUP_O_Hilux_unarmed_TK_CIV	CUP_Hilux_unarmed_Base	2	Hilux
+CfgVehicles	CUP_O_Hilux_unarmed_TK_CIV_Red	CUP_O_Hilux_unarmed_TK_CIV	2	Hilux (Red)
+CfgVehicles	CUP_O_Hilux_unarmed_TK_CIV_Tan	CUP_O_Hilux_unarmed_TK_CIV	2	Hilux (Tan)
+CfgVehicles	CUP_O_Hilux_unarmed_TK_CIV_White	CUP_O_Hilux_unarmed_TK_CIV	2	Hilux (White)
+CfgVehicles	CUP_O_Hilux_unarmed_TK_INS	CUP_Hilux_unarmed_Base	2	Hilux
+CfgVehicles	CUP_O_Hilux_zu23_CHDKZ	CUP_Hilux_zu23_Base	2	Hilux (ZU-23-2)
+CfgVehicles	CUP_O_Hilux_zu23_OPF_G_F	CUP_Hilux_zu23_Base	2	Hilux (ZU-23-2)
+CfgVehicles	CUP_O_Hilux_zu23_TK_INS	CUP_Hilux_zu23_Base	2	Hilux (ZU-23-2)
+CfgVehicles	CUP_O_Ka50_AA_RU	CUP_KA50_AA_Base	1	Ka-50 Black Shark (AA)
+CfgVehicles	CUP_O_Ka50_AA_SLA	CUP_KA50_AA_Base	1	Ka-50 Black Shark (AA)
+CfgVehicles	CUP_O_Ka50_DL_RU	CUP_KA50_Dynamic_Base	2	Ka-50 Black Shark
+CfgVehicles	CUP_O_Ka50_DL_SLA	CUP_KA50_Dynamic_Base	2	Ka-50 Black Shark
+CfgVehicles	CUP_O_Ka50_RU	CUP_KA50_Base	1	
+CfgVehicles	CUP_O_Ka50_SLA	CUP_KA50_Base	1	
+CfgVehicles	CUP_O_Ka52_Blk_RU	CUP_Ka52_Dynamic_Base	1	Ka-52 (Black)
+CfgVehicles	CUP_O_Ka52_GreyCamo_RU	CUP_Ka52_Dynamic_Base	1	Ka-52 (Grey Camo)
+CfgVehicles	CUP_O_Ka52_Grey_RU	CUP_Ka52_Dynamic_Base	1	Ka-52 (Grey)
+CfgVehicles	CUP_O_Ka52_RU	CUP_Ka52_Dynamic_Base	2	
+CfgVehicles	CUP_O_Ka60_Blk_CSAT	CUP_Ka60_Base	2	Ka-60 Kasatka Black (Rockets)
+CfgVehicles	CUP_O_Ka60_GL_Blk_CSAT	CUP_Ka60_GL_BASE	2	Ka-60 Kasatka Black (Rockets - M32)
+CfgVehicles	CUP_O_Ka60_GL_Hex_CSAT	CUP_Ka60_GL_BASE	2	Ka-60 Kasatka Hex (Rockets - M32)
+CfgVehicles	CUP_O_Ka60_GL_Whale_CSAT	CUP_Ka60_GL_BASE	2	Ka-60 Kasatka Whale (Rockets - M32)
+CfgVehicles	CUP_O_Ka60_Grey_RU	CUP_Ka60_Base	2	Ka-60 Kasatka Grey (Rockets)
+CfgVehicles	CUP_O_Ka60_Hex_CSAT	CUP_Ka60_Base	2	Ka-60 Kasatka Hex (Rockets)
+CfgVehicles	CUP_O_Ka60_Whale_CSAT	CUP_Ka60_Base	2	Ka-60 Kasatka Whale (Rockets)
+CfgVehicles	CUP_O_Kamaz_Open_RU	CUP_Kamaz_5350_Open_Base	2	Kamaz 5350 (Open)
+CfgVehicles	CUP_O_Kamaz_RU	CUP_Kamaz_5350_Base	2	Kamaz 5350
+CfgVehicles	CUP_O_Kamaz_Reammo_RU	CUP_Kamaz_5350_Reammo_Base	2	Kamaz 5350 (Ammo)
+CfgVehicles	CUP_O_Kamaz_Refuel_RU	CUP_Kamaz_5350_Refuel_Base	2	Kamaz 5350 (Fuel)
+CfgVehicles	CUP_O_Kamaz_Repair_RU	CUP_Kamaz_5350_Repair_Base	2	Kamaz 5350 (Repair)
+CfgVehicles	CUP_O_L39_BMB_TK	CUP_L39_BMB_Base	1	L-39ZA (BMB)
+CfgVehicles	CUP_O_L39_CAP_TK	CUP_L39_CAP_Base	1	L-39ZA (CAP)
+CfgVehicles	CUP_O_L39_RKT_TK	CUP_L39_RKT_Base	1	L-39ZA (RKT)
+CfgVehicles	CUP_O_L39_TK	CUP_L39_DYN_Base	2	L-39ZA
+CfgVehicles	CUP_O_LCVP_SLA	CUP_LCVP_Base	2	LCVP
+CfgVehicles	CUP_O_LCVP_VIV_SLA	CUP_LCVP_VIV_Base	2	LCVP (VIV)
+CfgVehicles	CUP_O_LR_AA_TKA	CUP_LR_AA_Base	2	Land Rover 110 (AA)
+CfgVehicles	CUP_O_LR_AA_TKM	CUP_LR_AA_Base	2	Land Rover 110 (AA)
+CfgVehicles	CUP_O_LR_Ambulance_TKA	CUP_LR_Ambulance_Base	2	Land Rover 110 (Ambulance)
+CfgVehicles	CUP_O_LR_MG_TKA	CUP_LR_MG_Base	2	Land Rover 110 (M2)
+CfgVehicles	CUP_O_LR_MG_TKM	CUP_LR_MG_Base	2	Land Rover 110 (M2)
+CfgVehicles	CUP_O_LR_SPG9_TKA	CUP_LR_SPG9_Base	2	Land Rover 110 (SPG-9)
+CfgVehicles	CUP_O_LR_SPG9_TKM	CUP_LR_SPG9_Base	2	Land Rover 110 (SPG-9)
+CfgVehicles	CUP_O_LR_Transport_TKA	CUP_LR_Transport_Base	2	
+CfgVehicles	CUP_O_LR_Transport_TKM	CUP_LR_Transport_Base	2	
+CfgVehicles	CUP_O_M113A3_HQ_TKA	CUP_M113A3_HQ_Base	2	M113A3 HQ
+CfgVehicles	CUP_O_M113A3_Med_TKA	CUP_B_M113A3_Med_USA	2	M113A3 MEV
+CfgVehicles	CUP_O_M113A3_Reammo_TKA	CUP_M113A3_Reammo_Base	2	M113A3 (Ammo)
+CfgVehicles	CUP_O_M113A3_Repair_TKA	CUP_M113A3_Repair_Base	2	M113A3 (Repair)
+CfgVehicles	CUP_O_M113A3_TKA	CUP_M113A3_Base	2	M113A3
+CfgVehicles	CUP_O_M113_Med_TKA	CUP_M113_Med_Base	1	M113A3 Ambulance
+CfgVehicles	CUP_O_M113_TKA	CUP_M113_Base	1	
+CfgVehicles	CUP_O_MI6A_CHDKZ	CUP_MI6A_Base	2	
+CfgVehicles	CUP_O_MI6A_CSAT_T	CUP_MI6A_Base	2	
+CfgVehicles	CUP_O_MI6A_RU	CUP_MI6A_Base	2	
+CfgVehicles	CUP_O_MI6A_SLA	CUP_MI6A_Base	2	
+CfgVehicles	CUP_O_MI6A_TKA	CUP_MI6A_Base	2	
+CfgVehicles	CUP_O_MI6T_CHDKZ	CUP_MI6T_Base	2	Mi-6T Hook
+CfgVehicles	CUP_O_MI6T_CSAT_T	CUP_MI6T_Base	2	Mi-6T Hook
+CfgVehicles	CUP_O_MI6T_RU	CUP_MI6T_Base	2	Mi-6T Hook
+CfgVehicles	CUP_O_MI6T_SLA	CUP_MI6T_Base	2	Mi-6T Hook
+CfgVehicles	CUP_O_MI6T_TKA	CUP_MI6T_Base	2	Mi-6T Hook
+CfgVehicles	CUP_O_MTLB_pk_ChDKZ	CUP_MTLB_Base	2	
+CfgVehicles	CUP_O_MTLB_pk_Green_RU	CUP_MTLB_Base	2	MT-LB LV (Green)
+CfgVehicles	CUP_O_MTLB_pk_SLA	CUP_MTLB_Base	2	
+CfgVehicles	CUP_O_MTLB_pk_TKA	CUP_MTLB_Base	2	
+CfgVehicles	CUP_O_MTLB_pk_TK_MILITIA	CUP_MTLB_Base	2	
+CfgVehicles	CUP_O_MTLB_pk_WDL_RU	CUP_MTLB_Base	2	MT-LB LV (Camo)
+CfgVehicles	CUP_O_MTLB_pk_Winter_RU	CUP_MTLB_Base	2	MT-LB LV (Winter)
+CfgVehicles	CUP_O_Mi17_TK	CUP_Mi8_base	2	Mi-8MT
+CfgVehicles	CUP_O_Mi17_VIV_TK	CUP_Mi8_VIV_base	2	Mi-8MT (VIV)
+CfgVehicles	CUP_O_Mi24_D_CSAT_T	CUP_Mi24_D_Base	1	Mi-24D
+CfgVehicles	CUP_O_Mi24_D_Dynamic_CSAT_T	CUP_Mi24_D_Dynamic_Base	2	Mi-24D
+CfgVehicles	CUP_O_Mi24_D_Dynamic_SLA	CUP_Mi24_D_Dynamic_Base	2	Mi-24D
+CfgVehicles	CUP_O_Mi24_D_Dynamic_TK	CUP_Mi24_D_Dynamic_Base	2	Mi-24D
+CfgVehicles	CUP_O_Mi24_D_SLA	CUP_Mi24_D_Base	1	Mi-24D
+CfgVehicles	CUP_O_Mi24_D_TK	CUP_Mi24_D_Base	1	Mi-24D
+CfgVehicles	CUP_O_Mi24_Mk3_AT_CSAT_T	CUP_Mi35_AT_Base	1	Mi-24 Superhind Mk.III (AT)
+CfgVehicles	CUP_O_Mi24_Mk3_CSAT_T	CUP_Mi35_TOH_Dynamic_Base	2	Mi-24 Superhind Mk.III
+CfgVehicles	CUP_O_Mi24_Mk3_Empty_CSAT_T	CUP_Mi35_Empty_Base	1	Mi-24 Superhind Mk.III (GI-2)
+CfgVehicles	CUP_O_Mi24_Mk3_FAB_CSAT_T	CUP_Mi35_FAB_Base	1	Mi-24 Superhind Mk.III (FAB-250)
+CfgVehicles	CUP_O_Mi24_Mk3_S8_GSh_CSAT_T	CUP_Mi35_S8_GSh_Base	1	Mi-24 Superhind Mk.III (S8/GSh-23)
+CfgVehicles	CUP_O_Mi24_Mk4_AT_CSAT_T	CUP_O_Mi24_Mk3_AT_CSAT_T	1	Mi-24 Superhind Mk.IV (AT)
+CfgVehicles	CUP_O_Mi24_Mk4_CSAT_T	CUP_O_Mi24_Mk3_CSAT_T	2	Mi-24 Superhind Mk.IV (S8)
+CfgVehicles	CUP_O_Mi24_Mk4_Empty_CSAT_T	CUP_O_Mi24_Mk3_Empty_CSAT_T	1	Mi-24 Superhind Mk.IV (GI-2)
+CfgVehicles	CUP_O_Mi24_Mk4_FAB_CSAT_T	CUP_O_Mi24_Mk3_FAB_CSAT_T	1	Mi-24 Superhind Mk.IV (FAB-250)
+CfgVehicles	CUP_O_Mi24_Mk4_S8_GSh_CSAT_T	CUP_O_Mi24_Mk3_S8_GSh_CSAT_T	1	Mi-24 Superhind Mk.IV (S8/GSh-23)
+CfgVehicles	CUP_O_Mi24_P_CSAT_T	CUP_Mi24_P_Base	1	Mi-24P
+CfgVehicles	CUP_O_Mi24_P_Dynamic_CSAT_T	CUP_Mi24_P_Dynamic_Base	2	Mi-24P
+CfgVehicles	CUP_O_Mi24_P_Dynamic_RU	CUP_Mi24_P_Dynamic_Base	2	Mi-24P
+CfgVehicles	CUP_O_Mi24_P_RU	CUP_Mi24_P_Base	1	Mi-24P
+CfgVehicles	CUP_O_Mi24_V_CSAT_T	CUP_Mi24_V_Base	1	Mi-24V
+CfgVehicles	CUP_O_Mi24_V_Dynamic_CSAT_T	CUP_Mi24_V_Dynamic_Base	2	Mi-24V
+CfgVehicles	CUP_O_Mi24_V_Dynamic_RU	CUP_Mi24_V_Dynamic_Base	2	Mi-24V
+CfgVehicles	CUP_O_Mi24_V_RU	CUP_Mi24_V_Base	1	Mi-24V
+CfgVehicles	CUP_O_Mi8AMT_RU	CUP_Mi8_base	2	Mi-8AMT
+CfgVehicles	CUP_O_Mi8MT_kord_RU	CUP_Mi8_kord_base	0	Mi-8MT (6P49)
+CfgVehicles	CUP_O_Mi8MT_kord_SLA_3	CUP_Mi8_kord_base	0	Mi-8MT (6P49)
+CfgVehicles	CUP_O_Mi8_CHDKZ	CUP_Mi8_base	2	Mi-8MT
+CfgVehicles	CUP_O_Mi8_RU	CUP_Mi8_MTV3_base	2	Mi-8MTV3
+CfgVehicles	CUP_O_Mi8_SLA_1	CUP_Mi8_base	2	Mi-8MT
+CfgVehicles	CUP_O_Mi8_SLA_2	CUP_Mi8_MTV3_base	2	Mi-8MTV3
+CfgVehicles	CUP_O_Mi8_VIV_CHDKZ	CUP_Mi8_VIV_base	2	Mi-8MT (VIV)
+CfgVehicles	CUP_O_Mi8_VIV_RU	CUP_Mi8_VIV_base	2	Mi-8AMT (VIV)
+CfgVehicles	CUP_O_Mi8_VIV_SLA	CUP_Mi8_VIV_base	2	Mi-8AMT (VIV)
+CfgVehicles	CUP_O_Mi8_medevac_CHDKZ	CUP_Mi8_medevac_base	2	Mi-8MT Medevac
+CfgVehicles	CUP_O_Mi8_medevac_RU	CUP_Mi8_medevac_base	2	Mi-8AMT Medevac
+CfgVehicles	CUP_O_PBX_RU	Rubber_duck_base_F	2	PBX
+CfgVehicles	CUP_O_PBX_SLA	CUP_O_PBX_RU	2	PBX
+CfgVehicles	CUP_O_Pchela1T_RU	CUP_Pchela1T_Base	2	Pchela-1T
+CfgVehicles	CUP_O_SU34_AGM_CSAT	CUP_SU34_AGM_Base	1	Su-34 (AGM)
+CfgVehicles	CUP_O_SU34_AGM_RU	CUP_SU34_AGM_Base	1	Su-34 (AGM)
+CfgVehicles	CUP_O_SU34_AGM_SLA	CUP_SU34_AGM_Base	1	Su-34 (AGM)
+CfgVehicles	CUP_O_SU34_CSAT	CUP_SU34_Dynamic_Base	2	Su-34
+CfgVehicles	CUP_O_SU34_LGB_CSAT	CUP_SU34_LGB_Base	1	Su-34 (LGB)
+CfgVehicles	CUP_O_SU34_LGB_RU	CUP_SU34_LGB_Base	1	Su-34 (LGB)
+CfgVehicles	CUP_O_SU34_LGB_SLA	CUP_SU34_LGB_Base	1	Su-34 (LGB)
+CfgVehicles	CUP_O_SU34_RU	CUP_SU34_Dynamic_Base	2	Su-34
+CfgVehicles	CUP_O_SU34_SLA	CUP_SU34_Dynamic_Base	2	Su-34
+CfgVehicles	CUP_O_SUV_TKA	CUP_SUV_Unarmed_Base	2	SUV
+CfgVehicles	CUP_O_Su25_CSAT_T	CUP_Su25_base	1	Su-25 Frogfoot
+CfgVehicles	CUP_O_Su25_Dyn_CSAT_T	CUP_Su25_Dyn_Base	2	Su-25 Frogfoot
+CfgVehicles	CUP_O_Su25_Dyn_RU	CUP_Su25_Dyn_Base	2	Su-25T Frogfoot
+CfgVehicles	CUP_O_Su25_Dyn_SLA	CUP_Su25_Dyn_Base	2	Su-25 Frogfoot
+CfgVehicles	CUP_O_Su25_Dyn_TKA	CUP_Su25_Dyn_Base	2	Su-25 Frogfoot
+CfgVehicles	CUP_O_Su25_RU_1	CUP_Su25_GBU_base	1	Su-25T Frogfoot
+CfgVehicles	CUP_O_Su25_RU_2	CUP_Su25_AT_base	1	Su-25TM Frogfoot
+CfgVehicles	CUP_O_Su25_RU_3	CUP_Su25_base	1	Su-25 Frogfoot
+CfgVehicles	CUP_O_Su25_SLA	CUP_Su25_base	1	Su-25 Frogfoot
+CfgVehicles	CUP_O_Su25_TKA	CUP_Su25_base	1	Su-25 Frogfoot
+CfgVehicles	CUP_O_T34_TKA	CUP_T34_Base	2	
+CfgVehicles	CUP_O_T55_CHDKZ	CUP_T55_Base	2	
+CfgVehicles	CUP_O_T55_CSAT	CUP_T55_Base	2	
+CfgVehicles	CUP_O_T55_CSAT_T	CUP_T55_Base	2	
+CfgVehicles	CUP_O_T55_SLA	CUP_T55_Base	2	
+CfgVehicles	CUP_O_T55_TK	CUP_T55_Base	2	
+CfgVehicles	CUP_O_T72_CHDKZ	CUP_T72_Base	2	
+CfgVehicles	CUP_O_T72_CSAT	CUP_T72_Base	2	
+CfgVehicles	CUP_O_T72_CSAT_T	CUP_T72_Base	2	
+CfgVehicles	CUP_O_T72_RU	CUP_T72_Base	2	
+CfgVehicles	CUP_O_T72_SLA	CUP_T72_Base	2	
+CfgVehicles	CUP_O_T72_TKA	CUP_T72_Base	2	
+CfgVehicles	CUP_O_T90MS_CSAT	CUP_T90MS_Base	2	T-90MS Tagil
+CfgVehicles	CUP_O_T90MS_CSAT_T	CUP_T90MS_Base	2	T-90MS Tagil
+CfgVehicles	CUP_O_T90M_CAMO_RU	CUP_O_T90M_RU	2	T-90M Proryv-3 (Camo)
+CfgVehicles	CUP_O_T90M_DESERT_RU	CUP_O_T90M_RU	2	T-90M Proryv-3 (Desert Geometric)
+CfgVehicles	CUP_O_T90M_RU	CUP_T90M_Base	2	T-90M Proryv-3
+CfgVehicles	CUP_O_T90M_WINTER_RU	CUP_O_T90M_RU	2	T-90M Proryv-3 (Winter Geometric)
+CfgVehicles	CUP_O_T90_RU	CUP_T90_Base	2	
+CfgVehicles	CUP_O_TT650_CHDKZ	CUP_TT650_Base	2	TT650
+CfgVehicles	CUP_O_TT650_TKA	CUP_TT650_Base	2	TT650
+CfgVehicles	CUP_O_Tigr_233011_CHDKZ	CUP_Tigr_233011_Base	2	GAZ-233011 Tigr
+CfgVehicles	CUP_O_Tigr_233011_DESERT_RU	CUP_Tigr_233011_Base	2	GAZ-233011 Tigr (Desert)
+CfgVehicles	CUP_O_Tigr_233011_GREEN_RU	CUP_Tigr_233011_Base	2	GAZ-233011 Tigr
+CfgVehicles	CUP_O_Tigr_233011_RU	CUP_Tigr_233011_Base	2	GAZ-233011 Tigr (Camo)
+CfgVehicles	CUP_O_Tigr_233011_SLA	CUP_Tigr_233011_Base	2	GAZ-233011 Tigr
+CfgVehicles	CUP_O_Tigr_233011_TKA	CUP_Tigr_233011_Base	2	GAZ-233011 Tigr
+CfgVehicles	CUP_O_Tigr_233011_WINTER_RU	CUP_Tigr_233011_Base	2	GAZ-233011 Tigr (Winter)
+CfgVehicles	CUP_O_Tigr_233014_CHDKZ	CUP_Tigr_233014_u_Base	2	GAZ-233014 Tigr STS
+CfgVehicles	CUP_O_Tigr_233014_DESERT_PK_RU	CUP_Tigr_233014_PK_Base	2	GAZ-233014 Tigr STS (PK/Desert)
+CfgVehicles	CUP_O_Tigr_233014_DESERT_RU	CUP_Tigr_233014_u_Base	2	GAZ-233014 Tigr STS (Desert)
+CfgVehicles	CUP_O_Tigr_233014_GREEN_PK_RU	CUP_Tigr_233014_PK_Base	2	GAZ-233014 Tigr STS (PK)
+CfgVehicles	CUP_O_Tigr_233014_GREEN_RU	CUP_Tigr_233014_u_Base	2	GAZ-233014 Tigr STS
+CfgVehicles	CUP_O_Tigr_233014_PK_CHDKZ	CUP_Tigr_233014_PK_Base	2	GAZ-233014 Tigr STS (PK)
+CfgVehicles	CUP_O_Tigr_233014_PK_RU	CUP_Tigr_233014_PK_Base	2	GAZ-233014 Tigr STS (Camo/PK)
+CfgVehicles	CUP_O_Tigr_233014_PK_SLA	CUP_Tigr_233014_PK_Base	2	GAZ-233014 Tigr STS (PK)
+CfgVehicles	CUP_O_Tigr_233014_PK_TKA	CUP_Tigr_233014_PK_Base	2	GAZ-233014 Tigr STS (PK)
+CfgVehicles	CUP_O_Tigr_233014_RU	CUP_Tigr_233014_u_Base	2	GAZ-233014 Tigr STS (Camo)
+CfgVehicles	CUP_O_Tigr_233014_SLA	CUP_Tigr_233014_u_Base	2	GAZ-233014 Tigr STS
+CfgVehicles	CUP_O_Tigr_233014_TKA	CUP_Tigr_233014_u_Base	2	GAZ-233014 Tigr STS
+CfgVehicles	CUP_O_Tigr_233014_WINTER_PK_RU	CUP_Tigr_233014_PK_Base	2	GAZ-233014 Tigr STS (PK/Winter)
+CfgVehicles	CUP_O_Tigr_233014_WINTER_RU	CUP_Tigr_233014_u_Base	2	GAZ-233014 Tigr STS (Winter)
+CfgVehicles	CUP_O_Tigr_233034_B_RU	CUP_Tigr_233034_Base	2	GAZ-233034 Tigr SPM-1 (OMON/Red Stripe)
+CfgVehicles	CUP_O_Tigr_233034_RU	CUP_Tigr_233034_Base	2	GAZ-233034 Tigr SPM-1 (OMON)
+CfgVehicles	CUP_O_Tigr_M_233114_CSAT	CUP_Tigr_233114_u_Base	2	Manticore
+CfgVehicles	CUP_O_Tigr_M_233114_CSAT_T	CUP_Tigr_233114_u_Base	2	YJ2080 Shaobīng
+CfgVehicles	CUP_O_Tigr_M_233114_DESERT_KORD_RU	CUP_Tigr_233114_KORD_Base	2	GAZ-233114 Tigr-M (KORD/Desert)
+CfgVehicles	CUP_O_Tigr_M_233114_DESERT_PK_RU	CUP_Tigr_233114_PK_Base	2	GAZ-233114 Tigr-M (PK/Desert)
+CfgVehicles	CUP_O_Tigr_M_233114_DESERT_RU	CUP_Tigr_233114_u_Base	2	GAZ-233114 Tigr-M (Desert)
+CfgVehicles	CUP_O_Tigr_M_233114_GREEN_KORD_RU	CUP_Tigr_233114_KORD_Base	2	GAZ-233114 Tigr-M (KORD)
+CfgVehicles	CUP_O_Tigr_M_233114_GREEN_PK_RU	CUP_Tigr_233114_PK_Base	2	GAZ-233114 Tigr-M (PK)
+CfgVehicles	CUP_O_Tigr_M_233114_GREEN_RU	CUP_Tigr_233114_u_Base	2	GAZ-233114 Tigr-M
+CfgVehicles	CUP_O_Tigr_M_233114_KORD_CSAT	CUP_Tigr_233114_KORD_Base	2	Manticore (KORD)
+CfgVehicles	CUP_O_Tigr_M_233114_KORD_CSAT_T	CUP_Tigr_233114_KORD_Base	2	YJ2080 Shaobīng (KORD)
+CfgVehicles	CUP_O_Tigr_M_233114_KORD_RU	CUP_Tigr_233114_KORD_Base	2	GAZ-233114 Tigr-M (KORD/Camo)
+CfgVehicles	CUP_O_Tigr_M_233114_KORD_TKA	CUP_Tigr_233114_KORD_Base	2	GAZ-233114 Tigr-M (KORD)
+CfgVehicles	CUP_O_Tigr_M_233114_PK_CSAT	CUP_Tigr_233114_PK_Base	2	Manticore (PK)
+CfgVehicles	CUP_O_Tigr_M_233114_PK_CSAT_T	CUP_Tigr_233114_PK_Base	2	YJ2080 Shaobīng (PK)
+CfgVehicles	CUP_O_Tigr_M_233114_PK_RU	CUP_Tigr_233114_PK_Base	2	GAZ-233114 Tigr-M (PK/Camo)
+CfgVehicles	CUP_O_Tigr_M_233114_PK_TKA	CUP_Tigr_233114_PK_Base	2	GAZ-233114 Tigr-M (PK
+CfgVehicles	CUP_O_Tigr_M_233114_RU	CUP_Tigr_233114_u_Base	2	GAZ-233114 Tigr-M (Camo)
+CfgVehicles	CUP_O_Tigr_M_233114_TKA	CUP_Tigr_233114_u_Base	2	GAZ-233114 Tigr-M
+CfgVehicles	CUP_O_Tigr_M_233114_WINTER_KORD_RU	CUP_Tigr_233114_KORD_Base	2	GAZ-233114 Tigr-M (KORD/Winter)
+CfgVehicles	CUP_O_Tigr_M_233114_WINTER_PK_RU	CUP_Tigr_233114_PK_Base	2	GAZ-233114 Tigr-M (PK/Winter)
+CfgVehicles	CUP_O_Tigr_M_233114_WINTER_RU	CUP_Tigr_233114_u_Base	2	GAZ-233114 Tigr-M (Winter)
+CfgVehicles	CUP_O_TowingTractor_CSAT	CUP_TowingTractor_Base	2	Towing Tractor
+CfgVehicles	CUP_O_TowingTractor_RU	CUP_TowingTractor_Base	2	Towing Tractor
+CfgVehicles	CUP_O_Tractor_Old_CHDKZ	CUP_Tractor_Old_Base	2	Towing Tractor
+CfgVehicles	CUP_O_Tractor_Old_TKA	CUP_Tractor_Old_Base	2	Towing Tractor
+CfgVehicles	CUP_O_Tractor_SLA	CUP_Tractor_Base	2	Towing Tractor
+CfgVehicles	CUP_O_Type072_Rack_Left	CUP_B_Type072_Rack_Left	2	Type 072A Boat Davit (Left)
+CfgVehicles	CUP_O_Type072_Rack_Right	CUP_B_Type072_Rack_Right	2	Type 072A Boat Davit (Right)
+CfgVehicles	CUP_O_Type072_Turret	CUP_B_Type072_Turret	2	Type 072A Turret
+CfgVehicles	CUP_O_UAZ_AA_CHDKZ	CUP_UAZ_AA_Base	2	UAZ-469 (AA)
+CfgVehicles	CUP_O_UAZ_AA_CSAT	CUP_UAZ_AA_Base	2	UAZ-469 (AA)
+CfgVehicles	CUP_O_UAZ_AA_RU	CUP_UAZ_AA_Base	2	UAZ-469 (AA)
+CfgVehicles	CUP_O_UAZ_AA_SLA	CUP_UAZ_AA_Base	2	UAZ-469 (AA)
+CfgVehicles	CUP_O_UAZ_AA_TKA	CUP_UAZ_AA_Base	2	UAZ-469 (AA)
+CfgVehicles	CUP_O_UAZ_AGS30_CHDKZ	CUP_UAZ_AGS30_Base	2	UAZ-469 (AGS-30)
+CfgVehicles	CUP_O_UAZ_AGS30_CSAT	CUP_UAZ_AGS30_Base	2	UAZ-469 (AGS-30)
+CfgVehicles	CUP_O_UAZ_AGS30_RU	CUP_UAZ_AGS30_Base	2	UAZ-469 (AGS-30)
+CfgVehicles	CUP_O_UAZ_AGS30_SLA	CUP_UAZ_AGS30_Base	2	UAZ-469 (AGS-30)
+CfgVehicles	CUP_O_UAZ_AGS30_TKA	CUP_UAZ_AGS30_Base	2	UAZ-469 (AGS-30)
+CfgVehicles	CUP_O_UAZ_AMB_RU	CUP_UAZ_Amb_Base	2	UAZ-469 (Medevac)
+CfgVehicles	CUP_O_UAZ_METIS_CHDKZ	CUP_UAZ_METIS_Base	2	UAZ-469 (Metis-M)
+CfgVehicles	CUP_O_UAZ_METIS_CSAT	CUP_UAZ_METIS_Base	2	UAZ-469 (Metis-M)
+CfgVehicles	CUP_O_UAZ_METIS_RU	CUP_UAZ_METIS_Base	2	UAZ-469 (Metis-M)
+CfgVehicles	CUP_O_UAZ_METIS_SLA	CUP_UAZ_METIS_Base	2	UAZ-469 (Metis-M)
+CfgVehicles	CUP_O_UAZ_METIS_TKA	CUP_UAZ_METIS_Base	2	UAZ-469 (Metis-M)
+CfgVehicles	CUP_O_UAZ_MG_CHDKZ	CUP_UAZ_MG_Base	2	UAZ-469 (DShKM)
+CfgVehicles	CUP_O_UAZ_MG_CSAT	CUP_UAZ_MG_Base	2	UAZ-469 (DShKM)
+CfgVehicles	CUP_O_UAZ_MG_RU	CUP_UAZ_MG_Base	2	UAZ-469 (DShKM)
+CfgVehicles	CUP_O_UAZ_MG_SLA	CUP_UAZ_MG_Base	2	UAZ-469 (DShKM)
+CfgVehicles	CUP_O_UAZ_MG_TKA	CUP_UAZ_MG_Base	2	UAZ-469 (DShKM)
+CfgVehicles	CUP_O_UAZ_Militia_CSAT	CUP_UAZ_Unarmed_Base	1	UAZ-469 (Militia)
+CfgVehicles	CUP_O_UAZ_Militia_SLA	CUP_UAZ_Unarmed_Base	2	UAZ-469 (Militia)
+CfgVehicles	CUP_O_UAZ_Open_CHDKZ	CUP_UAZ_Open_Base	2	UAZ-469 (Open)
+CfgVehicles	CUP_O_UAZ_Open_CSAT	CUP_UAZ_Open_Base	2	UAZ-469 (Open)
+CfgVehicles	CUP_O_UAZ_Open_RU	CUP_UAZ_Open_Base	2	UAZ-469 (Open)
+CfgVehicles	CUP_O_UAZ_Open_SLA	CUP_UAZ_Open_Base	2	UAZ-469 (Open)
+CfgVehicles	CUP_O_UAZ_Open_TKA	CUP_UAZ_Open_Base	2	UAZ-469 (Open)
+CfgVehicles	CUP_O_UAZ_SPG9_CHDKZ	CUP_UAZ_SPG9_Base	2	UAZ-469 (SPG-9)
+CfgVehicles	CUP_O_UAZ_SPG9_CSAT	CUP_UAZ_SPG9_Base	2	UAZ-469 (SPG-9)
+CfgVehicles	CUP_O_UAZ_SPG9_RU	CUP_UAZ_SPG9_Base	2	UAZ-469 (SPG-9)
+CfgVehicles	CUP_O_UAZ_SPG9_SLA	CUP_UAZ_SPG9_Base	2	UAZ-469 (SPG-9)
+CfgVehicles	CUP_O_UAZ_SPG9_TKA	CUP_UAZ_SPG9_Base	2	UAZ-469 (SPG-9)
+CfgVehicles	CUP_O_UAZ_Unarmed_CHDKZ	CUP_UAZ_Unarmed_Base	2	
+CfgVehicles	CUP_O_UAZ_Unarmed_CSAT	CUP_UAZ_Unarmed_Base	2	
+CfgVehicles	CUP_O_UAZ_Unarmed_RU	CUP_UAZ_Unarmed_Base	2	
+CfgVehicles	CUP_O_UAZ_Unarmed_SLA	CUP_UAZ_Unarmed_Base	2	
+CfgVehicles	CUP_O_UAZ_Unarmed_TKA	CUP_UAZ_Unarmed_Base	2	
+CfgVehicles	CUP_O_UH1H_SLA	CUP_UH1H_base	2	
+CfgVehicles	CUP_O_UH1H_TKA	CUP_UH1H_base	2	
+CfgVehicles	CUP_O_UH1H_armed_SLA	CUP_UH1H_armed_base	2	UH-1H (Armed)
+CfgVehicles	CUP_O_UH1H_armed_TKA	CUP_UH1H_armed_base	2	UH-1H (Armed)
+CfgVehicles	CUP_O_UH1H_gunship_SLA	CUP_UH1H_gunship_base	2	UH-1H (Gunship)
+CfgVehicles	CUP_O_UH1H_gunship_SLA_TKA	CUP_O_UH1H_gunship_TKA	1	UH-1H (Gunship)
+CfgVehicles	CUP_O_UH1H_gunship_TKA	CUP_UH1H_gunship_base	2	UH-1H (Gunship)
+CfgVehicles	CUP_O_UH1H_slick_SLA	CUP_UH1H_slick_base	2	UH-1H (Slick)
+CfgVehicles	CUP_O_UH1H_slick_TKA	CUP_UH1H_slick_base	2	UH-1H (Slick)
+CfgVehicles	CUP_O_Ural_CHDKZ	CUP_Ural_Base	2	
+CfgVehicles	CUP_O_Ural_Empty_CHDKZ	CUP_Ural_Empty_Base	2	Ural (Empty)
+CfgVehicles	CUP_O_Ural_Empty_RU	CUP_Ural_Empty_Base	2	Ural (Empty)
+CfgVehicles	CUP_O_Ural_Empty_SLA	CUP_Ural_Empty_Base	2	Ural (Empty)
+CfgVehicles	CUP_O_Ural_Empty_TKA	CUP_Ural_Empty_Base	2	Ural (Empty)
+CfgVehicles	CUP_O_Ural_Open_CHDKZ	CUP_Ural_Open_Base	2	Ural (Open)
+CfgVehicles	CUP_O_Ural_Open_RU	CUP_Ural_Open_Base	2	Ural (Open)
+CfgVehicles	CUP_O_Ural_Open_SLA	CUP_Ural_Open_Base	2	Ural (Open)
+CfgVehicles	CUP_O_Ural_Open_TKA	CUP_Ural_Open_Base	2	Ural (Open)
+CfgVehicles	CUP_O_Ural_RU	CUP_Ural_Base	2	
+CfgVehicles	CUP_O_Ural_Reammo_CHDKZ	CUP_Ural_Reammo_Base	2	Ural (Ammo)
+CfgVehicles	CUP_O_Ural_Reammo_RU	CUP_Ural_Reammo_Base	2	Ural (Ammo)
+CfgVehicles	CUP_O_Ural_Reammo_SLA	CUP_Ural_Reammo_Base	2	Ural (Ammo)
+CfgVehicles	CUP_O_Ural_Reammo_TKA	CUP_Ural_Reammo_Base	2	Ural (Ammo)
+CfgVehicles	CUP_O_Ural_Refuel_CHDKZ	CUP_Ural_Refuel_Base	2	Ural (Refuel)
+CfgVehicles	CUP_O_Ural_Refuel_RU	CUP_Ural_Refuel_Base	2	Ural (Refuel)
+CfgVehicles	CUP_O_Ural_Refuel_SLA	CUP_Ural_Refuel_Base	2	Ural (Refuel)
+CfgVehicles	CUP_O_Ural_Refuel_TKA	CUP_Ural_Refuel_Base	2	Ural (Refuel)
+CfgVehicles	CUP_O_Ural_Repair_CHDKZ	CUP_Ural_Repair_Base	2	Ural (Repair)
+CfgVehicles	CUP_O_Ural_Repair_RU	CUP_Ural_Repair_Base	2	Ural (Repair)
+CfgVehicles	CUP_O_Ural_Repair_SLA	CUP_Ural_Repair_Base	2	Ural (Repair)
+CfgVehicles	CUP_O_Ural_Repair_TKA	CUP_Ural_Repair_Base	2	Ural (Repair)
+CfgVehicles	CUP_O_Ural_SLA	CUP_Ural_Base	2	
+CfgVehicles	CUP_O_Ural_TKA	CUP_Ural_Base	2	
+CfgVehicles	CUP_O_Ural_ZU23_CHDKZ	CUP_Ural_ZU23_Base	2	Ural (ZU-23)
+CfgVehicles	CUP_O_Ural_ZU23_RU	CUP_Ural_ZU23_Base	2	Ural (ZU-23)
+CfgVehicles	CUP_O_Ural_ZU23_SLA	CUP_Ural_ZU23_Base	2	Ural (ZU-23)
+CfgVehicles	CUP_O_Ural_ZU23_TKA	CUP_Ural_ZU23_Base	2	Ural (ZU-23)
+CfgVehicles	CUP_O_Ural_ZU23_TKM	CUP_Ural_ZU23_Base	2	Ural (ZU-23)
+CfgVehicles	CUP_O_V3S_Covered_TKA	CUP_V3S_Covered_Base	2	Praga V3S (Covered)
+CfgVehicles	CUP_O_V3S_Covered_TKM	CUP_V3S_Covered_Base	2	Praga V3S (Covered)
+CfgVehicles	CUP_O_V3S_Open_TKA	CUP_V3S_Open_Base	2	
+CfgVehicles	CUP_O_V3S_Open_TKM	CUP_V3S_Open_Base	2	
+CfgVehicles	CUP_O_V3S_Rearm_TKA	CUP_V3S_Rearm_Base	2	Praga V3S (Rearm)
+CfgVehicles	CUP_O_V3S_Rearm_TKM	CUP_V3S_Rearm_Base	2	Praga V3S (Rearm)
+CfgVehicles	CUP_O_V3S_Refuel_TKA	CUP_V3S_Refuel_Base	2	Praga V3S (Refuel)
+CfgVehicles	CUP_O_V3S_Refuel_TKM	CUP_V3S_Refuel_Base	2	Praga V3S (Refuel)
+CfgVehicles	CUP_O_V3S_Repair_TKA	CUP_V3S_Repair_Base	2	Praga V3S (Repair)
+CfgVehicles	CUP_O_V3S_Repair_TKM	CUP_V3S_Repair_Base	2	Praga V3S (Repair)
+CfgVehicles	CUP_O_Volha_SLA	CUP_Volha_Base	2	GAZ-24 "Volga" (Militia)
+CfgVehicles	CUP_O_ZSU23_Afghan_CSAT	CUP_ZSU23_Afghan_Base	2	ZSU-23-4 Afghanski
+CfgVehicles	CUP_O_ZSU23_Afghan_ChDKZ	CUP_ZSU23_Afghan_Base	2	ZSU-23-4 Afghanski
+CfgVehicles	CUP_O_ZSU23_Afghan_SLA	CUP_ZSU23_Afghan_Base	2	ZSU-23-4 Afghanski
+CfgVehicles	CUP_O_ZSU23_Afghan_TK	CUP_ZSU23_Afghan_Base	2	ZSU-23-4 Afghanski
+CfgVehicles	CUP_O_ZSU23_CSAT	CUP_ZSU23_Base	2	
+CfgVehicles	CUP_O_ZSU23_ChDKZ	CUP_ZSU23_Base	2	
+CfgVehicles	CUP_O_ZSU23_SLA	CUP_ZSU23_Base	2	
+CfgVehicles	CUP_O_ZSU23_TK	CUP_ZSU23_Base	2	
+CfgVehicles	CUP_O_ZUBR_CSAT_T	CUP_ZUBR_Base	2	Zubr-Class LCAC
+CfgVehicles	CUP_O_ZUBR_RU	CUP_ZUBR_Base	2	Zubr-Class LCAC
+CfgVehicles	CUP_O_ZUBR_SLA	CUP_ZUBR_Base	2	Zubr-Class LCAC
+CfgVehicles	CUP_Pchela1T_Base	UAV	1	
+CfgVehicles	CUP_Pickup_Base	Car_F	0	Pickup
+CfgVehicles	CUP_RG31E_M2	CUP_RG31_M2	1	RG-31 Mk5E M2
+CfgVehicles	CUP_RG31_BASE	Car_F	0	RG-31 M2 (BASE)
+CfgVehicles	CUP_RG31_M2	CUP_RG31_BASE	1	RG-31 Nyala M2
+CfgVehicles	CUP_RG31_M2_GC	CUP_RG31_M2	1	RG-31 Nyala M2 GC
+CfgVehicles	CUP_RG31_M2_OD	CUP_RG31_M2	1	RG-31 Nyala M2 Woodland
+CfgVehicles	CUP_RG31_Mk19	CUP_RG31_BASE	1	RG-31 Mk.19
+CfgVehicles	CUP_RG31_Mk19_OD	CUP_RG31_Mk19	1	RG-31 Mk.19 OD
+CfgVehicles	CUP_RHIB2Turret_Base	CUP_RHIB_Base		
+CfgVehicles	CUP_RHIB_Base	Ship_F		
+CfgVehicles	CUP_Ridgback_Base	Wheeled_APC_F		CUP_Ridgeback_Base
+CfgVehicles	CUP_S1203_Ambulance_Base	CUP_S1203_Base	0	Škoda S1203
+CfgVehicles	CUP_S1203_Base	Car_F	0	Škoda S1203
+CfgVehicles	CUP_S1203_LM_Base	CUP_S1203_Base	0	Škoda S1203 (Militia)
+CfgVehicles	CUP_SA330_Base	Helicopter_Base_H	0	SA-330 Puma
+CfgVehicles	CUP_SA330_Wreck	HelicopterWreck	1	
+CfgVehicles	CUP_SU25Wreck	PlaneWreck	1	
+CfgVehicles	CUP_SU34Wreck	PlaneWreck	1	
+CfgVehicles	CUP_SU34_AGM_Base	CUP_SU34_Base		Su-34 (AGM)
+CfgVehicles	CUP_SU34_BASE	Plane		Su-34
+CfgVehicles	CUP_SU34_Dynamic_Base	CUP_SU34_Base		Su-34
+CfgVehicles	CUP_SU34_LGB_Base	CUP_SU34_Base		Su-34 (LGB)
+CfgVehicles	CUP_SUV_Armored_Base	CUP_SUV_Base		Armored SUV
+CfgVehicles	CUP_SUV_Base	Car_F		SUV
+CfgVehicles	CUP_SUV_Unarmed_Base	CUP_SUV_Base		SUV
+CfgVehicles	CUP_Seafox_Base	Ship_F		
+CfgVehicles	CUP_Ship	Ship_F		
+CfgVehicles	CUP_ShipPart	HouseBase	1	
+CfgVehicles	CUP_Skoda_Base	Car_F	0	Škoda 105 L
+CfgVehicles	CUP_StaticLPDShip	StaticShip		
+CfgVehicles	CUP_StaticShip	StaticShip		
+CfgVehicles	CUP_StrykerBase	Wheeled_APC_F	0	Stryker Pack
+CfgVehicles	CUP_Su25_AT_Base	CUP_Su25_Base		
+CfgVehicles	CUP_Su25_Dyn_Base	CUP_Su25_Base		
+CfgVehicles	CUP_Su25_GBU_Base	CUP_Su25_Base		
+CfgVehicles	CUP_Su25_base	Plane	0	Su-25 Frogfoot
+CfgVehicles	CUP_T10_Parachute	Steerable_Parachute_F	1	T10 Parachute
+CfgVehicles	CUP_T10_Parachute_backpack	B_Parachute	2	T10 Parachute Bag
+CfgVehicles	CUP_T34_Base	Tank_F	1	T-34-85M
+CfgVehicles	CUP_T55_Base	Tank_F	0	T-55
+CfgVehicles	CUP_T72_ACR_Base	CUP_T72_Base		T-72M4CZ
+CfgVehicles	CUP_T72_Base	Tank_F	0	T-72
+CfgVehicles	CUP_T810_Armed_Base	CUP_T810_Base		Tatra T810 (MG/Covered)
+CfgVehicles	CUP_T810_Base	Car_F		T-810
+CfgVehicles	CUP_T810_Reammo_Base	CUP_T810_Unarmed_Base	2	Tatra T810 (Ammo)
+CfgVehicles	CUP_T810_Refuel_Base	CUP_T810_Unarmed_Base		Tatra T810 (Fuel)
+CfgVehicles	CUP_T810_Repair_Base	CUP_T810_Unarmed_Base	2	Tatra T810 (Repair)
+CfgVehicles	CUP_T810_Unarmed_Base	CUP_T810_Base		Tatra T810 (Covered)
+CfgVehicles	CUP_T90MS_Base	CUP_T90M_Base		T-90MS Tagil
+CfgVehicles	CUP_T90M_Base	Tank_F	1	T90M
+CfgVehicles	CUP_T90_Base	Tank_F	1	T-90A
+CfgVehicles	CUP_TT650_Base	Motorcycle	1	TT650
+CfgVehicles	CUP_TXX_StubCase	ThingEffect		-
+CfgVehicles	CUP_Tigr_233011_Base	CUP_Tigr_Base	1	GAZ-233011 Tigr
+CfgVehicles	CUP_Tigr_233014_PK_Base	CUP_Tigr_STS_PK_Base	1	GAZ-233014 Tigr STS (PK)
+CfgVehicles	CUP_Tigr_233014_u_Base	CUP_Tigr_STS_Base	1	GAZ-233014 Tigr STS
+CfgVehicles	CUP_Tigr_233034_Base	CUP_Tigr_SPM_Base	1	GAZ-233034 Tigr SPM-1
+CfgVehicles	CUP_Tigr_233114_KORD_Base	CUP_Tigr_M_KORD_Base	1	GAZ-233114 Tigr-M (KORD)
+CfgVehicles	CUP_Tigr_233114_PK_Base	CUP_Tigr_M_PK_Base	1	GAZ-233114 Tigr-M (PK)
+CfgVehicles	CUP_Tigr_233114_u_Base	CUP_Tigr_M_Base	1	GAZ-233114 Tigr-M
+CfgVehicles	CUP_Tigr_Base	Car_F	0	GAZ-233011 Tigr
+CfgVehicles	CUP_Tigr_Civilian_Base	CUP_Tigr_Base	1	GAZ Tigr 4x4
+CfgVehicles	CUP_Tigr_M_Base	CUP_Tigr_Base	0	GAZ-233114 Tigr-M
+CfgVehicles	CUP_Tigr_M_KORD_Base	CUP_Tigr_Base	0	GAZ-233114 Tigr-M (KORDK)
+CfgVehicles	CUP_Tigr_M_PK_Base	CUP_Tigr_Base	0	GAZ-233114 Tigr-M (PK)
+CfgVehicles	CUP_Tigr_SPM_Base	CUP_Tigr_Base	0	GAZ-2331034 Tigr SPM-1
+CfgVehicles	CUP_Tigr_STS_Base	CUP_Tigr_Base	0	GAZ-2331034 Tigr STS (PK)
+CfgVehicles	CUP_Tigr_STS_PK_Base	CUP_Tigr_Base	0	GAZ-2331034 Tigr STS (PK)
+CfgVehicles	CUP_TowingTractor_Base	Car_F		
+CfgVehicles	CUP_Tractor_Base	Car_F		
+CfgVehicles	CUP_Tractor_Old_Base	CUP_Tractor_Base	0	Tractor (Old)
+CfgVehicles	CUP_Type072_Base	House_F	1	-
+CfgVehicles	CUP_Type072_Front	CUP_Type072_Base	1	-
+CfgVehicles	CUP_Type072_Main	StaticShip	2	Type 072A LST
+CfgVehicles	CUP_Type072_Num	CUP_Type072_Base	1	-
+CfgVehicles	CUP_Type072_Rear	CUP_Type072_Base	1	-
+CfgVehicles	CUP_Type072_Turret_Base	StaticMGWeapon	0	Type 072A Turret
+CfgVehicles	CUP_UAZ_AA_Base	CUP_UAZ_Armed_Base		UAZ-469 (AA)
+CfgVehicles	CUP_UAZ_AGS30_Base	CUP_UAZ_Armed_Base		UAZ-469 (AGS-30)
+CfgVehicles	CUP_UAZ_Amb_Base	CUP_UAZ_Unarmed_Base		UAZ-469 (Medevac)
+CfgVehicles	CUP_UAZ_Armed_Base	CUP_UAZ_Base		
+CfgVehicles	CUP_UAZ_Base	Car_F		UAZ-469
+CfgVehicles	CUP_UAZ_METIS_Base	CUP_UAZ_Armed_Base		UAZ-469 (Metis-M)
+CfgVehicles	CUP_UAZ_MG_Base	CUP_UAZ_Armed_Base		UAZ-469 (DShKM)
+CfgVehicles	CUP_UAZ_Open_Base	CUP_UAZ_Unarmed_Base		UAZ-469 (Open)
+CfgVehicles	CUP_UAZ_SPG9_Base	CUP_UAZ_Armed_Base		UAZ-469 (SPG-9)
+CfgVehicles	CUP_UAZ_Unarmed_Base	CUP_UAZ_Base		
+CfgVehicles	CUP_UH1HWreck	HelicopterWreck	1	
+CfgVehicles	CUP_UH1H_armed_base	CUP_UH1H_base		UH-1H (Armed)
+CfgVehicles	CUP_UH1H_base	Helicopter_Base_H		UH-1H
+CfgVehicles	CUP_UH1H_gunship_base	CUP_UH1H_base		UH-1H (Gunship)
+CfgVehicles	CUP_UH1H_slick_base	CUP_UH1H_base		UH-1H (Slick)
+CfgVehicles	CUP_UH1Y_StaticWeapon_Wreck	StaticWeapon	2	UH-1Y Wreck (Static Weapon)
+CfgVehicles	CUP_UH60S_Dap_2x_Dynamic_Base	CUP_Uh60S_Base		MH-60S DAP (2 Pylons)
+CfgVehicles	CUP_UH60S_Dap_4x_Dynamic_Base	CUP_Uh60S_Base		MH-60S DAP (4 Pylons)
+CfgVehicles	CUP_UH60_Unarmed_Base	CUP_UH60_Base		UH-60M (Unarmed)
+CfgVehicles	CUP_USMC_MQ9	CUP_B_USMC_MQ9	1	MQ-9 Reaper
+CfgVehicles	CUP_Uh60L_Base	CUP_Uh60_Base		UH-60L
+CfgVehicles	CUP_Uh60L_FFV_Base	CUP_Uh60_FFV_Base		UH-60L (FFV)
+CfgVehicles	CUP_Uh60L_Unarmed_Base	CUP_UH60_Unarmed_Base		UH-60L (Unarmed)
+CfgVehicles	CUP_Uh60L_Unarmed_FFV_Base	CUP_Uh60_Unarmed_FFV_Base		UH-60L (Unarmed/FFV)
+CfgVehicles	CUP_Uh60S_Base	CUP_Uh60_Base		UH-60S (M3M)
+CfgVehicles	CUP_Uh60_Base	Helicopter_Base_H		UH-60M
+CfgVehicles	CUP_Uh60_FFV_Base	CUP_Uh60_Base		UH-60M (FFV)
+CfgVehicles	CUP_Uh60_Unarmed_FFV_Base	CUP_Uh60_Unarmed_Base		UH-60M (Unarmed/FFV)
+CfgVehicles	CUP_UpHMMWV_Base	Car_F	0	M1151 (M2)
+CfgVehicles	CUP_Ural_Base	CUP_Ural_BaseTurret		
+CfgVehicles	CUP_Ural_BaseTurret	Truck_F		
+CfgVehicles	CUP_Ural_Civ_Base	CUP_Ural_Base		
+CfgVehicles	CUP_Ural_Empty_Base	CUP_Ural_Support_Base		Ural (Empty)
+CfgVehicles	CUP_Ural_Open_Base	CUP_Ural_Base		Ural (Open)
+CfgVehicles	CUP_Ural_Reammo_Base	CUP_Ural_Support_Base		Ural (Ammo)
+CfgVehicles	CUP_Ural_Refuel_Base	CUP_Ural_Support_Base		Ural (Refuel)
+CfgVehicles	CUP_Ural_Repair_Base	CUP_Ural_Support_Base		Ural (Repair)
+CfgVehicles	CUP_Ural_Support_Base	CUP_Ural_BaseTurret		
+CfgVehicles	CUP_Ural_ZU23_Base	CUP_Ural_BaseTurret		Ural (ZU-23)
+CfgVehicles	CUP_V3S_Covered_Base	CUP_V3S_Open_Base	0	Praga V3S (Covered)
+CfgVehicles	CUP_V3S_Open_Base	Car_F	0	Praga V3S
+CfgVehicles	CUP_V3S_Open_NAPA	CUP_V3S_Open_Base	2	
+CfgVehicles	CUP_V3S_Rearm_Base	CUP_V3S_Open_Base	0	Praga V3S (Rearm)
+CfgVehicles	CUP_V3S_Refuel_Base	CUP_V3S_Open_Base	0	Praga V3S (Refuel)
+CfgVehicles	CUP_V3S_Repair_Base	CUP_V3S_Open_Base	0	Praga V3S (Repair)
+CfgVehicles	CUP_Volha_Base	Car_F	0	GAZ-24 "Volga"
+CfgVehicles	CUP_WV_B_CRAM	CUP_WV_CRAM_base	2	C-RAM
+CfgVehicles	CUP_WV_B_Phalanx	CUP_WV_Phalanx_base	1	-
+CfgVehicles	CUP_WV_B_RAM_Launcher	CUP_WV_RAM_Launcher_base	2	Mk-49 GMLS
+CfgVehicles	CUP_WV_B_RAM_Launcher_naval	CUP_WV_RAM_Launcher_naval_base	1	-
+CfgVehicles	CUP_WV_B_SS_Launcher	CUP_WV_SS_Launcher_base	2	Mk-29 GMLS
+CfgVehicles	CUP_WV_B_SS_Launcher_naval	CUP_WV_SS_Launcher_naval_base	1	-
+CfgVehicles	CUP_WV_CIWS_staticweapon_base	CUP_WV_staticWeapon_base	0	CIWS
+CfgVehicles	CUP_WV_CRAM_base	CUP_WV_gatling_staticweapon_base	0	C-RAM
+CfgVehicles	CUP_WV_Phalanx_base	CUP_WV_CRAM_base	0	-
+CfgVehicles	CUP_WV_RAM_Launcher_base	CUP_WV_missile_staticweapon_base	0	Mk-49 GMLS
+CfgVehicles	CUP_WV_RAM_Launcher_naval_base	CUP_WV_RAM_Launcher_base	0	-
+CfgVehicles	CUP_WV_SS_Launcher_base	CUP_WV_missile_staticweapon_base	0	Mk-29 GMLS
+CfgVehicles	CUP_WV_SS_Launcher_naval_base	CUP_WV_SS_Launcher_base	0	-
+CfgVehicles	CUP_WV_gatling_staticweapon_base	CUP_WV_CIWS_staticweapon_base	0	Gatling Cannon
+CfgVehicles	CUP_WV_missile_staticweapon_base	CUP_WV_CIWS_staticweapon_base	0	Missile Turret
+CfgVehicles	CUP_WV_staticWeapon_base	StaticMGWeapon	0	Static Weapon
+CfgVehicles	CUP_Wolfhound_Base	Wheeled_APC_F		CUP_Wolfhound_Base
+CfgVehicles	CUP_ZSU23_Afghan_Base	CUP_ZSU23_Base		ZSU-23-4 Afghanski
+CfgVehicles	CUP_ZSU23_Base	Tank_F		ZSU-23-4
+CfgVehicles	CUP_ZUBR_Base	Ship_F	0	Zubr-Class LCAC
+CfgVehicles	CUP_boomerang	Logic	1	(CUP) Boomerang
+CfgVehicles	CUP_crewduke	Logic	1	(CUP) CREW Duke
+CfgVehicles	CUP_leopard_1A3_base	Tank_F		Leopard 1A3
+CfgVehicles	CUP_nHMMWV_Base	Car_F	0	M1025 (Unarmed)
+CfgVehicles	CUP_nHMMWV_DF_Base	CUP_nHMMWV_Base		
+CfgVehicles	CUP_nM1025_M240_Base	CUP_nHMMWV_Base		M1025 (M240)
+CfgVehicles	CUP_nM1025_M240_DF_Base	CUP_nHMMWV_DF_Base		M1025 (M240, fording equipment)
+CfgVehicles	CUP_nM1025_M2_Base	CUP_nHMMWV_Base		M1025 (M2)
+CfgVehicles	CUP_nM1025_M2_DF_Base	CUP_nHMMWV_DF_Base		M1025 (M2, fording equipment)
+CfgVehicles	CUP_nM1025_Mk19_Base	CUP_nHMMWV_Base		M1025 (Mk19)
+CfgVehicles	CUP_nM1025_Mk19_DF_Base	CUP_nHMMWV_DF_Base		M1025 (Mk19, fording equipment)
+CfgVehicles	CUP_nM1025_SOV_Base	CUP_nHMMWV_Base		M1025 RECON SOV (M2)
+CfgVehicles	CUP_nM1025_SOV_M2_Base	CUP_nM1025_SOV_Base		M1025 RECON SOV (M2)
+CfgVehicles	CUP_nM1025_SOV_Mk19_Base	CUP_nM1025_SOV_Base		M1025 RECON SOV (Mk19)
+CfgVehicles	CUP_nM1025_Unarmed_Base	CUP_nHMMWV_Base		M1025 (Unarmed)
+CfgVehicles	CUP_nM1025_Unarmed_DF_Base	CUP_nHMMWV_DF_Base		M1025 (Unarmed, fording equipment)
+CfgVehicles	CUP_nM1035_amb_BASE	CUP_nM1038_4s_Base		M1035 (2-litter ambulance)
+CfgVehicles	CUP_nM1035_amb_DF_BASE	CUP_nM1035_amb_BASE		M1035 (2-litter ambulance, fording)
+CfgVehicles	CUP_nM1036_TOW_Base	CUP_nHMMWV_Base		M1036 (M220/TOW)
+CfgVehicles	CUP_nM1036_TOW_DF_Base	CUP_nM1036_TOW_Base		M1036 (M220/TOW, Fording)
+CfgVehicles	CUP_nM1037sc_Base	CUP_nHMMWV_Base		M1037 (Shelter Carrier)
+CfgVehicles	CUP_nM1037sc_DF_Base	CUP_nM1037sc_Base		M1037 (Shelter Carrier, fording)
+CfgVehicles	CUP_nM1038_4s_Base	CUP_nHMMWV_Base		M1038 (4 seater, cargo)
+CfgVehicles	CUP_nM1038_4s_DF_Base	CUP_nM1038_4s_Base		M1038 (4 seater, cargo, fording)
+CfgVehicles	CUP_nM1038_Ammo_Base	CUP_nM1038_Base		M1038 (Ammunition)
+CfgVehicles	CUP_nM1038_Ammo_DF_Base	CUP_nM1038_Ammo_Base		M1038 (Ammunition, fording)
+CfgVehicles	CUP_nM1038_Base	CUP_nHMMWV_Base		M1038 (2 seater, cargo)
+CfgVehicles	CUP_nM1038_DF_Base	CUP_nM1038_Base		M1038 (2 seater, cargo, fording)
+CfgVehicles	CUP_nM1038_Repair_Base	CUP_nM1038_Base		M1038 (Repair)
+CfgVehicles	CUP_nM1038_Repair_DF_Base	CUP_nM1038_Repair_Base		M1038 (Repair, fording)
+CfgVehicles	CUP_nM1097_Avenger_Base	CUP_nHMMWV_Base		M1097 (Avenger)
+CfgVehicles	CUP_nM997_amb_Base	CUP_nHMMWV_Base		M997 (Ambulance)
+CfgVehicles	CUP_nM997_amb_DF_Base	CUP_nM997_amb_Base		M997 (Ambulance, fording)
+CfgVehicles	CUP_satcom	Logic	1	(CUP) SatCom
+CfgVehicles	Land_CUP_Frigate_Ladders	Land_PierLadder_F	1	Frigate, Anzac-class (Ladders)
+CfgVehicles	M1240A1_M134_AFU	CUP_M1240A1_M134_Base	2	M1240A1 (Mk44 Minigun)
+CfgVehicles	M1240A1_M134_NATO	CUP_M1240A1_M134_Base	2	Hunter Mk2 (M134, open)
+CfgVehicles	M1240A1_M134_NATO_T	CUP_M1240A1_M134_Base	2	Hunter Mk2 (M134, open)
+CfgVehicles	M1240A1_M134_USA_Desert	CUP_M1240A1_M134_Base	2	M1240A1 (Mk44 Minigun)
+CfgVehicles	M1240A1_M134_USA_WDL	CUP_M1240A1_M134_Base	2	M1240A1 (Mk44 Minigun)
+CfgVehicles	M1240A1_OGPK_M240_AFU	CUP_M1240A1_OGPK_M240_Base	2	M1240A1 (OGPK/M240)
+CfgVehicles	M1240A1_OGPK_M240_NATO	CUP_M1240A1_OGPK_M240_Base	2	Hunter Mk2 (M240, open)
+CfgVehicles	M1240A1_OGPK_M240_NATO_T	CUP_M1240A1_OGPK_M240_Base	2	Hunter Mk2 (M240, open)
+CfgVehicles	M1240A1_OGPK_M240_USA_Desert	CUP_M1240A1_OGPK_M240_Base	2	M1240A1 (OGPK/M240)
+CfgVehicles	M1240A1_OGPK_M240_USA_WDL	CUP_M1240A1_OGPK_M240_Base	2	M1240A1 (OGPK/M240)
+CfgVehicles	M1240A1_OGPK_M2_AFU	CUP_M1240A1_OGPK_M2_Base	2	M1240A1 (OGPK/M2)
+CfgVehicles	M1240A1_OGPK_M2_NATO	CUP_M1240A1_OGPK_M2_Base	2	Hunter Mk2 (M2, open)
+CfgVehicles	M1240A1_OGPK_M2_NATO_T	CUP_M1240A1_OGPK_M2_Base	2	Hunter Mk2 (M2, open)
+CfgVehicles	M1240A1_OGPK_M2_USA_Desert	CUP_M1240A1_OGPK_M2_Base	2	M1240A1 (OGPK/M2)
+CfgVehicles	M1240A1_OGPK_M2_USA_WDL	CUP_M1240A1_OGPK_M2_Base	2	M1240A1 (OGPK/M2)
+CfgVehicles	cup_cessna_base	Plane_Base_F	0	Cessna 172 Skyhawk
+CfgVehicles	cup_cessna_t41_armed_base	cup_cessna_t41_base	0	Cessna T-41 Mescalero (Armed)
+CfgVehicles	cup_cessna_t41_base	cup_cessna_base	0	Cessna T-41 Mescalero
+CfgWeapons	CUP_PKT_LR	CUP_PKT_W		
+CfgWeapons	M61_Vulcan	M61_Vulcan_CIWS		M61 Vulcan CIWS
+CfgWeapons	M61_Vulcan_CIWS	Gatling_30mm_Plane_CAS_01_F		M61 Vulcan CIWS
+CfgWeapons	M61_Vulcan_CIWS_stepped	M61_Vulcan_CIWS		M61 Vulcan CIWS
+CfgWeapons	kyo_fake_weapon	Default	2	
+CfgWeapons	missiles_RIM_116	missiles_ASRAAM		RIM-116
+CfgWeapons	missiles_RIM_116_naval	missiles_RIM_116		RIM-116
+CfgWeapons	missiles_RIM_116_stepped	missiles_RIM_116		RIM-116
+CfgWeapons	missiles_RIM_7	missiles_RIM_116		RIM-7
+CfgWeapons	missiles_RIM_7_naval	missiles_RIM_7		RIM-7
+CfgWeapons	missiles_RIM_7_stepped	missiles_RIM_7		RIM-7

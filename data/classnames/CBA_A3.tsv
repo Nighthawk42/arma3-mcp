@@ -1,0 +1,184 @@
+root	name	parent	scope	displayName
+CfgFactionClasses	CBA_Modules	NO_CATEGORY		
+CfgFunctions	CBA			
+CfgMagazines	CBA_FakeLauncherMagazine	CA_LauncherMagazine	1	
+CfgVehicles	ArtilleryTarget	All		
+CfgVehicles	B_ION_Story_Givens_lxWS	B_Soldier_TL_F	2	Team Leader
+CfgVehicles	CBA_B_InvisibleTarget	B_TargetSoldier	2	
+CfgVehicles	CBA_B_InvisibleTargetAir	CBA_B_InvisibleTargetVehicle	2	
+CfgVehicles	CBA_B_InvisibleTargetVehicle	CBA_B_InvisibleTarget	2	
+CfgVehicles	CBA_BuildingPos	Strategic	2	
+CfgVehicles	CBA_I_InvisibleTarget	I_TargetSoldier	2	
+CfgVehicles	CBA_I_InvisibleTargetAir	CBA_I_InvisibleTargetVehicle	2	
+CfgVehicles	CBA_I_InvisibleTargetVehicle	CBA_I_InvisibleTarget	2	
+CfgVehicles	CBA_ModuleAttack	Module_F	2	
+CfgVehicles	CBA_ModuleDefend	Module_F	2	
+CfgVehicles	CBA_ModulePatrol	Module_F	2	
+CfgVehicles	CBA_NamespaceDummy	Static	1	
+CfgVehicles	CBA_O_InvisibleTarget	O_TargetSoldier	2	
+CfgVehicles	CBA_O_InvisibleTargetAir	CBA_O_InvisibleTargetVehicle	2	
+CfgVehicles	CBA_O_InvisibleTargetVehicle	CBA_O_InvisibleTarget	2	
+CfgVehicles	CBA_main_require	Logic		Require CBA
+CfgVehicles	CSLA_9K113_Stat	StaticATWeapon		
+CfgVehicles	CSLA_AGS17_Stat	StaticMGWeapon		
+CfgVehicles	CSLA_CIV_AN2_wreck	PlaneWreck		
+CfgVehicles	CSLA_CIV_Plane_base	CSLA_CIV_Plane_base_F		
+CfgVehicles	CSLA_CIV_Plane_base_F	CSLA_Plane_base_F		
+CfgVehicles	CSLA_DShKM_h_Stat	StaticMGWeapon		
+CfgVehicles	CSLA_M52_Stat	Mortar_01_base_F		
+CfgVehicles	CSLA_Mi24_wreck	HelicopterWreck		
+CfgVehicles	CSLA_Plane_base_F	Plane_Base_F		
+CfgVehicles	CSLA_UK59L_Stat	StaticMGWeapon		
+CfgVehicles	CSLA_UK59T_Stat	StaticMGWeapon		
+CfgVehicles	C_Journalist_lxWS	C_journalist_F		
+CfgVehicles	C_Tak_01_A_lxWS	C_Man_casual_1_F_afro		Civilian (Casual) 1
+CfgVehicles	FireSectorTarget	All		
+CfgVehicles	I_PMC_Soldier_01_lxWS	B_Soldier_F		
+CfgVehicles	I_PMC_Story_Gustavo_lxWS	I_PMC_Soldier_01_lxWS		
+CfgVehicles	I_SFIA_Said_lxWS	I_SFIA_officer_lxWS		
+CfgVehicles	I_SFIA_officer_lxWS	I_officer_F		
+CfgVehicles	Land_PowerPoleWooden_L_lxWS	PowerLines_Small_base_F		
+CfgVehicles	Land_PowerPoleWooden_L_off_lxWS	PowerLines_Small_base_F		
+CfgVehicles	Land_PowerPoleWooden_lxWS	PowerLines_Small_base_F		
+CfgVehicles	Land_vn_candle_01	vn_object_b_base_02		
+CfgVehicles	NVTarget	All		
+CfgVehicles	SLX_XEH_Logic	Logic	1	XEH Initialization Logic
+CfgVehicles	Site_Camels_lxWS	Module_F		
+CfgVehicles	Truck_02_Ammo_base_lxWS	Truck_02_base_F		
+CfgVehicles	Truck_02_aa_base_lxWS	Truck_02_base_F		
+CfgVehicles	Truck_02_box_base_lxWS	Truck_02_base_F		
+CfgVehicles	Truck_02_cargo_base_lxWS	Truck_02_base_F		
+CfgVehicles	US85_M252_Stat	Mortar_01_base_F		
+CfgVehicles	US85_M2l	StaticMGWeapon		
+CfgVehicles	US85_M60_Stat	StaticMGWeapon		
+CfgVehicles	US85_Mk19_stat	StaticMGWeapon		
+CfgVehicles	cba_pylons_pylon_base	StaticMGWeapon	1	Pylon
+CfgVehicles	gm_AmmoBox_base	ReammoBox_F		
+CfgVehicles	gm_ModuleOrdnanceRocket_base	ModuleOrdnanceRocket_F	1	230 mm Rocket
+CfgVehicles	gm_ModuleOrdnanceRocket_rocket_luna_nuc_3r10	gm_ModuleOrdnanceRocket_base	1	230 mm Rocket
+CfgVehicles	gm_deployablebridge_base	gm_logistics_object_base		
+CfgVehicles	gm_fuelpallet_01_base	gm_pallet_base		
+CfgVehicles	gm_logistics_object_base	gm_object_base		
+CfgVehicles	gm_mg3_aatripod_base	gm_staticMG_base		
+CfgVehicles	gm_mg3_aatripod_empty	gm_mg3_aatripod_base		
+CfgVehicles	gm_object_base	gm_thingX_base		
+CfgVehicles	gm_pallet_base	gm_logistics_object_base		
+CfgVehicles	gm_staticMG_base	gm_staticWeapon_base		
+CfgVehicles	gm_staticWeapon_base	StaticWeapon		
+CfgVehicles	gm_thingX_base	ThingX		
+CfgVehicles	vn_b_parachute_02	vn_parachute_02_base		
+CfgVehicles	vn_b_parachute_02_blu82	vn_b_parachute_02		
+CfgVehicles	vn_b_parachute_02_blu82_airdrop	vn_b_parachute_02_blu82		
+CfgVehicles	vn_krait	Snake_random_F	1	Snake
+CfgVehicles	vn_o_static_rsna75_wreck	PlaneWreck		
+CfgVehicles	vn_parachute_02_base	ParachuteBase		
+CfgVehicles	vn_parachute_base	ParachuteBase		
+CfgWeapons	CBA_MiscItem	ItemCore		
+CfgWeapons	CBA_MiscItem_ItemInfo	InventoryItem_Base_F	0	
+CfgWeapons	CSLA_OP63_Base	CSLA_baseWeapon		
+CfgWeapons	CSLA_Pi52	CSLA_PistolBase		
+CfgWeapons	CSLA_Pi75sr	CSLA_PistolBase		
+CfgWeapons	CSLA_Pi82	CSLA_Pi52		
+CfgWeapons	CSLA_RPG7	CSLA_Launcher_AT		
+CfgWeapons	CSLA_Sa58_Base	CSLA_baseWeapon		
+CfgWeapons	CSLA_Sa61	CSLA_Pi52		
+CfgWeapons	CSLA_UK59L	CSLA_MachinegunBase_7_62		
+CfgWeapons	CSLA_rSa61	CSLA_baseWeapon		
+CfgWeapons	LMG_S77_base_lxWS	Rifle_Long_Base_F		
+CfgWeapons	SPE_G43	SPE_RIFLE		
+CfgWeapons	SPE_K98	SPE_RIFLE		
+CfgWeapons	SPE_K98ZF39	SPE_SRIFLE		
+CfgWeapons	SPE_M1903A3_Springfield	SPE_RIFLE		
+CfgWeapons	SPE_M1911	SPE_PISTOL		
+CfgWeapons	SPE_M1918A2_BAR	SPE_LMG		
+CfgWeapons	SPE_M1919A4	SPE_LMG		
+CfgWeapons	SPE_M1A1_Thompson	SPE_SMG		
+CfgWeapons	SPE_M1_Carbine	SPE_RIFLE		
+CfgWeapons	SPE_M1_Garand	SPE_RIFLE		
+CfgWeapons	SPE_M3_GreaseGun	SPE_SMG		
+CfgWeapons	SPE_MG34	SPE_LMG		
+CfgWeapons	SPE_MG42	SPE_LMG		
+CfgWeapons	SPE_MP40	SPE_SMG		
+CfgWeapons	SPE_P08	SPE_PISTOL		
+CfgWeapons	SPE_STG44	SPE_RIFLE		
+CfgWeapons	SPE_Sten_Mk2	SPE_SMG		
+CfgWeapons	US85_1911	US85_pistolBase		
+CfgWeapons	US85_FAL_BASE	US85_weaponBase		
+CfgWeapons	US85_M14_M21_Base	US85_weaponBase		
+CfgWeapons	US85_M16_base	US85_weaponBase		
+CfgWeapons	US85_M249	US85_MachinegunBase_5_56		
+CfgWeapons	US85_M60_base	US85_MachinegunBase_7_62		
+CfgWeapons	US85_M9	US85_pistolBase		
+CfgWeapons	US85_MAAWS	US85_Launcher_AT		
+CfgWeapons	US85_MPV_BASE	US85_weaponBase		
+CfgWeapons	US85_MachinegunBase_5_56	US85_weaponBase		
+CfgWeapons	US85_MachinegunBase_7_62	US85_MachinegunBase_5_56		
+CfgWeapons	US85_SMAW	US85_Launcher_AT		
+CfgWeapons	arifle_Galat_base_lxWS	Rifle_Base_F		
+CfgWeapons	arifle_XMS_Base_lxWS	arifle_SPAR_01_base_F		
+CfgWeapons	arifle_XMS_Shot_lxWS	arifle_XMS_Base_lxWS		
+CfgWeapons	arifle_ash12_base_RF	Rifle_Base_F		
+CfgWeapons	gm_ak47_base	gm_rifle_base		
+CfgWeapons	gm_ak74_base	gm_rifle_base		
+CfgWeapons	gm_carlgustaf_m2_base	gm_launcher_base		
+CfgWeapons	gm_g36_base	gm_rifle_base		
+CfgWeapons	gm_g3_base	gm_rifle_base		
+CfgWeapons	gm_launcher_base	Launcher_Base_F		
+CfgWeapons	gm_m16_base	gm_rifle_base		
+CfgWeapons	gm_machineGun_base	gm_rifle_base		
+CfgWeapons	gm_mg3_base	gm_machineGun_base		
+CfgWeapons	gm_mp2_base	gm_rifle_base		
+CfgWeapons	gm_mp5_base	gm_rifle_base		
+CfgWeapons	gm_p1_base	gm_pistol_base		
+CfgWeapons	gm_pistol_base	Pistol_Base_F		
+CfgWeapons	gm_pk_base	gm_machineGun_base		
+CfgWeapons	gm_pm63_base	gm_rifle_base		
+CfgWeapons	gm_pm_base	gm_pistol_base		
+CfgWeapons	gm_rifle_base	Rifle_Base_F		
+CfgWeapons	gm_rpg7_base	gm_launcher_base		
+CfgWeapons	gm_svd_base	gm_rifle_base		
+CfgWeapons	hgun_DEagle_RF	Pistol_Base_F		
+CfgWeapons	hgun_Glock19_RF	Pistol_Base_F		
+CfgWeapons	m40a1	vn_rifle_boltaction_base		
+CfgWeapons	srifle_h6_base_rf	Rifle_Long_Base_F		
+CfgWeapons	vn_dp28	vn_lmg		
+CfgWeapons	vn_hd	vn_pistol		
+CfgWeapons	vn_hp	vn_m1911		
+CfgWeapons	vn_izh54	vn_shotgun		
+CfgWeapons	vn_k98k	vn_rifle762		
+CfgWeapons	vn_lmg	vn_rifle		
+CfgWeapons	vn_m10	vn_mk22		
+CfgWeapons	vn_m14	vn_rifle762		
+CfgWeapons	vn_m16	vn_rifle		
+CfgWeapons	vn_m1895	vn_mk22		
+CfgWeapons	vn_m1897	vn_shotgun		
+CfgWeapons	vn_m1911	vn_pistol		
+CfgWeapons	vn_m1928_tommy	vn_m1a1_tommy		
+CfgWeapons	vn_m1_garand	vn_rifle762		
+CfgWeapons	vn_m1a1_tommy	vn_smg		
+CfgWeapons	vn_m1carbine	vn_rifle762		
+CfgWeapons	vn_m38	vn_rifle_boltaction_clip_base		
+CfgWeapons	vn_m3a1	vn_smg		
+CfgWeapons	vn_m60	vn_lmg		
+CfgWeapons	vn_m712	vn_pistol		
+CfgWeapons	vn_mc10	vn_pps52		
+CfgWeapons	vn_mk22	vn_pistol		
+CfgWeapons	vn_mp40	vn_smg		
+CfgWeapons	vn_pk	vn_lmg		
+CfgWeapons	vn_pm	vn_pistol		
+CfgWeapons	vn_pps52	vn_smg		
+CfgWeapons	vn_ppsh41	vn_smg		
+CfgWeapons	vn_rifle	Rifle_Base_F		
+CfgWeapons	vn_rifle762	vn_rifle		
+CfgWeapons	vn_rifle_boltaction_base	vn_rifle762		
+CfgWeapons	vn_rifle_boltaction_clip_base	vn_rifle_boltaction_base		
+CfgWeapons	vn_rpg7	vn_Launcher_Base_F		
+CfgWeapons	vn_shotgun	vn_rifle		
+CfgWeapons	vn_sks	vn_rifle762		
+CfgWeapons	vn_smg	vn_rifle		
+CfgWeapons	vn_sten	vn_smg		
+CfgWeapons	vn_tt33	vn_pm		
+CfgWeapons	vn_type56	vn_rifle762		
+CfgWeapons	vn_vz61	vn_smg		
+CfgWeapons	vn_vz61_p	vn_pistol		
+CfgWeapons	vn_welrod	vn_hd		

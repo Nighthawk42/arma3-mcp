@@ -31,10 +31,22 @@ Two consequences:
 
 Every tool response links back to its source wiki page.
 
-## Config classnames — **not distributed**
+## `classnames/` — shared classname list
 
-`classes.json` and `classes-curated.json.gz` are produced by `npm run scan` from
-an Arma installation on the machine running it. **They are deliberately not
+A reference list of config classes for Arma 3, its creator DLC, CUP, RHS and
+CBA: each class's name, parent, numeric scope and in-game display name. Lists
+like this are common in the Arma community, and the repository owner chose to
+include one so scripts can refer to these classes.
+
+It contains no models, descriptions or other config values. The names and the
+content they refer to belong to Bohemia Interactive and the respective mod
+teams. Nothing here grants any right to them, and this is not covered by the
+MIT licence. No mod team has endorsed it.
+
+## Full class scan — **not distributed**
+
+`classes.json`, `classes-curated.json.gz` and `classes-dump.json` are produced
+by `npm run scan` and `npm run dump` from an Arma installation on the machine running it. **They are deliberately not
 committed and not published**, because the mods they are derived from carry
 licences that do not permit us to redistribute derived data:
 
@@ -47,11 +59,12 @@ licences that do not permit us to redistribute derived data:
 | ACE3 | GPL | copyleft |
 | Zeus Enhanced | GPLv3 | copyleft |
 
-RHS is the decisive one. A classname index is a transformation of their
+RHS is the decisive one. The full scan is a transformation of their
 material, and it carries thousands of their authored `displayName` strings —
 "T-72B (obr. 1984g.)" and so on. Bare identifiers might be defensible as
 uncopyrightable facts; several thousand authored display strings are not.
-NoDerivatives leaves no room for shipping that.
+NoDerivatives leaves no room for shipping that. `classnames/` is a limited
+exception made by the repository owner, not a change to this reading.
 
 Scanning your own installation for your own use is a different thing entirely,
 and is what the tooling is built for:
@@ -61,8 +74,7 @@ npm run scan -- "C:/Program Files (x86)/Steam/steamapps/common/Arma 3"
 npm run index
 ```
 
-The class tools report that no index is present until you do, rather than
-failing.
+Until you do, the class tools use `classnames/`.
 
 ## Summary
 
@@ -70,4 +82,5 @@ failing.
 | --- | --- |
 | `src/`, `scripts/`, `tests/` | MIT |
 | `data/corpus.json` | Bohemia Interactive wiki terms — non-commercial, attributed |
+| `data/classnames/` | see above; not MIT |
 | `data/classes*.json` | not distributed; generated locally from your own install |

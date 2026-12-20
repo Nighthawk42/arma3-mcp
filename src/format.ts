@@ -93,7 +93,7 @@ export function renderEntryLine(entry: Entry): string {
 export function renderClass(cls: ClassEntry): string {
   const out: string[] = [];
   out.push(`# ${cls.name}`);
-  out.push(`_${cls.root}_ — from **${cls.mod}** (${cls.addon})`);
+  out.push(`_${cls.root}_ — from **${cls.mod}**${cls.addon ? ` (${cls.addon})` : ""}`);
   if (cls.displayName) out.push(`Display name: ${cls.displayName}`);
   if (cls.scope !== undefined) out.push(`Scope: ${cls.scope} (${SCOPE_NAMES[cls.scope] ?? "?"})`);
   if (cls.faction) out.push(`Faction: ${cls.faction}`);

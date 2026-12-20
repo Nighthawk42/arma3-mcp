@@ -223,7 +223,7 @@ export function createServer(db: Db): McpServer {
       title: "Search config classnames",
       annotations: READ_ONLY,
       description:
-        "Search config classnames scanned from the local Arma install and its mods (CfgVehicles, CfgWeapons, CfgMagazines and more). Use it to find the exact classname to pass to createVehicle, or to see what a mod adds. Matching is lexical: classnames are identifiers, so exact and partial name matching beats semantic similarity here.",
+        "Search config classnames of Arma 3 and its mods (CfgVehicles, CfgWeapons, CfgMagazines and more). Use it to find the exact classname to pass to createVehicle, or to see what a mod adds. Matching is lexical: classnames are identifiers, so exact and partial name matching beats semantic similarity here.",
       inputSchema: {
         query: z.string().describe("Classname fragment or display name, e.g. rhs_2s1 or 'T-72'"),
         mod: z.string().optional().describe("Restrict to one mod folder, e.g. @RHSAFRF"),
@@ -249,7 +249,9 @@ export function createServer(db: Db): McpServer {
           "",
           ...hits.map((h) => renderClassLine(h.cls)),
           "",
-          `Scanned from the local install; classnames reflect the mods present on this machine.`,
+          info["classes.source"] === "classnames"
+            ? "From the bundled list: official content, CUP, RHS and CBA. Other mods need a local `npm run scan`."
+            : "Scanned from the local install; classnames reflect the mods present on this machine.",
         ].join("\n"),
       );
     },

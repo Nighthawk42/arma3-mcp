@@ -26,6 +26,7 @@
     "test": "vitest run",
     "scan": "tsx scripts/scan-mods.ts",
     "dump": "tsx scripts/dump-dlc.ts",
+    "classnames": "tsx scripts/export-classnames.ts",
     "assemble": "tsx scripts/assemble.ts",
     "smoke": "tsx scripts/smoke.ts",
     "scan:curated": "tsx scripts/scan-mods.ts --curated",

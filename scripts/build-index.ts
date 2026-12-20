@@ -2,7 +2,8 @@
  * Build data/index.sqlite from the corpora.
  *
  * Runs offline against data/corpus.json (wiki, tracked in git) and, when
- * present, data/classes.json (classnames, machine-specific and untracked).
+ * present, data/classes.json (classnames, machine-specific and untracked),
+ * falling back to the tracked data/classnames/.
  *
  *   npx tsx scripts/build-index.ts
  */
@@ -16,6 +17,7 @@ import { allowModelDownload, embed, MODEL_DIR, toBlob } from "../src/index/embed
 allowModelDownload();
 import type { Corpus } from "../src/types.js";
 import type { ClassEntry } from "../src/config/classes.js";
+import { fromClassnameFiles } from "../src/config/classnames.js";
 import { mergeDump } from "../src/config/dump.js";
 
 const DATA = path.resolve("data");
@@ -91,27 +93,34 @@ if (fs.existsSync(corpusFile)) {
 
 // --- classname corpus -------------------------------------------------------
 //
-// A local full scan wins when present: it covers every mod on this machine and
-// is a superset of the curated set. Otherwise fall back to the curated file
-// that ships with the package, so the tools still work without the mods
-// installed. They are not merged — that would double-count mods in both.
-const localFile = path.join(DATA, "classes.json");
-const curatedFile = path.join(DATA, "classes-curated.json.gz");
-const classesFile = fs.existsSync(localFile) ? localFile : curatedFile;
-let classCount = 0;
-if (fs.existsSync(classesFile)) {
-  const rawJson = classesFile.endsWith(".gz")
-    ? zlib.gunzipSync(fs.readFileSync(classesFile)).toString("utf8")
-    : fs.readFileSync(classesFile, "utf8");
-  const payload: { generatedAt: string; classes: ClassEntry[] } = JSON.parse(rawJson);
-  console.error(`classnames from ${path.basename(classesFile)}`);
+// A local scan wins when present: it covers every mod on this machine and more
+// fields. Otherwise the tracked list is used. They are not merged, so results
+// never claim a mod is installed when it is not.
+const sharedDir = path.join(DATA, "classnames");
+const scanFile = ["classes.json", "classes-curated.json.gz"]
+  .map((f) => path.join(DATA, f))
+  .find((f) => fs.existsSync(f));
+
+function loadClasses(): { source: string; generatedAt?: string; classes: ClassEntry[] } | undefined {
+  if (!scanFile) {
+    if (!fs.existsSync(sharedDir)) return undefined;
+    const files = fs.readdirSync(sharedDir).filter((f) => f.endsWith(".tsv"));
+    const texts = files.map((f): [string, string] => [f, fs.readFileSync(path.join(sharedDir, f), "utf8")]);
+    return { source: "classnames", classes: fromClassnameFiles(texts) };
+  }
+  const raw = fs.readFileSync(scanFile);
+  const scan = JSON.parse((scanFile.endsWith(".gz") ? zlib.gunzipSync(raw) : raw).toString("utf8"));
   const dumpFile = path.join(DATA, "classes-dump.json");
   if (fs.existsSync(dumpFile)) {
-    const before = payload.classes.length;
-    const dump: { classes: ClassEntry[] } = JSON.parse(fs.readFileSync(dumpFile, "utf8"));
-    payload.classes = mergeDump(payload.classes, dump.classes);
-    console.error(`${payload.classes.length - before} more from ${path.basename(dumpFile)}`);
+    scan.classes = mergeDump(scan.classes, JSON.parse(fs.readFileSync(dumpFile, "utf8")).classes);
   }
+  return { source: path.basename(scanFile), generatedAt: scan.generatedAt, classes: scan.classes };
+}
+
+let classCount = 0;
+const payload = loadClasses();
+if (payload) {
+  console.error(`classnames from ${payload.source}`);
   const insClass = db.prepare(
     "insert into classes(id, name, root, parent, displayName, scope, mod, addon, data) values (?,?,?,?,?,?,?,?,?)",
   );
@@ -134,10 +143,10 @@ if (fs.existsSync(classesFile)) {
     });
   });
   classCount = payload.classes.length;
-  setMeta.run("classes.generatedAt", payload.generatedAt);
-  setMeta.run("classes.source", path.basename(classesFile));
+  if (payload.generatedAt) setMeta.run("classes.generatedAt", payload.generatedAt);
+  setMeta.run("classes.source", payload.source);
 } else {
-  console.error("data/classes.json missing — run `npm run scan` to index local mods");
+  console.error("no classname data — run `npm run scan` to index local mods");
 }
 
 setMeta.run("builtAt", new Date().toISOString());

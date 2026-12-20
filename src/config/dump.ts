@@ -9,7 +9,7 @@ import { resolveClasses, type ClassEntry } from "./classes.js";
 const MARK = "##ARMAMCP##";
 
 /** Names for the folders `configSourceMod` reports, in the style of mod folders. */
-const MOD_NAMES: Record<string, string> = {
+export const DLC_NAMES: Record<string, string> = {
   vn: "@SOG Prairie Fire",
   gm: "@Global Mobilization",
   csla: "@CSLA Iron Curtain",
@@ -27,7 +27,7 @@ const OFFICIAL = new Set([
 function modName(source: string): string {
   const key = source.toLowerCase();
   if (OFFICIAL.has(key)) return "@ArmA3";
-  return MOD_NAMES[key] ?? source;
+  return DLC_NAMES[key] ?? source;
 }
 
 /** The last dump in the log. Throws when there is none or it is incomplete. */

@@ -10,7 +10,8 @@ it; the server itself never makes a network request.
 
 1. **Wiki pipeline** — MediaWiki API -> wikitext -> `{{RV}}` parser -> `data/corpus.json`
 2. **Config pipeline** — PBO archives on disk -> de-rapified configs -> `data/classes.json`
-   (local only; never committed — see Licensing below)
+   (local only; never committed — see Licensing below). `npm run classnames`
+   reduces it to the tracked `data/classnames/`, the fallback without a scan
 
 Both are folded into `data/index.sqlite` by `scripts/build-index.ts`.
 
@@ -27,6 +28,7 @@ npm run assemble   # rebuild corpus.json from ingest checkpoints
 npm run update     # incremental wiki update via recentchanges
 npm run scan -- "<Arma install path>"   # scan PBOs for classnames
 npm run dump -- "<Arma install path>"   # classes of encrypted DLC, listed by the game itself
+npm run classnames # refresh the tracked data/classnames/ from scan + dump
 npm run index      # build data/index.sqlite from the corpora
 npm run smoke      # drive every tool through an in-memory MCP client
 ```
@@ -85,10 +87,13 @@ The repository is licensed **by component**, and that is deliberate:
 - `data/corpus.json` is wiki content under Bohemia Interactive's terms, which
   require derived works to remain **non-commercial**. It therefore cannot be
   MIT, and the repository cannot carry a single MIT licence while containing it.
-- Classname data is **never committed or published**. RHS ships under
-  CC BY-NC-ND; a classname index is a derivative carrying thousands of their
-  authored `displayName` strings, so NoDerivatives rules out redistributing it.
-  It is generated locally by `npm run scan`.
+- `data/classnames/*.tsv` is the one exception to the rule below, approved by the
+  repository owner on 2026-12-20. It lists name, parent, scope and display name
+  for official content, CUP, RHS and CBA. Do not widen it to other mods or other
+  config values without asking.
+- The full scan (`classes*.json`) is **never committed or published**: RHS ships
+  under CC BY-NC-ND, which rules out redistributing derived config data. It is
+  generated locally by `npm run scan` and `npm run dump`.
 - `package.json` `files` is `dist` + docs only, for the same reason: publishing
   the corpus to npm would put non-commercial content where consumers may use it
   commercially.

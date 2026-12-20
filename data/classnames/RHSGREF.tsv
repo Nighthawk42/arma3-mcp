@@ -1,0 +1,1552 @@
+root	name	parent	scope	displayName
+CfgAmmo	rhs_ammo_20x139mm_AP	rhs_ammo_20mm_AP		
+CfgAmmo	rhs_ammo_20x139mm_HE	rhs_ammo_20x139mm_AP		
+CfgAmmo	rhs_ammo_20x139mm_mixed	SubmunitionBase		
+CfgAmmo	rhs_ammo_75x55_Ball	BulletBase		
+CfgAmmo	rhs_ammo_762x25_Ball	BulletBase		
+CfgAmmo	rhs_ammo_762x63_M1T_tracer	BulletBase		
+CfgAmmo	rhs_ammo_762x63_M2B_ball	BulletBase		
+CfgAmmo	rhs_ammo_792x33_SmE_ball	BulletBase		
+CfgAmmo	rhs_ammo_792x57_Ball	BulletBase		
+CfgAmmo	rhs_ammo_8mm_mhp	BulletBase	2	
+CfgAmmo	rhs_ammo_9x17	B_9x21_Ball		
+CfgAmmo	rhs_ammo_f1	GrenadeHand		
+CfgAmmo	rhs_ammo_l159_fuelpod_proxy	rhs_ammo_atgmBase_base		
+CfgAmmo	rhs_ammo_panzerfaust60_penetrator	rhs_ammo_3bk12_penetrator		
+CfgAmmo	rhs_ammo_panzerfaust60_rocket	R_PG32V_F		
+CfgAmmo	rhs_ammo_rpg75_penetrator	rhs_ammo_3bk12_penetrator		
+CfgAmmo	rhs_ammo_rpg75_rocket	R_PG32V_F		
+CfgAmmo	rhs_ammo_zt3	rhs_ammo_atgmBase_base		
+CfgAmmo	rhs_ammo_zt3_penetrator	rhs_ammo_9m112_penetrator		
+CfgAmmo	rhs_ammo_zt6	Missile_AGM_02_F		
+CfgAmmo	rhs_ammo_zt6_penetrator	rhsusf_ammo_basic_penetrator		
+CfgAmmo	rhs_charge_M2tet_x2_ammo	DemoCharge_Remote_Ammo		
+CfgAmmo	rhs_charge_sb3kg_ammo	GrenadeHand		
+CfgAmmo	rhs_charge_tnt_x2_ammo	GrenadeHand		
+CfgAmmo	rhs_grenade_anm8_ammo	SmokeShell		
+CfgAmmo	rhs_grenade_m15_ammo	GrenadeHand		
+CfgAmmo	rhs_grenade_m1939e_ammo	GrenadeHand		
+CfgAmmo	rhs_grenade_m1939e_f_ammo	rhs_grenade_m1939e_ammo		
+CfgAmmo	rhs_grenade_m1939l_ammo	rhs_grenade_m1939e_ammo		
+CfgAmmo	rhs_grenade_m1939l_f_ammo	rhs_grenade_m1939e_ammo		
+CfgAmmo	rhs_grenade_mki_ammo	SmokeShell		
+CfgAmmo	rhs_grenade_mkii_ammo	GrenadeHand		
+CfgAmmo	rhs_grenade_mkiiia1_ammo	GrenadeHand		
+CfgAmmo	rhs_grenade_nbhgr39B_ammo	rhs_grenade_nbhgr39_ammo		
+CfgAmmo	rhs_grenade_nbhgr39_ammo	SmokeShell		
+CfgAmmo	rhs_grenade_sthgr24_ammo	GrenadeHand		
+CfgAmmo	rhs_grenade_sthgr24_heerfrag_ammo	rhs_grenade_sthgr24_ammo		
+CfgAmmo	rhs_grenade_sthgr24_ssfrag_ammo	rhs_grenade_sthgr24_ammo		
+CfgAmmo	rhs_grenade_sthgr24_x7bundle_ammo	GrenadeHand		
+CfgAmmo	rhs_grenade_sthgr43_ammo	rhs_grenade_sthgr24_ammo		
+CfgAmmo	rhs_grenade_sthgr43_heerfrag_ammo	rhs_grenade_sthgr24_ammo		
+CfgAmmo	rhs_grenade_sthgr43_ssfrag_ammo	rhs_grenade_sthgr24_ammo		
+CfgAmmo	rhs_grenade_vog17_ammo	GrenadeHand		
+CfgAmmo	rhs_grenade_vog25_ammo	GrenadeHand		
+CfgAmmo	rhs_mine_M3_pressure_ammo	APERSMine_Range_Ammo		
+CfgAmmo	rhs_mine_M3_tripwire_ammo	rhs_mine_M3_pressure_ammo		
+CfgAmmo	rhs_mine_M7A2_ammo	APERSMine_Range_Ammo		
+CfgAmmo	rhs_mine_Mk2_pressure_ammo	APERSMine_Range_Ammo		
+CfgAmmo	rhs_mine_Mk2_tripwire_ammo	rhs_mine_Mk2_pressure_ammo		
+CfgAmmo	rhs_mine_TM43_ammo	ATMine_Range_Ammo		
+CfgAmmo	rhs_mine_a200_bz_ammo	APERSMine_Range_Ammo		
+CfgAmmo	rhs_mine_a200_dz35_ammo	rhs_mine_a200_bz_ammo		
+CfgAmmo	rhs_mine_bounding_trigger_base	APERSMine_Range_Ammo		
+CfgAmmo	rhs_mine_glasmine43_bz_ammo	rhs_mine_glasmine43_hz_ammo		
+CfgAmmo	rhs_mine_glasmine43_hz_ammo	APERSMine_Range_Ammo		
+CfgAmmo	rhs_mine_m2a3b_explo_ammo	ShellBase		
+CfgAmmo	rhs_mine_m2a3b_press_ammo	rhs_mine_bounding_trigger_base		
+CfgAmmo	rhs_mine_m2a3b_trip_ammo	rhs_mine_m2a3b_press_ammo		
+CfgAmmo	rhs_mine_smine35_press_ammo	APERSBoundingMine_Range_Ammo		
+CfgAmmo	rhs_mine_smine35_trip_ammo	rhs_mine_bounding_trigger_base		
+CfgAmmo	rhs_mine_smine35_trip_explo_ammo	ShellBase		
+CfgAmmo	rhs_mine_smine44_press_ammo	APERSBoundingMine_Range_Ammo		
+CfgAmmo	rhs_mine_smine44_trip_ammo	rhs_mine_smine35_trip_ammo		
+CfgAmmo	rhs_mine_smine44_trip_explo_ammo	rhs_mine_smine35_trip_explo_ammo		
+CfgAmmo	rhs_mine_stockmine43_2m_ammo	APERSTripMine_Wire_Ammo		
+CfgAmmo	rhs_mine_stockmine43_4m_ammo	rhs_mine_stockmine43_2m_ammo		
+CfgAmmo	rhsgref_ammo_rkg3em	GrenadeHand		
+CfgAmmo	rhsgref_ammo_rkg3em_explosion	BulletBase		
+CfgAmmo	rhsgref_ammo_rkg3em_fly	GrenadeHand		
+CfgAmmo	rhsgref_ammo_rkg3em_penetrator	rhs_ammo_3bk12_penetrator		
+CfgAmmo	rhsgref_ammo_rkg3em_uxo	SmokeShell		
+CfgFactionClasses	rhsgref_faction_cdf_air			CDF (Air Forces)
+CfgFactionClasses	rhsgref_faction_cdf_air_b	rhsgref_faction_cdf_air		CDF (Air Forces)
+CfgFactionClasses	rhsgref_faction_cdf_ground			CDF (Ground Forces)
+CfgFactionClasses	rhsgref_faction_cdf_ground_b	rhsgref_faction_cdf_ground		CDF (Ground Forces)
+CfgFactionClasses	rhsgref_faction_cdf_ng			CDF (National Guard)
+CfgFactionClasses	rhsgref_faction_cdf_ng_b	rhsgref_faction_cdf_ng		CDF (National Guard)
+CfgFactionClasses	rhsgref_faction_chdkz			ChDKZ
+CfgFactionClasses	rhsgref_faction_chdkz_g	rhsgref_faction_chdkz		ChDKZ
+CfgFactionClasses	rhsgref_faction_hidf			Horizon Islands Defence Force
+CfgFactionClasses	rhsgref_faction_nationalist			NAPA
+CfgFactionClasses	rhsgref_faction_tla			Tanoan Liberation Army
+CfgFactionClasses	rhsgref_faction_tla_g	rhsgref_faction_tla		Tanoan Liberation Army
+CfgFactionClasses	rhsgref_faction_un			CDF (UN)
+CfgFunctions	RHSGREF			
+CfgMagazines	rhs_30Rnd_762x39mm_Savz58	rhs_30Rnd_762x39mm	2	30Rnd Sa vz. 58 7.62x39mm
+CfgMagazines	rhs_30Rnd_762x39mm_Savz58_tracer	rhs_30Rnd_762x39mm_tracer	2	30Rnd Sa vz. 58 7.62x39mm (Tracer)
+CfgMagazines	rhs_charge_M2tet_x2_mag	DemoCharge_Remote_Mag	2	Tetrytol Charge (2.5lb Placed)
+CfgMagazines	rhs_charge_sb3kg_mag	HandGrenade	2	Sprengbuechse (3kg)
+CfgMagazines	rhs_charge_tnt_x2_mag	HandGrenade	2	TNT Charge (1lb Thrown)
+CfgMagazines	rhs_grenade_anm8_mag	HandGrenade	2	M8 Smoke Grenade
+CfgMagazines	rhs_grenade_khattabka_vog17_mag	HandGrenade		VOG-17 (Khattabka)
+CfgMagazines	rhs_grenade_khattabka_vog25_mag	HandGrenade		VOG-25 (Khattabka)
+CfgMagazines	rhs_grenade_m15_mag	HandGrenade	2	M15 WP Grenade
+CfgMagazines	rhs_grenade_m1939e_f_mag	rhs_grenade_m1939e_mag	2	Ei.Hgr.39 Fragmentation (Early)
+CfgMagazines	rhs_grenade_m1939e_mag	HandGrenade	2	Ei.Hgr.39 Concussive (Early)
+CfgMagazines	rhs_grenade_m1939l_f_mag	rhs_grenade_m1939e_mag	2	Ei.Hgr.39 Fragmentation (Late)
+CfgMagazines	rhs_grenade_m1939l_mag	rhs_grenade_m1939e_mag	2	Ei.Hgr.39 Concussive (Late)
+CfgMagazines	rhs_grenade_mki_mag	HandGrenade	2	Mk 1 Illumination
+CfgMagazines	rhs_grenade_mkii_mag	HandGrenade	2	Mk 2 Fragmentation
+CfgMagazines	rhs_grenade_mkiiia1_mag	HandGrenade	2	Mk 3A1 Concussion
+CfgMagazines	rhs_grenade_nbhgr39B_mag	rhs_grenade_nbhgr39_mag	2	Nb.Hgr.39B (Late)
+CfgMagazines	rhs_grenade_nbhgr39_mag	SmokeShell	2	Nb.Hgr.39 (Early)
+CfgMagazines	rhs_grenade_sthgr24_SSfrag_mag	rhs_grenade_sthgr24_mag	2	St.Hgr.24 Fragmentation (SS)
+CfgMagazines	rhs_grenade_sthgr24_heerfrag_mag	rhs_grenade_sthgr24_mag	2	St.Hgr.24 Fragmentation (Heer)
+CfgMagazines	rhs_grenade_sthgr24_mag	HandGrenade	2	St.Hgr.24
+CfgMagazines	rhs_grenade_sthgr24_x7bundle_mag	HandGrenade	2	St.Hgr.24 x7 Bundle
+CfgMagazines	rhs_grenade_sthgr43_SSfrag_mag	rhs_grenade_sthgr24_mag	2	St.Hgr.43 Fragmentation (SS)
+CfgMagazines	rhs_grenade_sthgr43_heerfrag_mag	rhs_grenade_sthgr24_mag	2	St.Hgr.43 Fragmentation (Heer)
+CfgMagazines	rhs_grenade_sthgr43_mag	rhs_grenade_sthgr24_mag	2	St.Hgr.43
+CfgMagazines	rhs_mag_20Rnd_762x51_m61_fnfal	rhs_mag_20Rnd_762x51_m80_fnfal	2	20rnd FN FAL M61 AP
+CfgMagazines	rhs_mag_20Rnd_762x51_m62_fnfal	rhs_mag_20Rnd_762x51_m80_fnfal	2	20rnd FN FAL M62 (Tracer)
+CfgMagazines	rhs_mag_20Rnd_762x51_m80_fnfal	CA_Magazine	2	20rnd FN FAL M80
+CfgMagazines	rhs_mag_20Rnd_762x51_m80a1_fnfal	rhs_mag_20Rnd_762x51_m80_fnfal	2	20rnd FN FAL M80A1 EPR
+CfgMagazines	rhs_mag_30Rnd_762x51_m61_fnfal	rhs_mag_30Rnd_762x51_m80_fnfal	1	30rnd FN FAL M61 AP
+CfgMagazines	rhs_mag_30Rnd_762x51_m62_fnfal	rhs_mag_30Rnd_762x51_m80_fnfal	1	30rnd FN FAL M62 (Tracer)
+CfgMagazines	rhs_mag_30Rnd_762x51_m80_fnfal	rhs_mag_20Rnd_762x51_m80_fnfal	1	30rnd FN FAL M80
+CfgMagazines	rhs_mag_30Rnd_762x51_m80a1_fnfal	rhs_mag_30Rnd_762x51_m80_fnfal	1	30rnd FN FAL M80A1 EPR
+CfgMagazines	rhs_mag_6x8mm_mhp	CA_Magazine	2	6Rnd Type 94 Nambu 8x22mm
+CfgMagazines	rhs_mag_762x25_8	CA_Magazine	2	8Rnd TT-33 7.62x25mm
+CfgMagazines	rhs_mag_GI2_420_AP	VehicleMagazine	2	20x139mm Armor-Piercing Capped
+CfgMagazines	rhs_mag_GI2_420_HE	VehicleMagazine	2	20x139mm High-Explosive Indenciary
+CfgMagazines	rhs_mag_f1	HandGrenade		F-1
+CfgMagazines	rhs_mag_l159_fuelpod	VehicleMagazine		Fuel Pod
+CfgMagazines	rhs_mag_l159_fuelpod_grey	rhs_mag_l159_fuelpod		Fuel Pod (Grey)
+CfgMagazines	rhs_mag_m1garand_ads	CA_Magazine	1	
+CfgMagazines	rhs_mag_zpl20_apit	rhs_mag_zpl20_hei	2	20x139mm Armor-Piercing Incendary Traced
+CfgMagazines	rhs_mag_zpl20_hei	VehicleMagazine	2	20x139mm High-Explosive Indenciary
+CfgMagazines	rhs_mag_zpl20_mixed	rhs_mag_zpl20_hei	2	20x139mm Mixed
+CfgMagazines	rhs_mag_zt3	VehicleMagazine		ZT3 Ingwe
+CfgMagazines	rhs_mag_zt3_4	rhs_mag_zt3	2	ZT3 Ingwe
+CfgMagazines	rhs_mag_zt6	VehicleMagazine		ZT6 Mokopa
+CfgMagazines	rhs_mag_zt6_4	rhs_mag_zt6	2	ZT6 Mokopa
+CfgMagazines	rhs_mine_M3_tripwire_mag	APERSTripMine_Wire_Mag	2	M3 (Tripwire) AP Mine
+CfgMagazines	rhs_mine_M7A2_mag	APERSMine_Range_Mag	2	M7A2 AP Mine
+CfgMagazines	rhs_mine_Mk2_tripwire_mag	APERSTripMine_Wire_Mag	2	Mk 2 (Tripwire) AP Mine
+CfgMagazines	rhs_mine_TM43_mag	ATMine_Range_Mag	2	Tellermine 43
+CfgMagazines	rhs_mine_a200_bz_mag	APERSMine_Range_Mag	2	Beh.Schu.Mi.A200 (B.Z.) AP Mine
+CfgMagazines	rhs_mine_a200_dz35_mag	rhs_mine_a200_bz_mag	2	Beh.Schu.Mi.A200 (D.Z.35) AP Mine
+CfgMagazines	rhs_mine_glasmine43_bz_mag	rhs_mine_glasmine43_hz_mag	2	Gl.Mi.43 (B.Z.) AP Mine
+CfgMagazines	rhs_mine_glasmine43_hz_mag	APERSMine_Range_Mag	2	Gl.Mi.43 (H.Z.44) AP Mine
+CfgMagazines	rhs_mine_m2a3b_press_mag	APERSBoundingMine_Range_Mag	2	M2A3B APB Mine
+CfgMagazines	rhs_mine_m2a3b_trip_mag	rhs_mine_m2a3b_press_mag	2	M2A3B (Tripwire) APB Mine
+CfgMagazines	rhs_mine_m3_pressure_mag	APERSMine_Range_Mag	2	M3 AP Mine
+CfgMagazines	rhs_mine_mk2_pressure_mag	APERSMine_Range_Mag	2	Mk 2 AP Mine
+CfgMagazines	rhs_mine_smine35_press_mag	APERSBoundingMine_Range_Mag	2	S.Mi.35 (S.Mi.Z.35) APB Mine
+CfgMagazines	rhs_mine_smine35_trip_mag	rhs_mine_smine35_press_mag	2	S.Mi.35 (W) APB Mine
+CfgMagazines	rhs_mine_smine44_press_mag	rhs_mine_smine44_trip_mag	2	S.Mi.44 (S.Mi.Z.35) APB Mine
+CfgMagazines	rhs_mine_smine44_trip_mag	APERSBoundingMine_Range_Mag	2	S.Mi.44 (S.Mi.Z.44) APB Mine
+CfgMagazines	rhs_mine_stockmine43_2m_mag	APERSTripMine_Wire_Mag	2	St.Mi.43/I (2m) AP Mine
+CfgMagazines	rhs_mine_stockmine43_4m_mag	rhs_mine_stockmine43_2m_mag	2	St.Mi.43/II (4m) AP Mine
+CfgMagazines	rhs_panzerfaust60_mag	FakeMagazine	1	Panzerfaust 60
+CfgMagazines	rhs_rpg75_mag	FakeMagazine	1	RPG-75
+CfgMagazines	rhsgref_10Rnd_792x57_m76	CA_Magazine	2	10rnd M76 7.9x57mm M75
+CfgMagazines	rhsgref_10rnd_765x17_vz61	rhsgref_20rnd_765x17_vz61	2	10rnd Vz. 61 7.65x17mm
+CfgMagazines	rhsgref_1Rnd_00Buck	CA_Magazine	2	1Rnd 00 Buckshot
+CfgMagazines	rhsgref_1Rnd_Slug	rhsgref_1Rnd_00Buck	2	1Rnd 12g Slug
+CfgMagazines	rhsgref_20rnd_1143x23_M1911B_SMG	rhsgref_30rnd_1143x23_M1911B_SMG	2	20Rnd .45ACP M1911
+CfgMagazines	rhsgref_20rnd_1143x23_M1T_SMG	rhsgref_30rnd_1143x23_M1T_SMG	2	20Rnd .45ACP M1 (Tracer)
+CfgMagazines	rhsgref_20rnd_765x17_vz61	CA_Magazine	2	20rnd Vz. 61 7.65x17mm
+CfgMagazines	rhsgref_24rnd_75x55_Stgw57	CA_Magazine	2	24Rnd Stgw 57 7.5x55mm
+CfgMagazines	rhsgref_25Rnd_792x33_SmE_StG	CA_Magazine	2	25Rnd 7.92x33 S.m.E.
+CfgMagazines	rhsgref_296Rnd_792x57_SmE_belt	CA_Magazine	2	296Rnd 7.92x57 Belt S.m.E.
+CfgMagazines	rhsgref_296Rnd_792x57_SmE_notracers_belt	rhsgref_296Rnd_792x57_SmE_belt	2	296Rnd 7.92x57 Belt S.m.E. (No Tracers)
+CfgMagazines	rhsgref_296Rnd_792x57_SmK_alltracers_belt	rhsgref_296Rnd_792x57_SmK_belt	2	296Rnd 7.92x57 Belt S.m.K.L'Spur (All Tracers)
+CfgMagazines	rhsgref_296Rnd_792x57_SmK_belt	rhsgref_296Rnd_792x57_SmE_belt	2	296Rnd 7.92x57 Belt S.m.K.
+CfgMagazines	rhsgref_30Rnd_792x33_SmE_StG	CA_Magazine	2	30Rnd 7.92x33 S.m.E.
+CfgMagazines	rhsgref_30rnd_1143x23_M1911B_2mag_SMG	rhsgref_30rnd_1143x23_M1911B_SMG	2	30Rnd .45ACP M1911 (Jungle mag)
+CfgMagazines	rhsgref_30rnd_1143x23_M1911B_SMG	CA_Magazine	2	30Rnd .45ACP M1911
+CfgMagazines	rhsgref_30rnd_1143x23_M1T_2mag_SMG	rhsgref_30rnd_1143x23_M1T_SMG	2	30Rnd .45ACP M1 (Tracer/Jungle mag)
+CfgMagazines	rhsgref_30rnd_1143x23_M1T_SMG	rhsgref_30rnd_1143x23_M1911B_SMG	2	30Rnd .45ACP M1 (Tracer)
+CfgMagazines	rhsgref_30rnd_556x45_m21	CA_Magazine	2	30rnd M21 M855
+CfgMagazines	rhsgref_30rnd_556x45_m21_t	rhsgref_30rnd_556x45_m21	2	30rnd M21 M856A1 (Tracer)
+CfgMagazines	rhsgref_30rnd_556x45_vhs2	CA_Magazine	2	30rnd VHS-2 M855A1
+CfgMagazines	rhsgref_30rnd_556x45_vhs2_t	rhsgref_30rnd_556x45_vhs2	2	30rnd VHS-2 M856A1 (Tracer)
+CfgMagazines	rhsgref_50Rnd_792x57_SmE_drum	CA_Magazine	2	50Rnd 7.92x57 Drum S.m.E.
+CfgMagazines	rhsgref_50Rnd_792x57_SmE_notracers_drum	rhsgref_50Rnd_792x57_SmE_drum	2	50Rnd 7.92x57 Drum S.m.E. (No Tracers)
+CfgMagazines	rhsgref_50Rnd_792x57_SmK_alltracers_drum	rhsgref_50Rnd_792x57_SmK_drum	2	50Rnd 7.92x57 Drum S.m.K.L'Spur (All Tracers)
+CfgMagazines	rhsgref_50Rnd_792x57_SmK_drum	rhsgref_50Rnd_792x57_SmE_drum	2	50Rnd 7.92x57 Drum S.m.K.
+CfgMagazines	rhsgref_5Rnd_762x54_m38	CA_Magazine	2	5rnd 7.62x54Rmm clip
+CfgMagazines	rhsgref_5Rnd_792x57_kar98k	CA_Magazine	2	5rnd 7.92x57mm clip
+CfgMagazines	rhsgref_8Rnd_762x63_M2B_M1rifle	CA_Magazine	2	8Rnd .30-06 M2
+CfgMagazines	rhsgref_8Rnd_762x63_Tracer_M1T_M1rifle	rhsgref_8Rnd_762x63_M2B_M1rifle	2	8Rnd .30-06 M1 (Tracer)
+CfgMagazines	rhsgref_mag_rkg3em	HandGrenade		RKG-3EM
+CfgVehicleClasses	rhs_vehclass_infantry			Infantry
+CfgVehicleClasses	rhs_vehclass_mrap			MRAP
+CfgVehicleClasses	rhsgref_vehclass_infantry_cdf			Infantry (CDF)
+CfgVehicleClasses	rhsgref_vehclass_infantry_militia			Infantry (Militia)
+CfgVehicleClasses	rhsgref_vehclass_infantry_para			Infantry (Para)
+CfgVehicleClasses	rhsgref_vehclass_infantry_paramil			Infantry (Paramilitary)
+CfgVehicleClasses	rhsgref_vehclass_infantry_recon			Infantry (Recon)
+CfgVehicles	Item_rhs_30Rnd_762x39mm_Savz58	WeaponHolder_Single_limited_item_F	2	30Rnd Sa vz. 58 7.62x39mm
+CfgVehicles	Item_rhs_30Rnd_762x39mm_Savz58_tracer	WeaponHolder_Single_limited_item_F	2	30Rnd Sa vz. 58 7.62x39mm (Tracer)
+CfgVehicles	Item_rhs_charge_M2tet_x2_mag	WeaponHolder_Single_limited_item_F	2	Tetrytol Charge (2.5lb Placed)
+CfgVehicles	Item_rhs_charge_sb3kg_mag	WeaponHolder_Single_limited_item_F	2	Sprengbuechse (3kg)
+CfgVehicles	Item_rhs_charge_tnt_x2_mag	WeaponHolder_Single_limited_item_F	2	TNT Charge (1lb Thrown)
+CfgVehicles	Item_rhs_grenade_anm8_mag	WeaponHolder_Single_limited_item_F	2	M8 Smoke Grenade
+CfgVehicles	Item_rhs_grenade_m15_mag	WeaponHolder_Single_limited_item_F	2	M15 WP Grenade
+CfgVehicles	Item_rhs_grenade_m1939e_f_mag	WeaponHolder_Single_limited_item_F	2	Ei.Hgr.39 Fragmentation (Early)
+CfgVehicles	Item_rhs_grenade_m1939e_mag	WeaponHolder_Single_limited_item_F	2	Ei.Hgr.39 Concussive (Early)
+CfgVehicles	Item_rhs_grenade_m1939l_f_mag	WeaponHolder_Single_limited_item_F	2	Ei.Hgr.39 Fragmentation (Late)
+CfgVehicles	Item_rhs_grenade_m1939l_mag	WeaponHolder_Single_limited_item_F	2	Ei.Hgr.39 Concussive (Late)
+CfgVehicles	Item_rhs_grenade_mki_mag	WeaponHolder_Single_limited_item_F	2	Mk 1 Illumination
+CfgVehicles	Item_rhs_grenade_mkii_mag	WeaponHolder_Single_limited_item_F	2	Mk 2 Fragmentation
+CfgVehicles	Item_rhs_grenade_mkiiia1_mag	WeaponHolder_Single_limited_item_F	2	Mk 3A1 Concussion
+CfgVehicles	Item_rhs_grenade_nbhgr39B_mag	WeaponHolder_Single_limited_item_F	2	Nb.Hgr.39B (Late)
+CfgVehicles	Item_rhs_grenade_nbhgr39_mag	WeaponHolder_Single_limited_item_F	2	Nb.Hgr.39 (Early)
+CfgVehicles	Item_rhs_grenade_sthgr24_SSfrag_mag	WeaponHolder_Single_limited_item_F	2	St.Hgr.24 Fragmentation (SS)
+CfgVehicles	Item_rhs_grenade_sthgr24_heerfrag_mag	WeaponHolder_Single_limited_item_F	2	St.Hgr.24 Fragmentation (Heer)
+CfgVehicles	Item_rhs_grenade_sthgr24_mag	WeaponHolder_Single_limited_item_F	2	St.Hgr.24
+CfgVehicles	Item_rhs_grenade_sthgr24_x7bundle_mag	WeaponHolder_Single_limited_item_F	2	St.Hgr.24 x7 Bundle
+CfgVehicles	Item_rhs_grenade_sthgr43_SSfrag_mag	WeaponHolder_Single_limited_item_F	2	St.Hgr.43 Fragmentation (SS)
+CfgVehicles	Item_rhs_grenade_sthgr43_heerfrag_mag	WeaponHolder_Single_limited_item_F	2	St.Hgr.43 Fragmentation (Heer)
+CfgVehicles	Item_rhs_grenade_sthgr43_mag	WeaponHolder_Single_limited_item_F	2	St.Hgr.43
+CfgVehicles	Item_rhs_mag_20Rnd_762x51_m61_fnfal	WeaponHolder_Single_limited_item_F	2	20rnd FN FAL M61 AP
+CfgVehicles	Item_rhs_mag_20Rnd_762x51_m62_fnfal	WeaponHolder_Single_limited_item_F	2	20rnd FN FAL M62 (Tracer)
+CfgVehicles	Item_rhs_mag_20Rnd_762x51_m80_fnfal	WeaponHolder_Single_limited_item_F	2	20rnd FN FAL M80
+CfgVehicles	Item_rhs_mag_20Rnd_762x51_m80a1_fnfal	WeaponHolder_Single_limited_item_F	2	20rnd FN FAL M80A1 EPR
+CfgVehicles	Item_rhs_mag_6x8mm_mhp	WeaponHolder_Single_limited_item_F	2	6Rnd Type 94 Nambu 8x22mm
+CfgVehicles	Item_rhs_mag_762x25_8	WeaponHolder_Single_limited_item_F	2	8Rnd TT-33 7.62x25mm
+CfgVehicles	Item_rhs_mag_f1	WeaponHolder_Single_limited_item_F	2	F-1
+CfgVehicles	Item_rhs_mine_M3_tripwire_mag	WeaponHolder_Single_limited_item_F	2	M3 (Tripwire) AP Mine
+CfgVehicles	Item_rhs_mine_M7A2_mag	WeaponHolder_Single_limited_item_F	2	M7A2 AP Mine
+CfgVehicles	Item_rhs_mine_Mk2_tripwire_mag	WeaponHolder_Single_limited_item_F	2	Mk 2 (Tripwire) AP Mine
+CfgVehicles	Item_rhs_mine_TM43_mag	WeaponHolder_Single_limited_item_F	2	Tellermine 43
+CfgVehicles	Item_rhs_mine_a200_bz_mag	WeaponHolder_Single_limited_item_F	2	Beh.Schu.Mi.A200 (B.Z.) AP Mine
+CfgVehicles	Item_rhs_mine_a200_dz35_mag	WeaponHolder_Single_limited_item_F	2	Beh.Schu.Mi.A200 (D.Z.35) AP Mine
+CfgVehicles	Item_rhs_mine_glasmine43_bz_mag	WeaponHolder_Single_limited_item_F	2	Gl.Mi.43 (B.Z.) AP Mine
+CfgVehicles	Item_rhs_mine_glasmine43_hz_mag	WeaponHolder_Single_limited_item_F	2	Gl.Mi.43 (H.Z.44) AP Mine
+CfgVehicles	Item_rhs_mine_m2a3b_press_mag	WeaponHolder_Single_limited_item_F	2	M2A3B APB Mine
+CfgVehicles	Item_rhs_mine_m2a3b_trip_mag	WeaponHolder_Single_limited_item_F	2	M2A3B (Tripwire) APB Mine
+CfgVehicles	Item_rhs_mine_m3_pressure_mag	WeaponHolder_Single_limited_item_F	2	M3 AP Mine
+CfgVehicles	Item_rhs_mine_mk2_pressure_mag	WeaponHolder_Single_limited_item_F	2	Mk 2 AP Mine
+CfgVehicles	Item_rhs_mine_smine35_press_mag	WeaponHolder_Single_limited_item_F	2	S.Mi.35 (S.Mi.Z.35) APB Mine
+CfgVehicles	Item_rhs_mine_smine35_trip_mag	WeaponHolder_Single_limited_item_F	2	S.Mi.35 (W) APB Mine
+CfgVehicles	Item_rhs_mine_smine44_press_mag	WeaponHolder_Single_limited_item_F	2	S.Mi.44 (S.Mi.Z.35) APB Mine
+CfgVehicles	Item_rhs_mine_smine44_trip_mag	WeaponHolder_Single_limited_item_F	2	S.Mi.44 (S.Mi.Z.44) APB Mine
+CfgVehicles	Item_rhs_mine_stockmine43_2m_mag	WeaponHolder_Single_limited_item_F	2	St.Mi.43/I (2m) AP Mine
+CfgVehicles	Item_rhs_mine_stockmine43_4m_mag	WeaponHolder_Single_limited_item_F	2	St.Mi.43/II (4m) AP Mine
+CfgVehicles	Item_rhs_weap_Izh18	Weapon_Base_F	2	IZh-18 12 Gauge
+CfgVehicles	Item_rhs_weap_MP44	Weapon_Base_F	2	MP44
+CfgVehicles	Item_rhs_weap_fnmag	Weapon_Base_F	2	FN MAG
+CfgVehicles	Item_rhs_weap_kar98k	Weapon_Base_F	2	Karabiner 98 Kurz
+CfgVehicles	Item_rhs_weap_l1a1	Weapon_Base_F	2	L1A1 (Polymer)
+CfgVehicles	Item_rhs_weap_l1a1_wood	Weapon_Base_F	2	L1A1 (Wood)
+CfgVehicles	Item_rhs_weap_m1garand_sa43	Weapon_Base_F	2	M1 Garand
+CfgVehicles	Item_rhs_weap_m21a	Weapon_Base_F	2	M21A
+CfgVehicles	Item_rhs_weap_m21a_fold	Weapon_Base_F	2	M21A (Fold)
+CfgVehicles	Item_rhs_weap_m21a_pr	Weapon_Base_F	2	M21A (Rail)
+CfgVehicles	Item_rhs_weap_m21s	Weapon_Base_F	2	M21S
+CfgVehicles	Item_rhs_weap_m21s_fold	Weapon_Base_F	2	M21S (Fold)
+CfgVehicles	Item_rhs_weap_m21s_pr	Weapon_Base_F	2	M21S (Rail)
+CfgVehicles	Item_rhs_weap_m38	Weapon_Base_F	2	Mosin Nagant M38
+CfgVehicles	Item_rhs_weap_m38_rail	Weapon_Base_F	2	Mosin Nagant M38 (Railed)
+CfgVehicles	Item_rhs_weap_m3a1	Weapon_Base_F	2	M3A1
+CfgVehicles	Item_rhs_weap_m3a1_specops	Weapon_Base_F	2	M3A1 (SD)
+CfgVehicles	Item_rhs_weap_m70ab2	Weapon_Base_F	2	M70AB2
+CfgVehicles	Item_rhs_weap_m70b1	Weapon_Base_F	2	M70B1
+CfgVehicles	Item_rhs_weap_m76	Weapon_Base_F	2	M76
+CfgVehicles	Item_rhs_weap_m79	Weapon_Base_F	2	M79
+CfgVehicles	Item_rhs_weap_m92	Weapon_Base_F	2	M92
+CfgVehicles	Item_rhs_weap_mg42	Weapon_Base_F	2	MG42
+CfgVehicles	Item_rhs_weap_mosin_sbr	Weapon_Base_F	2	Mosin SBR
+CfgVehicles	Item_rhs_weap_panzerfaust60	Launcher_Base_F	2	Panzerfaust 60
+CfgVehicles	Item_rhs_weap_rpg75	Launcher_Base_F	2	RPG-75
+CfgVehicles	Item_rhs_weap_savz58p	Weapon_Base_F	2	Sa vz. 58P
+CfgVehicles	Item_rhs_weap_savz58p_black	Weapon_Base_F	2	Sa vz. 58P (Black)
+CfgVehicles	Item_rhs_weap_savz58p_rail	Weapon_Base_F	2	Sa vz. 58P (Rail)
+CfgVehicles	Item_rhs_weap_savz58p_rail_black	Weapon_Base_F	2	Sa vz. 58P (Rail, Black)
+CfgVehicles	Item_rhs_weap_savz58v	Weapon_Base_F	2	Sa vz. 58V
+CfgVehicles	Item_rhs_weap_savz58v_black	Weapon_Base_F	2	Sa vz. 58V (Black)
+CfgVehicles	Item_rhs_weap_savz58v_fold	Weapon_Base_F	2	Sa vz. 58V (Folded)
+CfgVehicles	Item_rhs_weap_savz58v_rail	Weapon_Base_F	2	Sa vz. 58V (Rail)
+CfgVehicles	Item_rhs_weap_savz58v_rail_black	Weapon_Base_F	2	Sa vz. 58V (Rail, Black)
+CfgVehicles	Item_rhs_weap_savz58v_rail_fold	Weapon_Base_F	2	Sa vz. 58V (Rail, Folded)
+CfgVehicles	Item_rhs_weap_savz58v_ris	Weapon_Base_F	2	Sa vz. 58V (RIS)
+CfgVehicles	Item_rhs_weap_savz58v_ris_fold	Weapon_Base_F	2	Sa vz. 58V (RIS, Folded)
+CfgVehicles	Item_rhs_weap_savz61	Weapon_Base_F	2	Sa vz. 61
+CfgVehicles	Item_rhs_weap_savz61_folded	Pistol_Base_F	2	Sa vz. 61 (Folded)
+CfgVehicles	Item_rhs_weap_tt33	Pistol_Base_F	2	TT-33
+CfgVehicles	Item_rhs_weap_type94_new	Pistol_Base_F	2	Type 94 Nambu
+CfgVehicles	Item_rhs_weap_vhsd2	Weapon_Base_F	2	VHS-D2
+CfgVehicles	Item_rhs_weap_vhsd2_bg	Weapon_Base_F	2	VHS-D2 (VHS-BG)
+CfgVehicles	Item_rhs_weap_vhsd2_bg_ct15x	Weapon_Base_F	2	VHS-D2 (VHS-BG/CT-1.5x)
+CfgVehicles	Item_rhs_weap_vhsd2_ct15x	Weapon_Base_F	2	VHS-D2 (CT-1.5x)
+CfgVehicles	Item_rhs_weap_vhsk2	Weapon_Base_F	2	VHS-K2
+CfgVehicles	Item_rhsgref_1Rnd_00Buck	WeaponHolder_Single_limited_item_F	2	1Rnd 00 Buckshot
+CfgVehicles	Item_rhsgref_1Rnd_Slug	WeaponHolder_Single_limited_item_F	2	1Rnd 12g Slug
+CfgVehicles	Item_rhsgref_20rnd_1143x23_M1911B_SMG	WeaponHolder_Single_limited_item_F	2	20Rnd .45ACP M1911
+CfgVehicles	Item_rhsgref_20rnd_1143x23_M1T_SMG	WeaponHolder_Single_limited_item_F	2	20Rnd .45ACP M1 (Tracer)
+CfgVehicles	Item_rhsgref_24rnd_75x55_Stgw57	WeaponHolder_Single_limited_item_F	2	24Rnd Stgw 57 7.5x55mm
+CfgVehicles	Item_rhsgref_25Rnd_792x33_SmE_StG	WeaponHolder_Single_limited_item_F	2	25Rnd 7.92x33 S.m.E.
+CfgVehicles	Item_rhsgref_296Rnd_792x57_SmE_belt	WeaponHolder_Single_limited_item_F	2	296Rnd 7.92x57 Belt S.m.E.
+CfgVehicles	Item_rhsgref_296Rnd_792x57_SmE_notracers_belt	WeaponHolder_Single_limited_item_F	2	296Rnd 7.92x57 Belt S.m.E. (No Tracers)
+CfgVehicles	Item_rhsgref_296Rnd_792x57_SmK_alltracers_belt	WeaponHolder_Single_limited_item_F	2	296Rnd 7.92x57 Belt S.m.K.L'Spur (All Tracers)
+CfgVehicles	Item_rhsgref_296Rnd_792x57_SmK_belt	WeaponHolder_Single_limited_item_F	2	296Rnd 7.92x57 Belt S.m.K.
+CfgVehicles	Item_rhsgref_30Rnd_792x33_SmE_StG	WeaponHolder_Single_limited_item_F	2	30Rnd 7.92x33 S.m.E.
+CfgVehicles	Item_rhsgref_30rnd_1143x23_M1911B_2mag_SMG	WeaponHolder_Single_limited_item_F	2	30Rnd .45ACP M1911 (Jungle mag)
+CfgVehicles	Item_rhsgref_30rnd_1143x23_M1911B_SMG	WeaponHolder_Single_limited_item_F	2	30Rnd .45ACP M1911
+CfgVehicles	Item_rhsgref_30rnd_1143x23_M1T_2mag_SMG	WeaponHolder_Single_limited_item_F	2	30Rnd .45ACP M1 (Tracer/Jungle mag)
+CfgVehicles	Item_rhsgref_30rnd_1143x23_M1T_SMG	WeaponHolder_Single_limited_item_F	2	30Rnd .45ACP M1 (Tracer)
+CfgVehicles	Item_rhsgref_30rnd_556x45_vhs2	WeaponHolder_Single_limited_item_F	2	30rnd VHS-2 M855A1
+CfgVehicles	Item_rhsgref_30rnd_556x45_vhs2_t	WeaponHolder_Single_limited_item_F	2	30rnd VHS-2 M856A1 (Tracer)
+CfgVehicles	Item_rhsgref_50Rnd_792x57_SmE_drum	WeaponHolder_Single_limited_item_F	2	50Rnd 7.92x57 Drum S.m.E.
+CfgVehicles	Item_rhsgref_50Rnd_792x57_SmE_notracers_drum	WeaponHolder_Single_limited_item_F	2	50Rnd 7.92x57 Drum S.m.E. (No Tracers)
+CfgVehicles	Item_rhsgref_50Rnd_792x57_SmK_alltracers_drum	WeaponHolder_Single_limited_item_F	2	50Rnd 7.92x57 Drum S.m.K.L'Spur (All Tracers)
+CfgVehicles	Item_rhsgref_50Rnd_792x57_SmK_drum	WeaponHolder_Single_limited_item_F	2	50Rnd 7.92x57 Drum S.m.K.
+CfgVehicles	Item_rhsgref_5Rnd_762x54_m38	WeaponHolder_Single_limited_item_F	2	5rnd 7.62x54Rmm clip
+CfgVehicles	Item_rhsgref_5Rnd_792x57_kar98k	WeaponHolder_Single_limited_item_F	2	5rnd 7.92x57mm clip
+CfgVehicles	Item_rhsgref_6b23_khaki	Item_Base_F	2	6B23 Khaki (Utility)
+CfgVehicles	Item_rhsgref_6b23_khaki_medic	Item_Base_F	2	6B23 Khaki (Medic)
+CfgVehicles	Item_rhsgref_6b23_khaki_nco	Item_Base_F	2	6B23 Khaki (NCO)
+CfgVehicles	Item_rhsgref_6b23_khaki_officer	Item_Base_F	2	6B23 Khaki (Officer)
+CfgVehicles	Item_rhsgref_6b23_khaki_rifleman	Item_Base_F	2	6B23 Khaki (Rifleman)
+CfgVehicles	Item_rhsgref_6b23_khaki_sniper	Item_Base_F	2	6B23 Khaki (Sniper)
+CfgVehicles	Item_rhsgref_6b23_ttsko_digi	Item_Base_F	2	6B23 TTsKO Digital (Utility)
+CfgVehicles	Item_rhsgref_6b23_ttsko_digi_medic	Item_Base_F	2	6B23 TTsKO Digital (Medic)
+CfgVehicles	Item_rhsgref_6b23_ttsko_digi_nco	Item_Base_F	2	6B23 TTsKO Digital (NCO)
+CfgVehicles	Item_rhsgref_6b23_ttsko_digi_officer	Item_Base_F	2	6B23 TTsKO Digital (Officer)
+CfgVehicles	Item_rhsgref_6b23_ttsko_digi_rifleman	Item_Base_F	2	6B23 TTsKO Digital (Rifleman)
+CfgVehicles	Item_rhsgref_6b23_ttsko_digi_sniper	Item_Base_F	2	6B23 TTsKO Digital (Sniper)
+CfgVehicles	Item_rhsgref_6b23_ttsko_forest	Item_Base_F	2	6B23 TTsKO Forest (Utility)
+CfgVehicles	Item_rhsgref_6b23_ttsko_forest_rifleman	Item_Base_F	2	6B23 TTsKO Forest (Rifleman)
+CfgVehicles	Item_rhsgref_6b23_ttsko_mountain	Item_Base_F	2	6B23 TTsKO Mountain (Utility)
+CfgVehicles	Item_rhsgref_6b23_ttsko_mountain_medic	Item_Base_F	2	6B23 TTsKO Mountain (Medic)
+CfgVehicles	Item_rhsgref_6b23_ttsko_mountain_nco	Item_Base_F	2	6B23 TTsKO Mountain (NCO)
+CfgVehicles	Item_rhsgref_6b23_ttsko_mountain_officer	Item_Base_F	2	6B23 TTsKO Mountain (Officer)
+CfgVehicles	Item_rhsgref_6b23_ttsko_mountain_rifleman	Item_Base_F	2	6B23 TTsKO Mountain (Rifleman)
+CfgVehicles	Item_rhsgref_6b23_ttsko_mountain_sniper	Item_Base_F	2	6B23 TTsKO Mountain (Sniper)
+CfgVehicles	Item_rhsgref_6b27m_ttsko_digi	Item_Base_F	2	Kaska K93 TTsKO (Digital)
+CfgVehicles	Item_rhsgref_6b27m_ttsko_forest	Item_Base_F	2	Kaska K93 TTsKO (Forest)
+CfgVehicles	Item_rhsgref_6b27m_ttsko_mountain	Item_Base_F	2	Kaska K93 TTsKO (Mountain)
+CfgVehicles	Item_rhsgref_6b27m_ttsko_urban	Item_Base_F	2	Kaska K93 TTsKO (Urban)
+CfgVehicles	Item_rhsgref_8Rnd_762x63_M2B_M1rifle	WeaponHolder_Single_limited_item_F	2	8Rnd .30-06 M2
+CfgVehicles	Item_rhsgref_8Rnd_762x63_Tracer_M1T_M1rifle	WeaponHolder_Single_limited_item_F	2	8Rnd .30-06 M1 (Tracer)
+CfgVehicles	Item_rhsgref_Booniehat_alpen	Item_Base_F	2	Booniehat Alpenflage
+CfgVehicles	Item_rhsgref_K98k_acc_sighthood_add	Item_Base_F	2	K98k Sight Hood
+CfgVehicles	Item_rhsgref_M56	Item_Base_F	2	M56
+CfgVehicles	Item_rhsgref_TacVest_ERDL	Item_Base_F	2	Tactical Vest (ERDL)
+CfgVehicles	Item_rhsgref_acc_RX01_NoFilter_camo	Item_Base_F	2	RX01 Camo (w/o Filter)
+CfgVehicles	Item_rhsgref_acc_RX01_camo	Item_Base_F	2	RX01 Camo Reflex
+CfgVehicles	Item_rhsgref_acc_falMuzzle_l1a1	Item_Base_F	2	L1A1 SLR Flash Hider
+CfgVehicles	Item_rhsgref_acc_l1a1_anpvs2	Item_Base_F	2	AN/PVS-2
+CfgVehicles	Item_rhsgref_acc_l1a1_l2a2	Item_Base_F	2	L2A2 SUIT
+CfgVehicles	Item_rhsgref_acc_zendl	Item_Base_F	2	Zendl compensator
+CfgVehicles	Item_rhsgref_alice_webbing	Item_Base_F	2	ALICE Webbing
+CfgVehicles	Item_rhsgref_bcap_specter	Item_Base_F	2	Baseball Cap (Spectre-SKWO)
+CfgVehicles	Item_rhsgref_chestrig	Item_Base_F	2	Chest Rig (Light)
+CfgVehicles	Item_rhsgref_chicom	Item_Base_F	2	Chicom Chest Rig
+CfgVehicles	Item_rhsgref_chicom_m88	Item_Base_F	2	Chicom Chest Rig (M88)
+CfgVehicles	Item_rhsgref_fieldcap_ttsko_digi	Item_Base_F	2	Fieldcap TTsKO Digital
+CfgVehicles	Item_rhsgref_fieldcap_ttsko_forest	Item_Base_F	2	Fieldcap TTsKO Forest
+CfgVehicles	Item_rhsgref_fieldcap_ttsko_mountain	Item_Base_F	2	Fieldcap TTsKO Mountain
+CfgVehicles	Item_rhsgref_fieldcap_ttsko_urban	Item_Base_F	2	Fieldcap TTsKO Urban
+CfgVehicles	Item_rhsgref_hat_M1951	Item_Base_F	2	Patrol Cap (OG-107)
+CfgVehicles	Item_rhsgref_hat_m1941cap	Item_Base_F	2	M1941 Wool Cap
+CfgVehicles	Item_rhsgref_hat_m43cap_heer	Item_Base_F	2	M43 Cap
+CfgVehicles	Item_rhsgref_hat_m43cap_heer1_tilted	Item_Base_F	2	M43 Cap (Tilted)
+CfgVehicles	Item_rhsgref_helmet_M1_bare	Item_Base_F	2	M1 (OG-107)
+CfgVehicles	Item_rhsgref_helmet_M1_bare_alt01	Item_Base_F	2	M1 (OG-107/Alt.)
+CfgVehicles	Item_rhsgref_helmet_M1_des	Item_Base_F	2	M1 (Desert)
+CfgVehicles	Item_rhsgref_helmet_M1_erdl	Item_Base_F	2	M1 (ERDL)
+CfgVehicles	Item_rhsgref_helmet_M1_liner	Item_Base_F	2	M1 (Liner)
+CfgVehicles	Item_rhsgref_helmet_M1_mit	Item_Base_F	2	M1 (Mitchell)
+CfgVehicles	Item_rhsgref_helmet_M1_painted	Item_Base_F	2	M1 (Painted)
+CfgVehicles	Item_rhsgref_helmet_M1_painted_alt01	Item_Base_F	2	M1 (Painted/Alt.)
+CfgVehicles	Item_rhsgref_helmet_m1940	Item_Base_F	2	M40
+CfgVehicles	Item_rhsgref_helmet_m1940_alt1	Item_Base_F	2	M40 (Strap Up)
+CfgVehicles	Item_rhsgref_helmet_m1940_camo01	Item_Base_F	2	M40 (Painted)
+CfgVehicles	Item_rhsgref_helmet_m1940_camo01_alt1	Item_Base_F	2	M40 (Strap Up/Painted)
+CfgVehicles	Item_rhsgref_helmet_m1940_h	Item_Base_F	2	M40 (Heer Decal)
+CfgVehicles	Item_rhsgref_helmet_m1940_winter	Item_Base_F	2	M40 (Winter)
+CfgVehicles	Item_rhsgref_helmet_m1940_winter_alt1	Item_Base_F	2	M40 (Strap Up/Winter)
+CfgVehicles	Item_rhsgref_helmet_m1942	Item_Base_F	2	M42
+CfgVehicles	Item_rhsgref_helmet_m1942_alt1	Item_Base_F	2	M42 (Strap Up)
+CfgVehicles	Item_rhsgref_helmet_m1942_camo01	Item_Base_F	2	M42 (Painted)
+CfgVehicles	Item_rhsgref_helmet_m1942_camo01_alt1	Item_Base_F	2	M42 (Strap Up/Painted)
+CfgVehicles	Item_rhsgref_helmet_m1942_heergreycover	Item_Base_F	2	M42 Covered (Mouse Grey)
+CfgVehicles	Item_rhsgref_helmet_m1942_heermarshcover	Item_Base_F	2	M42 Covered (Sumpf 44)
+CfgVehicles	Item_rhsgref_helmet_m1942_heersplintercover	Item_Base_F	2	M42 Covered (Splitter 31)
+CfgVehicles	Item_rhsgref_helmet_m1942_heerwintercover	Item_Base_F	2	M42 Covered (Winter)
+CfgVehicles	Item_rhsgref_helmet_m1942_winter	Item_Base_F	2	M42 (Winter)
+CfgVehicles	Item_rhsgref_helmet_m1942_winter_alt1	Item_Base_F	2	M42 (Strap Up/Winter)
+CfgVehicles	Item_rhsgref_helmet_pasgt_3color_desert	Item_Base_F	2	PASGT (3-Color Desert)
+CfgVehicles	Item_rhsgref_helmet_pasgt_3color_desert_rhino	Item_Base_F	2	PASGT (3-Color Desert Rhino)
+CfgVehicles	Item_rhsgref_helmet_pasgt_altis_lizard	Item_Base_F	2	PASGT (Altis Lizard)
+CfgVehicles	Item_rhsgref_helmet_pasgt_erdl	Item_Base_F	2	PASGT (ERDL)
+CfgVehicles	Item_rhsgref_helmet_pasgt_erdl_rhino	Item_Base_F	2	PASGT (ERDL Rhino)
+CfgVehicles	Item_rhsgref_helmet_pasgt_flecktarn	Item_Base_F	2	PASGT (Flecktarn)
+CfgVehicles	Item_rhsgref_helmet_pasgt_olive	Item_Base_F	2	PASGT (Olive)
+CfgVehicles	Item_rhsgref_helmet_pasgt_press	Item_Base_F	2	PASGT (Press)
+CfgVehicles	Item_rhsgref_helmet_pasgt_un	Item_Base_F	2	PASGT (UN)
+CfgVehicles	Item_rhsgref_helmet_pasgt_woodland	Item_Base_F	2	PASGT (Woodland)
+CfgVehicles	Item_rhsgref_helmet_pasgt_woodland_rhino	Item_Base_F	2	PASGT (Woodland Rhino)
+CfgVehicles	Item_rhsgref_mag_rkg3em	WeaponHolder_Single_limited_item_F	2	RKG-3EM
+CfgVehicles	Item_rhsgref_mg42_acc_AAsight	Item_Base_F	2	MG42 AA Sight
+CfgVehicles	Item_rhsgref_otv_digi	Item_Base_F	2	OTV (Digital)
+CfgVehicles	Item_rhsgref_otv_khaki	Item_Base_F	2	OTV (Khaki)
+CfgVehicles	Item_rhsgref_patrolcap_specter	Item_Base_F	2	Field Cap (Spectre-SKWO)
+CfgVehicles	Item_rhsgref_sdn6_suppressor	Item_Base_F	2	AAC 762-SDN-6 (cover)
+CfgVehicles	Item_rhsgref_ssh68_emr	Item_Base_F	2	SSh-68 EMR-Summer
+CfgVehicles	Item_rhsgref_ssh68_ttsko_dark	Item_Base_F	2	SSh-68 TTsKO (Urban)
+CfgVehicles	Item_rhsgref_ssh68_ttsko_digi	Item_Base_F	2	SSh-68 TTsKO (Digital)
+CfgVehicles	Item_rhsgref_ssh68_ttsko_forest	Item_Base_F	2	SSh-68 TTsKO (Forest)
+CfgVehicles	Item_rhsgref_ssh68_ttsko_mountain	Item_Base_F	2	SSh-68 TTsKO (Mountain)
+CfgVehicles	Item_rhsgref_ssh68_un	Item_Base_F	2	SSh-68 UN
+CfgVehicles	Item_rhsgref_ssh68_vsr	Item_Base_F	2	SSh-68 VSR
+CfgVehicles	Item_rhsgref_un_beret	Item_Base_F	2	Beret (UN)
+CfgVehicles	Item_rhsgref_uniform_3color_desert	Item_Base_F	2	M93 (3-Color Desert)
+CfgVehicles	Item_rhsgref_uniform_ERDL	Item_Base_F	2	M93 (ERDL)
+CfgVehicles	Item_rhsgref_uniform_TLA_1	Item_Base_F	2	Guerilla Uniform (Tanoa Lizard)
+CfgVehicles	Item_rhsgref_uniform_TLA_2	Item_Base_F	2	Guerilla Uniform (Tanoa Lizard/Olive)
+CfgVehicles	Item_rhsgref_uniform_alpenflage	Item_Base_F	2	M93 (Alpenflage)
+CfgVehicles	Item_rhsgref_uniform_altis_lizard	Item_Base_F	2	M93 (Altis Lizard)
+CfgVehicles	Item_rhsgref_uniform_altis_lizard_olive	Item_Base_F	2	M93 (Altis Lizard/Olive)
+CfgVehicles	Item_rhsgref_uniform_dpm	Item_Base_F	2	M93 (DPM)
+CfgVehicles	Item_rhsgref_uniform_dpm_olive	Item_Base_F	2	M93 (DPM/Olive)
+CfgVehicles	Item_rhsgref_uniform_flecktarn	Item_Base_F	2	M93 (Flecktarn Jacket)
+CfgVehicles	Item_rhsgref_uniform_flecktarn_full	Item_Base_F	2	M93 (Flecktarn)
+CfgVehicles	Item_rhsgref_uniform_gorka_1_f	Item_Base_F	2	Gorka 1 (Flecktarn)
+CfgVehicles	Item_rhsgref_uniform_og107	Item_Base_F	2	M93 (OG-107)
+CfgVehicles	Item_rhsgref_uniform_og107_erdl	Item_Base_F	2	M93 (OG-107/ERDL)
+CfgVehicles	Item_rhsgref_uniform_olive	Item_Base_F	2	M93 (Olive)
+CfgVehicles	Item_rhsgref_uniform_para_ttsko_mountain	Item_Base_F	2	M10 TTsKO (Mountain)
+CfgVehicles	Item_rhsgref_uniform_para_ttsko_oxblood	Item_Base_F	2	M10 TTsKO (Oxblood)
+CfgVehicles	Item_rhsgref_uniform_para_ttsko_urban	Item_Base_F	2	M10 TTsKO (Urban)
+CfgVehicles	Item_rhsgref_uniform_reed	Item_Base_F	2	M93 (Urban Reed)
+CfgVehicles	Item_rhsgref_uniform_specter	Item_Base_F	2	Spectre-SKWO
+CfgVehicles	Item_rhsgref_uniform_tigerstripe	Item_Base_F	2	M93 (Tiger Stripe)
+CfgVehicles	Item_rhsgref_uniform_ttsko_forest	Item_Base_F	2	M88 TTsKO (Forest)
+CfgVehicles	Item_rhsgref_uniform_ttsko_mountain	Item_Base_F	2	M88 TTsKO (Mountain)
+CfgVehicles	Item_rhsgref_uniform_ttsko_urban	Item_Base_F	2	M88 TTsKO (Urban)
+CfgVehicles	Item_rhsgref_uniform_vsr	Item_Base_F	2	M88 (VSR)
+CfgVehicles	Item_rhsgref_uniform_woodland	Item_Base_F	2	M93 (Woodland)
+CfgVehicles	Item_rhsgref_uniform_woodland_olive	Item_Base_F	2	M93 (Woodland/Olive)
+CfgVehicles	Land_UH1H_Wreck_F	UWreck_base_F	2	UH-1H Wreck
+CfgVehicles	RHSGREF_A29B_HIDF	RHSGREF_A29_Base	2	A-29 Super Tucano
+CfgVehicles	RHSGREF_A29_Base	Plane_Fighter_03_base_F	0	A-29 Super Tucano
+CfgVehicles	RHS_AN2	RHS_AN2_Base	2	Antonov An-2
+CfgVehicles	RHS_AN2_B	RHS_AN2	2	Antonov An-2
+CfgVehicles	RHS_AN2_Base	Plane_Base_F	0	
+CfgVehicles	RHS_JST_A29_Canopy	thingX	1	JST_Canopy
+CfgVehicles	RHS_JST_A29_Ejection_Seat	Ejection_Seat_Base_F	1	Super Tucano Ejection Seat
+CfgVehicles	RHS_L159_base	Plane_Fighter_03_base_F		L-159 ALCA
+CfgVehicles	RHS_L39_base	RHS_L159_base	0	L-39C Albatros
+CfgVehicles	RHSgref_cdf_ZU23	RHS_ZU23_base	2	ZU-23-2
+CfgVehicles	rhs_l159_CDF	RHS_L159_base	2	L-159 ALCA
+CfgVehicles	rhs_l159_CDF_CAP	rhs_l159_CDF	1	L-159 (CAP)
+CfgVehicles	rhs_l159_CDF_CAS	rhs_l159_CDF	1	L-159 (CAS)
+CfgVehicles	rhs_l159_CDF_plamen	rhs_l159_CDF	1	L-159 (Plamen)
+CfgVehicles	rhs_l159_cdf_b_CDF	rhs_l159_CDF	2	L-159 ALCA
+CfgVehicles	rhs_l159_cdf_b_CDF_CAP	rhs_l159_CDF_CAP	1	L-159 (CAP)
+CfgVehicles	rhs_l159_cdf_b_CDF_CAS	rhs_l159_CDF_CAS	1	L-159 (CAS)
+CfgVehicles	rhs_l159_cdf_b_CDF_plamen	rhs_l159_CDF_plamen	1	L-159 (Plamen)
+CfgVehicles	rhs_l39_cdf	RHS_L39_base	2	L-39C Albatros
+CfgVehicles	rhs_l39_cdf_b_cdf	rhs_l39_cdf	2	L-39C Albatros
+CfgVehicles	rhs_magazine_rhs_30Rnd_762x39mm_Savz58	rhs_magazine_base	1	30Rnd Sa vz. 58 7.62x39mm
+CfgVehicles	rhs_magazine_rhs_30Rnd_762x39mm_Savz58_tracer	rhs_magazine_base	1	30Rnd Sa vz. 58 7.62x39mm (Tracer)
+CfgVehicles	rhs_magazine_rhs_charge_M2tet_x2_mag	rhs_magazine_base	1	Tetrytol Charge (2.5lb Placed)
+CfgVehicles	rhs_magazine_rhs_charge_sb3kg_mag	rhs_magazine_base	1	Sprengbuechse (3kg)
+CfgVehicles	rhs_magazine_rhs_charge_tnt_x2_mag	rhs_magazine_base	1	TNT Charge (1lb Thrown)
+CfgVehicles	rhs_magazine_rhs_grenade_anm8_mag	rhs_magazine_base	1	M8 Smoke Grenade
+CfgVehicles	rhs_magazine_rhs_grenade_m15_mag	rhs_magazine_base	1	M15 WP Grenade
+CfgVehicles	rhs_magazine_rhs_grenade_m1939e_f_mag	rhs_magazine_base	1	Ei.Hgr.39 Fragmentation (Early)
+CfgVehicles	rhs_magazine_rhs_grenade_m1939e_mag	rhs_magazine_base	1	Ei.Hgr.39 Concussive (Early)
+CfgVehicles	rhs_magazine_rhs_grenade_m1939l_f_mag	rhs_magazine_base	1	Ei.Hgr.39 Fragmentation (Late)
+CfgVehicles	rhs_magazine_rhs_grenade_m1939l_mag	rhs_magazine_base	1	Ei.Hgr.39 Concussive (Late)
+CfgVehicles	rhs_magazine_rhs_grenade_mki_mag	rhs_magazine_base	1	Mk 1 Illumination
+CfgVehicles	rhs_magazine_rhs_grenade_mkii_mag	rhs_magazine_base	1	Mk 2 Fragmentation
+CfgVehicles	rhs_magazine_rhs_grenade_mkiiia1_mag	rhs_magazine_base	1	Mk 3A1 Concussion
+CfgVehicles	rhs_magazine_rhs_grenade_nbhgr39B_mag	rhs_magazine_base	1	Nb.Hgr.39B (Late)
+CfgVehicles	rhs_magazine_rhs_grenade_nbhgr39_mag	rhs_magazine_base	1	Nb.Hgr.39 (Early)
+CfgVehicles	rhs_magazine_rhs_grenade_sthgr24_SSfrag_mag	rhs_magazine_base	1	St.Hgr.24 Fragmentation (SS)
+CfgVehicles	rhs_magazine_rhs_grenade_sthgr24_heerfrag_mag	rhs_magazine_base	1	St.Hgr.24 Fragmentation (Heer)
+CfgVehicles	rhs_magazine_rhs_grenade_sthgr24_mag	rhs_magazine_base	1	St.Hgr.24
+CfgVehicles	rhs_magazine_rhs_grenade_sthgr24_x7bundle_mag	rhs_magazine_base	1	St.Hgr.24 x7 Bundle
+CfgVehicles	rhs_magazine_rhs_grenade_sthgr43_SSfrag_mag	rhs_magazine_base	1	St.Hgr.43 Fragmentation (SS)
+CfgVehicles	rhs_magazine_rhs_grenade_sthgr43_heerfrag_mag	rhs_magazine_base	1	St.Hgr.43 Fragmentation (Heer)
+CfgVehicles	rhs_magazine_rhs_grenade_sthgr43_mag	rhs_magazine_base	1	St.Hgr.43
+CfgVehicles	rhs_magazine_rhs_mag_762x25_8	rhs_magazine_base	1	8Rnd TT-33 7.62x25mm
+CfgVehicles	rhs_magazine_rhs_mag_f1	rhs_magazine_base	1	F-1
+CfgVehicles	rhs_magazine_rhs_mine_M3_tripwire_mag	rhs_magazine_base	1	M3 (Tripwire) AP Mine
+CfgVehicles	rhs_magazine_rhs_mine_M7A2_mag	rhs_magazine_base	1	M7A2 AP Mine
+CfgVehicles	rhs_magazine_rhs_mine_Mk2_tripwire_mag	rhs_magazine_base	1	Mk 2 (Tripwire) AP Mine
+CfgVehicles	rhs_magazine_rhs_mine_TM43_mag	rhs_magazine_base	1	Tellermine 43
+CfgVehicles	rhs_magazine_rhs_mine_a200_bz_mag	rhs_magazine_base	1	Beh.Schu.Mi.A200 (B.Z.) AP Mine
+CfgVehicles	rhs_magazine_rhs_mine_a200_dz35_mag	rhs_magazine_base	1	Beh.Schu.Mi.A200 (D.Z.35) AP Mine
+CfgVehicles	rhs_magazine_rhs_mine_glasmine43_bz_mag	rhs_magazine_base	1	Gl.Mi.43 (B.Z.) AP Mine
+CfgVehicles	rhs_magazine_rhs_mine_glasmine43_hz_mag	rhs_magazine_base	1	Gl.Mi.43 (H.Z.44) AP Mine
+CfgVehicles	rhs_magazine_rhs_mine_m2a3b_press_mag	rhs_magazine_base	1	M2A3B APB Mine
+CfgVehicles	rhs_magazine_rhs_mine_m2a3b_trip_mag	rhs_magazine_base	1	M2A3B (Tripwire) APB Mine
+CfgVehicles	rhs_magazine_rhs_mine_m3_pressure_mag	rhs_magazine_base	1	M3 AP Mine
+CfgVehicles	rhs_magazine_rhs_mine_mk2_pressure_mag	rhs_magazine_base	1	Mk 2 AP Mine
+CfgVehicles	rhs_magazine_rhs_mine_smine35_press_mag	rhs_magazine_base	1	S.Mi.35 (S.Mi.Z.35) APB Mine
+CfgVehicles	rhs_magazine_rhs_mine_smine35_trip_mag	rhs_magazine_base	1	S.Mi.35 (W) APB Mine
+CfgVehicles	rhs_magazine_rhs_mine_smine44_press_mag	rhs_magazine_base	1	S.Mi.44 (S.Mi.Z.35) APB Mine
+CfgVehicles	rhs_magazine_rhs_mine_smine44_trip_mag	rhs_magazine_base	1	S.Mi.44 (S.Mi.Z.44) APB Mine
+CfgVehicles	rhs_magazine_rhs_mine_stockmine43_2m_mag	rhs_magazine_base	1	St.Mi.43/I (2m) AP Mine
+CfgVehicles	rhs_magazine_rhs_mine_stockmine43_4m_mag	rhs_magazine_base	1	St.Mi.43/II (4m) AP Mine
+CfgVehicles	rhs_magazine_rhsgref_10Rnd_792x57_m76	rhs_magazine_base	1	10rnd M76 7.9x57mm M75
+CfgVehicles	rhs_magazine_rhsgref_10rnd_765x17_vz61	rhs_magazine_base	1	10rnd Vz. 61 7.65x17mm
+CfgVehicles	rhs_magazine_rhsgref_1Rnd_00Buck	rhs_magazine_base	1	1Rnd 00 Buckshot
+CfgVehicles	rhs_magazine_rhsgref_1Rnd_Slug	rhs_magazine_base	1	1Rnd 12g Slug
+CfgVehicles	rhs_magazine_rhsgref_20rnd_765x17_vz61	rhs_magazine_base	1	20rnd Vz. 61 7.65x17mm
+CfgVehicles	rhs_magazine_rhsgref_25Rnd_792x33_SmE_StG	rhs_magazine_base	1	25Rnd 7.92x33 S.m.E.
+CfgVehicles	rhs_magazine_rhsgref_296Rnd_792x57_SmE_belt	rhs_magazine_base	1	296Rnd 7.92x57 Belt S.m.E.
+CfgVehicles	rhs_magazine_rhsgref_296Rnd_792x57_SmE_notracers_belt	rhs_magazine_base	1	296Rnd 7.92x57 Belt S.m.E. (No Tracers)
+CfgVehicles	rhs_magazine_rhsgref_296Rnd_792x57_SmK_alltracers_belt	rhs_magazine_base	1	296Rnd 7.92x57 Belt S.m.K.L'Spur (All Tracers)
+CfgVehicles	rhs_magazine_rhsgref_296Rnd_792x57_SmK_belt	rhs_magazine_base	1	296Rnd 7.92x57 Belt S.m.K.
+CfgVehicles	rhs_magazine_rhsgref_30Rnd_792x33_SmE_StG	rhs_magazine_base	1	30Rnd 7.92x33 S.m.E.
+CfgVehicles	rhs_magazine_rhsgref_30rnd_1143x23_M1911B_2mag_SMG	rhs_magazine_base	1	30Rnd .45ACP M1911 (Jungle mag)
+CfgVehicles	rhs_magazine_rhsgref_30rnd_1143x23_M1911B_SMG	rhs_magazine_base	1	30Rnd .45ACP M1911
+CfgVehicles	rhs_magazine_rhsgref_30rnd_1143x23_M1T_2mag_SMG	rhs_magazine_base	1	30Rnd .45ACP M1 (Tracer/Jungle mag)
+CfgVehicles	rhs_magazine_rhsgref_30rnd_1143x23_M1T_SMG	rhs_magazine_base	1	30Rnd .45ACP M1 (Tracer)
+CfgVehicles	rhs_magazine_rhsgref_30rnd_556x45_vhs2	rhs_magazine_base	1	30rnd VHS-2 M855A1
+CfgVehicles	rhs_magazine_rhsgref_30rnd_556x45_vhs2_t	rhs_magazine_base	1	30rnd VHS-2 M856A1 (Tracer)
+CfgVehicles	rhs_magazine_rhsgref_50Rnd_792x57_SmE_drum	rhs_magazine_base	1	50Rnd 7.92x57 Drum S.m.E.
+CfgVehicles	rhs_magazine_rhsgref_50Rnd_792x57_SmE_notracers_drum	rhs_magazine_base	1	50Rnd 7.92x57 Drum S.m.E. (No Tracers)
+CfgVehicles	rhs_magazine_rhsgref_50Rnd_792x57_SmK_alltracers_drum	rhs_magazine_base	1	50Rnd 7.92x57 Drum S.m.K.L'Spur (All Tracers)
+CfgVehicles	rhs_magazine_rhsgref_50Rnd_792x57_SmK_drum	rhs_magazine_base	1	50Rnd 7.92x57 Drum S.m.K.
+CfgVehicles	rhs_magazine_rhsgref_5Rnd_762x54_m38	rhs_magazine_base	1	5rnd 7.62x54Rmm clip
+CfgVehicles	rhs_magazine_rhsgref_5Rnd_792x57_kar98k	rhs_magazine_base	1	5rnd 7.92x57mm clip
+CfgVehicles	rhs_magazine_rhsgref_8Rnd_762x63_M2B_M1rifle	rhs_magazine_base	1	8Rnd .30-06 M2
+CfgVehicles	rhs_magazine_rhsgref_8Rnd_762x63_Tracer_M1T_M1rifle	rhs_magazine_base	1	8Rnd .30-06 M1 (Tracer)
+CfgVehicles	rhs_magazine_rhsgref_mag_rkg3em	rhs_magazine_base	1	RKG-3EM
+CfgVehicles	rhs_mine_M3_tripwire	MineBase	2	M3 (Tripwire) AP Mine
+CfgVehicles	rhs_mine_M3_tripwire_module	ModuleMine_APERSMine_F		M3 (Tripwire) AP Mine
+CfgVehicles	rhs_mine_M7A2	MineBase	2	M7A2 AP Mine
+CfgVehicles	rhs_mine_M7A2_module	ModuleMine_APERSMine_F		M7A2 AP Mine
+CfgVehicles	rhs_mine_Mk2_tripwire	MineBase	2	Mk 2 (Tripwire) AP Mine
+CfgVehicles	rhs_mine_Mk2_tripwire_module	ModuleMine_APERSMine_F		Mk 2 (Tripwire) AP Mine
+CfgVehicles	rhs_mine_TM43	MineBase	2	Tellermine 43
+CfgVehicles	rhs_mine_TM43_module	ModuleMine_APERSMine_F		Tellermine 43
+CfgVehicles	rhs_mine_a200_bz	MineBase	2	Beh.Schu.Mi.A200 (B.Z.) AP Mine
+CfgVehicles	rhs_mine_a200_bz_module	ModuleMine_APERSMine_F		Beh.Schu.Mi.A200 (B.Z.) AP Mine
+CfgVehicles	rhs_mine_a200_dz35	MineBase	2	Beh.Schu.Mi.A200 (D.Z.35) AP Mine
+CfgVehicles	rhs_mine_a200_dz35_module	ModuleMine_APERSMine_F		Beh.Schu.Mi.A200 (D.Z.35) AP Mine
+CfgVehicles	rhs_mine_glasmine43_bz	MineBase	2	Gl.Mi.43 (B.Z.) AP Mine
+CfgVehicles	rhs_mine_glasmine43_bz_module	ModuleMine_APERSMine_F		Gl.Mi.43 (B.Z.) AP Mine
+CfgVehicles	rhs_mine_glasmine43_hz	MineBase	2	Gl.Mi.43 (H.Z.44) AP Mine
+CfgVehicles	rhs_mine_glasmine43_hz_module	ModuleMine_APERSMine_F		Gl.Mi.43 (H.Z.44) AP Mine
+CfgVehicles	rhs_mine_m2a3b_press	MineBase	2	M2A3B APB Mine
+CfgVehicles	rhs_mine_m2a3b_press_module	ModuleMine_APERSMine_F		M2A3B APB Mine
+CfgVehicles	rhs_mine_m2a3b_trip	MineBase	2	M2A3B (Tripwire) APB Mine
+CfgVehicles	rhs_mine_m2a3b_trip_module	ModuleMine_APERSMine_F		M2A3B (Tripwire) APB Mine
+CfgVehicles	rhs_mine_m3_pressure	MineBase	2	M3 AP Mine
+CfgVehicles	rhs_mine_m3_pressure_module	ModuleMine_APERSMine_F		M3 AP Mine
+CfgVehicles	rhs_mine_mk2_pressure	MineBase	2	Mk 2 AP Mine
+CfgVehicles	rhs_mine_mk2_pressure_module	ModuleMine_APERSMine_F		Mk 2 AP Mine
+CfgVehicles	rhs_mine_smine35_press	MineBase	2	S.Mi.35 (S.Mi.Z.35) APB Mine
+CfgVehicles	rhs_mine_smine35_press_module	ModuleMine_APERSMine_F		S.Mi.35 (S.Mi.Z.35) APB Mine
+CfgVehicles	rhs_mine_smine35_trip	MineBase	2	S.Mi.35 (W) APB Mine
+CfgVehicles	rhs_mine_smine35_trip_module	ModuleMine_APERSMine_F		S.Mi.35 (W) APB Mine
+CfgVehicles	rhs_mine_smine44_press	MineBase	2	S.Mi.44 (S.Mi.Z.44) APB Mine
+CfgVehicles	rhs_mine_smine44_press_module	ModuleMine_APERSMine_F		S.Mi.44 (S.Mi.Z.44) APB Mine
+CfgVehicles	rhs_mine_smine44_trip	MineBase	2	S.Mi.44 (W) APB Mine
+CfgVehicles	rhs_mine_smine44_trip_module	ModuleMine_APERSMine_F		S.Mi.44 (W) APB Mine
+CfgVehicles	rhs_mine_stockmine43_2m	MineBase	2	St.Mi.43/I (2m) AP Mine
+CfgVehicles	rhs_mine_stockmine43_2m_module	ModuleMine_APERSMine_F		St.Mi.43/I (2m) AP Mine
+CfgVehicles	rhs_mine_stockmine43_4m	MineBase	2	St.Mi.43/II (4m) AP Mine
+CfgVehicles	rhs_mine_stockmine43_4m_module	ModuleMine_APERSMine_F		St.Mi.43/II (4m) AP Mine
+CfgVehicles	rhs_uh1h_base	Helicopter_Base_H		UH1H
+CfgVehicles	rhs_uh1h_hidf	rhs_uh1h_base	2	UH-1H
+CfgVehicles	rhs_uh1h_hidf_gunship	rhs_uh1h_hidf	2	UH-1H Gunship
+CfgVehicles	rhs_uh1h_hidf_unarmed	rhs_uh1h_hidf	2	UH-1H Unarmed
+CfgVehicles	rhs_uh1h_idap	rhs_uh1h_base	2	UH-1H
+CfgVehicles	rhs_uh1h_un	rhs_uh1h_base	2	UH-1H
+CfgVehicles	rhs_vs1_seat	Car_f	1	VS-1 Ejection Seat
+CfgVehicles	rhs_weapon_Izh18	rhs_weapon_base	1	IZh-18 12 Gauge
+CfgVehicles	rhs_weapon_dsr1	rhs_weapon_base	1	DSR-1
+CfgVehicles	rhs_weapon_kar98k	rhs_weapon_base	1	Karabiner 98 Kurz
+CfgVehicles	rhs_weapon_m21a	rhs_weapon_base	1	VHS-D2
+CfgVehicles	rhs_weapon_m21a_fold	rhs_weapon_m21a	1	VHS-D2
+CfgVehicles	rhs_weapon_m21a_pr	rhs_weapon_m21a	1	VHS-D2
+CfgVehicles	rhs_weapon_m21s	rhs_weapon_m21a	1	M21S
+CfgVehicles	rhs_weapon_m21s_fold	rhs_weapon_m21a	1	VHS-K2
+CfgVehicles	rhs_weapon_m21s_pr	rhs_weapon_m21a	1	VHS-K2
+CfgVehicles	rhs_weapon_m38	rhs_weapon_base	1	Mosin Nagant M38
+CfgVehicles	rhs_weapon_m38_rail	rhs_weapon_m38	1	Mosin Nagant M38 (Railed)
+CfgVehicles	rhs_weapon_m70ab2	rhs_weapon_base	1	AKMS
+CfgVehicles	rhs_weapon_m70ab2_fold	rhs_weapon_m70ab2	1	AKMS (Folded)
+CfgVehicles	rhs_weapon_m70b1	rhs_weapon_m70ab2	1	AKM
+CfgVehicles	rhs_weapon_m76	rhs_weapon_base	1	M-76
+CfgVehicles	rhs_weapon_m92	rhs_weapon_m70ab2	1	AKMS
+CfgVehicles	rhs_weapon_m92_fold	rhs_weapon_m70ab2	1	AKMS (Folded)
+CfgVehicles	rhs_weapon_mosin_sbr	rhs_weapon_m38	1	Mosin SBR
+CfgVehicles	rhs_weapon_savz58p	rhs_weapon_base	1	Sa vz. 58P
+CfgVehicles	rhs_weapon_savz58p_rail	rhs_weapon_savz58p	1	Sa vz. 58P (Rail)
+CfgVehicles	rhs_weapon_savz58v	rhs_weapon_savz58p	1	Sa vz. 58V
+CfgVehicles	rhs_weapon_savz58v_fold	rhs_weapon_savz58p	1	Sa vz. 58V (Folded)
+CfgVehicles	rhs_weapon_savz58v_rail	rhs_weapon_savz58p	1	Sa vz. 58V (Rail)
+CfgVehicles	rhs_weapon_savz58v_rail_fold	rhs_weapon_savz58p	1	Sa vz. 58V (Rail, Folded)
+CfgVehicles	rhs_weapon_savz58v_ris	rhs_weapon_savz58p	1	Sa vz. 58V (RIS)
+CfgVehicles	rhs_weapon_savz58v_ris_fold	rhs_weapon_savz58p	1	Sa vz. 58V (RIS, Folded)
+CfgVehicles	rhs_weapon_savz61	rhs_weapon_base	1	Sa vz. 61
+CfgVehicles	rhs_weapon_tt33	rhs_weapon_base	1	TT-33
+CfgVehicles	rhs_weapon_vhsd2	rhs_weapon_base	1	VHS-D2
+CfgVehicles	rhs_weapon_vhsd2_bg	rhs_weapon_vhsd2	1	VHS-D2 (VHS-BG)
+CfgVehicles	rhs_weapon_vhsd2_bg_ct15x	rhs_weapon_vhsd2	1	VHS-D2 (VHS-BG/CT-1.5x)
+CfgVehicles	rhs_weapon_vhsd2_ct15x	rhs_weapon_vhsd2	1	VHS-D2 (CT-1.5x)
+CfgVehicles	rhs_weapon_vhsk2	rhs_weapon_vhsd2	1	VHS-K2
+CfgVehicles	rhsgred_hidf_cessna_o3a	C_Plane_Civil_01_F	2	O-3A
+CfgVehicles	rhsgref_BRDM2	Wheeled_APC_F	2	BRDM-2
+CfgVehicles	rhsgref_BRDM2UM	rhsgref_BRDM2	2	BRDM-2UM
+CfgVehicles	rhsgref_BRDM2UM_b	rhsgref_BRDM2UM	2	BRDM-2UM
+CfgVehicles	rhsgref_BRDM2UM_ins	rhsgref_BRDM2UM	2	BRDM-2UM
+CfgVehicles	rhsgref_BRDM2UM_ins_g	rhsgref_BRDM2UM	2	BRDM-2UM
+CfgVehicles	rhsgref_BRDM2UM_msv	rhsgref_BRDM2UM	2	BRDM-2UM
+CfgVehicles	rhsgref_BRDM2UM_vdv	rhsgref_BRDM2UM	2	BRDM-2UM
+CfgVehicles	rhsgref_BRDM2UM_vmf	rhsgref_BRDM2UM	2	BRDM-2UM
+CfgVehicles	rhsgref_BRDM2_ATGM	rhsgref_BRDM2	2	BRDM-2 (9P148)
+CfgVehicles	rhsgref_BRDM2_ATGM_b	rhsgref_BRDM2_ATGM	2	BRDM-2 (9P148)
+CfgVehicles	rhsgref_BRDM2_ATGM_ins	rhsgref_BRDM2_ATGM	2	BRDM-2 (9P148)
+CfgVehicles	rhsgref_BRDM2_ATGM_ins_g	rhsgref_BRDM2_ATGM	2	BRDM-2 (9P148)
+CfgVehicles	rhsgref_BRDM2_ATGM_msv	rhsgref_BRDM2_ATGM	2	BRDM-2 (9P148)
+CfgVehicles	rhsgref_BRDM2_ATGM_vdv	rhsgref_BRDM2_ATGM	2	BRDM-2 (9P148)
+CfgVehicles	rhsgref_BRDM2_ATGM_vmf	rhsgref_BRDM2_ATGM	2	BRDM-2 (9P148)
+CfgVehicles	rhsgref_BRDM2_HQ	rhsgref_BRDM2UM	2	BRDM-2UM (Armed)
+CfgVehicles	rhsgref_BRDM2_HQ_b	rhsgref_BRDM2_HQ	2	BRDM-2UM (Armed)
+CfgVehicles	rhsgref_BRDM2_HQ_ins	rhsgref_BRDM2_HQ	2	BRDM-2UM (Armed)
+CfgVehicles	rhsgref_BRDM2_HQ_ins_g	rhsgref_BRDM2_HQ	2	BRDM-2UM (Armed)
+CfgVehicles	rhsgref_BRDM2_HQ_msv	rhsgref_BRDM2_HQ	2	BRDM-2UM (Armed)
+CfgVehicles	rhsgref_BRDM2_HQ_vdv	rhsgref_BRDM2_HQ	2	BRDM-2UM (Armed)
+CfgVehicles	rhsgref_BRDM2_HQ_vmf	rhsgref_BRDM2_HQ	2	BRDM-2UM (Armed)
+CfgVehicles	rhsgref_BRDM2_b	rhsgref_BRDM2	2	BRDM-2
+CfgVehicles	rhsgref_BRDM2_ins	rhsgref_BRDM2	2	BRDM-2
+CfgVehicles	rhsgref_BRDM2_ins_g	rhsgref_BRDM2	2	BRDM-2
+CfgVehicles	rhsgref_BRDM2_msv	rhsgref_BRDM2	2	BRDM-2
+CfgVehicles	rhsgref_BRDM2_vdv	rhsgref_BRDM2	2	BRDM-2
+CfgVehicles	rhsgref_BRDM2_vmf	rhsgref_BRDM2	2	BRDM-2
+CfgVehicles	rhsgref_b_mi24g_CAS	rhsgref_mi24g_CAS	2	Mi-24G
+CfgVehicles	rhsgref_b_mi24g_FAB	rhsgref_mi24g_FAB	1	Mi-24G (FAB)
+CfgVehicles	rhsgref_b_mi24g_UPK23	rhsgref_mi24g_UPK23	1	Mi-24G (UPK)
+CfgVehicles	rhsgref_canoe_base	Rubber_duck_base_F		Poseidon II
+CfgVehicles	rhsgref_cdf_2s1	rhs_2s1tank_base	2	
+CfgVehicles	rhsgref_cdf_2s1_at	rhs_2s1tank_at_base	2	
+CfgVehicles	rhsgref_cdf_AGS30_TriPod	RHS_AGS30_TriPod_base	2	AGS-30 (6P17)
+CfgVehicles	rhsgref_cdf_DSHKM	rhs_DSHKM_base	2	DShKM
+CfgVehicles	rhsgref_cdf_DSHKM_Mini_TriPod	rhs_DSHkM_Mini_TriPod_base	2	DSHkM Minitripod
+CfgVehicles	rhsgref_cdf_Igla_AA_pod	rhs_Igla_AA_pod_Base	2	9K38 (Djigit)
+CfgVehicles	rhsgref_cdf_Mi24D	RHS_Mi24D_base	2	Mi-24D
+CfgVehicles	rhsgref_cdf_Mi24D_early	RHS_Mi24D_Early_base	2	Mi-24D (early)
+CfgVehicles	rhsgref_cdf_Mi35	RHS_Mi24V_VVS_Base		
+CfgVehicles	rhsgref_cdf_Mi35_AT	RHS_Mi24V_AT_VVS_Base	1	
+CfgVehicles	rhsgref_cdf_Mi35_UPK	RHS_Mi24V_UPK23_VVS_Base	1	
+CfgVehicles	rhsgref_cdf_NSV_TriPod	rhs_nsv_tripod_base	2	NSV (6T7)
+CfgVehicles	rhsgref_cdf_SPG9	rhs_SPG9_base	2	SPG-9
+CfgVehicles	rhsgref_cdf_SPG9M	rhs_SPG9M_base	2	SPG-9M
+CfgVehicles	rhsgref_cdf_air_pilot	rhsgref_cdf_reg_crew	2	Pilot
+CfgVehicles	rhsgref_cdf_b_2s1	rhsgref_cdf_2s1	2	
+CfgVehicles	rhsgref_cdf_b_2s1_at	rhsgref_cdf_2s1_at	2	
+CfgVehicles	rhsgref_cdf_b_AGS30_TriPod	rhsgref_cdf_AGS30_TriPod	2	AGS-30 (6P17)
+CfgVehicles	rhsgref_cdf_b_DSHKM	rhsgref_cdf_DSHKM	2	DShKM
+CfgVehicles	rhsgref_cdf_b_DSHKM_Mini_TriPod	rhsgref_cdf_DSHKM_Mini_TriPod	2	DSHkM Minitripod
+CfgVehicles	rhsgref_cdf_b_Igla_AA_pod	rhsgref_cdf_Igla_AA_pod	2	9K38 (Djigit)
+CfgVehicles	rhsgref_cdf_b_Mi24D	rhsgref_cdf_Mi24D	2	Mi-24D
+CfgVehicles	rhsgref_cdf_b_Mi24D_Early	rhsgref_cdf_Mi24D_early	2	Mi-24D (early)
+CfgVehicles	rhsgref_cdf_b_Mi35	rhsgref_cdf_Mi35	2	
+CfgVehicles	rhsgref_cdf_b_Mi35_AT	rhsgref_cdf_Mi35_AT	1	
+CfgVehicles	rhsgref_cdf_b_Mi35_UPK	rhsgref_cdf_Mi35_UPK	1	
+CfgVehicles	rhsgref_cdf_b_NSV_TriPod	rhsgref_cdf_NSV_TriPod	2	NSV (6T7)
+CfgVehicles	rhsgref_cdf_b_SPG9	rhsgref_cdf_SPG9	2	SPG-9
+CfgVehicles	rhsgref_cdf_b_SPG9M	rhsgref_cdf_SPG9M	2	SPG-9M
+CfgVehicles	rhsgref_cdf_b_ZU23	RHSgref_cdf_ZU23	2	ZU-23-2
+CfgVehicles	rhsgref_cdf_b_air_pilot	rhsgref_cdf_air_pilot	2	Pilot
+CfgVehicles	rhsgref_cdf_b_bmd1	rhsgref_cdf_bmd1	2	
+CfgVehicles	rhsgref_cdf_b_bmd1k	rhsgref_cdf_bmd1k	2	
+CfgVehicles	rhsgref_cdf_b_bmd1p	rhsgref_cdf_bmd1p	2	
+CfgVehicles	rhsgref_cdf_b_bmd1pk	rhsgref_cdf_bmd1pk	2	
+CfgVehicles	rhsgref_cdf_b_bmd2	rhsgref_cdf_bmd2	2	
+CfgVehicles	rhsgref_cdf_b_bmd2k	rhsgref_cdf_bmd2k	2	BMD-2K
+CfgVehicles	rhsgref_cdf_b_bmp1	rhsgref_cdf_bmp1	2	
+CfgVehicles	rhsgref_cdf_b_bmp1d	rhsgref_cdf_bmp1d	2	BMP-1D
+CfgVehicles	rhsgref_cdf_b_bmp1k	rhsgref_cdf_bmp1k	2	BMP-1K
+CfgVehicles	rhsgref_cdf_b_bmp1p	rhsgref_cdf_bmp1p	2	BMP-1P
+CfgVehicles	rhsgref_cdf_b_bmp2	rhsgref_cdf_bmp2	2	BMP-2 (obr. 1986g.)
+CfgVehicles	rhsgref_cdf_b_bmp2d	rhsgref_cdf_bmp2d	2	BMP-2D
+CfgVehicles	rhsgref_cdf_b_bmp2e	rhsgref_cdf_bmp2e	2	BMP-2 (obr. 1980g.)
+CfgVehicles	rhsgref_cdf_b_bmp2k	rhsgref_cdf_bmp2k	2	BMP-2K
+CfgVehicles	rhsgref_cdf_b_btr60	rhsgref_cdf_btr60	2	
+CfgVehicles	rhsgref_cdf_b_btr70	rhsgref_cdf_btr70	2	
+CfgVehicles	rhsgref_cdf_b_btr80	rhsgref_cdf_btr80	2	
+CfgVehicles	rhsgref_cdf_b_gaz66	rhsgref_cdf_gaz66	2	
+CfgVehicles	rhsgref_cdf_b_gaz66_ammo	rhsgref_cdf_gaz66_ammo	2	
+CfgVehicles	rhsgref_cdf_b_gaz66_ap2	rhsgref_cdf_gaz66_ap2	2	
+CfgVehicles	rhsgref_cdf_b_gaz66_flat	rhsgref_cdf_gaz66_flat	2	
+CfgVehicles	rhsgref_cdf_b_gaz66_r142	rhsgref_cdf_gaz66_r142	2	
+CfgVehicles	rhsgref_cdf_b_gaz66_repair	rhsgref_cdf_gaz66_repair	2	
+CfgVehicles	rhsgref_cdf_b_gaz66_zu23	rhsgref_cdf_gaz66_zu23	2	
+CfgVehicles	rhsgref_cdf_b_gaz66o	rhsgref_cdf_gaz66o	2	
+CfgVehicles	rhsgref_cdf_b_gaz66o_flat	rhsgref_cdf_gaz66o_flat	2	
+CfgVehicles	rhsgref_cdf_b_mig29s	rhsgref_cdf_mig29s	2	
+CfgVehicles	rhsgref_cdf_b_ngd_crew	rhsgref_cdf_ngd_crew	2	Crew
+CfgVehicles	rhsgref_cdf_b_ngd_engineer	rhsgref_cdf_ngd_engineer	2	Engineer
+CfgVehicles	rhsgref_cdf_b_ngd_grenadier	rhsgref_cdf_ngd_grenadier	2	Rifleman (GP-25)
+CfgVehicles	rhsgref_cdf_b_ngd_grenadier_rpg	rhsgref_cdf_ngd_grenadier_rpg	2	AT Specialist
+CfgVehicles	rhsgref_cdf_b_ngd_machinegunner	rhsgref_cdf_ngd_machinegunner	2	Machine Gunner
+CfgVehicles	rhsgref_cdf_b_ngd_medic	rhsgref_cdf_ngd_medic	2	Medic
+CfgVehicles	rhsgref_cdf_b_ngd_officer	rhsgref_cdf_ngd_officer	2	Officer
+CfgVehicles	rhsgref_cdf_b_ngd_rifleman	rhsgref_cdf_ngd_rifleman	2	Rifleman
+CfgVehicles	rhsgref_cdf_b_ngd_rifleman_ak74	rhsgref_cdf_ngd_rifleman_ak74	2	Rifleman (AK74)
+CfgVehicles	rhsgref_cdf_b_ngd_rifleman_lite	rhsgref_cdf_ngd_rifleman_lite	2	Rifleman (Light)
+CfgVehicles	rhsgref_cdf_b_ngd_rifleman_m92	rhsgref_cdf_ngd_rifleman_m92	1	
+CfgVehicles	rhsgref_cdf_b_ngd_rifleman_rpg75	rhsgref_cdf_ngd_rifleman_rpg75	2	Rifleman (RPG-75)
+CfgVehicles	rhsgref_cdf_b_ngd_squadleader	rhsgref_cdf_ngd_squadleader	2	Squad Leader
+CfgVehicles	rhsgref_cdf_b_para_autorifleman	rhsgref_cdf_para_autorifleman	2	Auto Rifleman (M249)
+CfgVehicles	rhsgref_cdf_b_para_crew	rhsgref_cdf_para_crew	2	Crew
+CfgVehicles	rhsgref_cdf_b_para_engineer	rhsgref_cdf_para_engineer	2	Engineer
+CfgVehicles	rhsgref_cdf_b_para_grenadier	rhsgref_cdf_para_grenadier	2	Grenadier
+CfgVehicles	rhsgref_cdf_b_para_grenadier_rpg	rhsgref_cdf_para_grenadier_rpg	2	AT Specialist
+CfgVehicles	rhsgref_cdf_b_para_machinegunner	rhsgref_cdf_para_machinegunner	2	Machine Gunner
+CfgVehicles	rhsgref_cdf_b_para_marksman	rhsgref_cdf_para_marksman	2	Marksman
+CfgVehicles	rhsgref_cdf_b_para_medic	rhsgref_cdf_para_medic	2	Medic
+CfgVehicles	rhsgref_cdf_b_para_officer	rhsgref_cdf_para_officer	2	Officer
+CfgVehicles	rhsgref_cdf_b_para_rifleman	rhsgref_cdf_para_rifleman	2	Rifleman
+CfgVehicles	rhsgref_cdf_b_para_rifleman_lite	rhsgref_cdf_para_rifleman_lite	2	Rifleman (Light)
+CfgVehicles	rhsgref_cdf_b_para_specialist_aa	rhsgref_cdf_para_specialist_aa	2	AA Specialist
+CfgVehicles	rhsgref_cdf_b_para_squadleader	rhsgref_cdf_para_squadleader	2	Squad Leader
+CfgVehicles	rhsgref_cdf_b_reg_BM21	rhsgref_cdf_reg_BM21	2	BM-21
+CfgVehicles	rhsgref_cdf_b_reg_M252	rhsgref_cdf_reg_M252	2	M252
+CfgVehicles	rhsgref_cdf_b_reg_Mi17Sh	rhsgref_cdf_reg_Mi17Sh	2	
+CfgVehicles	rhsgref_cdf_b_reg_Mi17Sh_FAB	rhsgref_cdf_reg_Mi17Sh_FAB	1	
+CfgVehicles	rhsgref_cdf_b_reg_Mi17Sh_UPK	rhsgref_cdf_reg_Mi17Sh_UPK	1	
+CfgVehicles	rhsgref_cdf_b_reg_Mi8amt	rhsgref_cdf_reg_Mi8amt	2	
+CfgVehicles	rhsgref_cdf_b_reg_arifleman_rpk	rhsgref_cdf_reg_arifleman_rpk	2	Automatic Rifleman
+CfgVehicles	rhsgref_cdf_b_reg_crew	rhsgref_cdf_reg_crew	2	Crew
+CfgVehicles	rhsgref_cdf_b_reg_crew_commander	rhsgref_cdf_reg_crew_commander	2	Crew Commander
+CfgVehicles	rhsgref_cdf_b_reg_d30	rhsgref_cdf_reg_d30	2	2A18M (D-30A)
+CfgVehicles	rhsgref_cdf_b_reg_d30_at	rhsgref_cdf_reg_d30_at	2	2A18M (D-30A) AT
+CfgVehicles	rhsgref_cdf_b_reg_engineer	rhsgref_cdf_reg_engineer	2	Engineer
+CfgVehicles	rhsgref_cdf_b_reg_general	rhsgref_cdf_reg_general	2	General
+CfgVehicles	rhsgref_cdf_b_reg_grenadier	rhsgref_cdf_reg_grenadier	2	Rifleman (GP-25)
+CfgVehicles	rhsgref_cdf_b_reg_grenadier_rpg	rhsgref_cdf_reg_grenadier_rpg	2	AT Specialist
+CfgVehicles	rhsgref_cdf_b_reg_machinegunner	rhsgref_cdf_reg_machinegunner	2	Machine Gunner
+CfgVehicles	rhsgref_cdf_b_reg_marksman	rhsgref_cdf_reg_marksman	2	Marksman
+CfgVehicles	rhsgref_cdf_b_reg_medic	rhsgref_cdf_reg_medic	2	Medic
+CfgVehicles	rhsgref_cdf_b_reg_officer	rhsgref_cdf_reg_officer	2	Officer
+CfgVehicles	rhsgref_cdf_b_reg_rifleman	rhsgref_cdf_reg_rifleman	2	Rifleman
+CfgVehicles	rhsgref_cdf_b_reg_rifleman_akm	rhsgref_cdf_reg_rifleman_akm	2	Rifleman (AKM)
+CfgVehicles	rhsgref_cdf_b_reg_rifleman_aks74	rhsgref_cdf_reg_rifleman_aks74	2	Rifleman (AKS74)
+CfgVehicles	rhsgref_cdf_b_reg_rifleman_lite	rhsgref_cdf_reg_rifleman_lite	2	Rifleman (Light)
+CfgVehicles	rhsgref_cdf_b_reg_rifleman_m70	rhsgref_cdf_reg_rifleman_m70	1	Rifleman (AKS74)
+CfgVehicles	rhsgref_cdf_b_reg_rifleman_rpg75	rhsgref_cdf_reg_rifleman_rpg75	2	Rifleman (RPG-75)
+CfgVehicles	rhsgref_cdf_b_reg_specialist_aa	rhsgref_cdf_reg_specialist_aa	2	AA Specialist
+CfgVehicles	rhsgref_cdf_b_reg_squadleader	rhsgref_cdf_reg_squadleader	2	Squad Leader
+CfgVehicles	rhsgref_cdf_b_reg_uaz	rhsgref_cdf_reg_uaz	2	
+CfgVehicles	rhsgref_cdf_b_reg_uaz_ags	rhsgref_cdf_reg_uaz_ags	2	
+CfgVehicles	rhsgref_cdf_b_reg_uaz_dshkm	rhsgref_cdf_reg_uaz_dshkm	2	
+CfgVehicles	rhsgref_cdf_b_reg_uaz_open	rhsgref_cdf_reg_uaz_open	2	
+CfgVehicles	rhsgref_cdf_b_reg_uaz_spg9	rhsgref_cdf_reg_uaz_spg9	2	
+CfgVehicles	rhsgref_cdf_b_su25	rhsgref_cdf_su25	2	Su-25
+CfgVehicles	rhsgref_cdf_b_t72ba_tv	rhsgref_cdf_t72ba_tv	2	
+CfgVehicles	rhsgref_cdf_b_t72bb_tv	rhsgref_cdf_t72bb_tv	2	
+CfgVehicles	rhsgref_cdf_b_t80b_tv	rhsgref_cdf_t80b_tv	2	
+CfgVehicles	rhsgref_cdf_b_t80bv_tv	rhsgref_cdf_t80bv_tv	2	
+CfgVehicles	rhsgref_cdf_b_t80u_tv	rhsgref_cdf_t80u_tv	2	
+CfgVehicles	rhsgref_cdf_b_t80uk_tv	rhsgref_cdf_t80uk_tv	2	
+CfgVehicles	rhsgref_cdf_b_ural	rhsgref_cdf_ural	2	Ural-4320
+CfgVehicles	rhsgref_cdf_b_ural_Zu23	rhsgref_cdf_ural_Zu23	2	
+CfgVehicles	rhsgref_cdf_b_ural_fuel	rhsgref_cdf_ural_fuel	2	Ural-4320 (Fuel)
+CfgVehicles	rhsgref_cdf_b_ural_open	rhsgref_cdf_ural_open	2	Ural-4320 (Open)
+CfgVehicles	rhsgref_cdf_b_ural_repair	rhsgref_cdf_ural_repair	2	Ural-4320 (Repair)
+CfgVehicles	rhsgref_cdf_b_zil131	rhsgref_cdf_zil131	2	
+CfgVehicles	rhsgref_cdf_b_zil131_flatbed	rhsgref_cdf_zil131_flatbed	2	
+CfgVehicles	rhsgref_cdf_b_zil131_flatbed_cover	rhsgref_cdf_zil131_flatbed_cover	2	
+CfgVehicles	rhsgref_cdf_b_zil131_open	rhsgref_cdf_zil131_open	2	
+CfgVehicles	rhsgref_cdf_b_zsu234	rhsgref_cdf_zsu234	2	
+CfgVehicles	rhsgref_cdf_backpack_engineer	B_Carryall_oli	1	Backpack Engineer
+CfgVehicles	rhsgref_cdf_backpack_medic	B_Carryall_oli	1	Backpack Medic
+CfgVehicles	rhsgref_cdf_backpack_mg	B_Carryall_oli	1	Backpack MG
+CfgVehicles	rhsgref_cdf_backpack_mg2	B_Carryall_oli	1	Backpack MG2
+CfgVehicles	rhsgref_cdf_backpack_mg3	B_Carryall_oli	1	Backpack MG3
+CfgVehicles	rhsgref_cdf_bmd1	rhs_bmd1	2	
+CfgVehicles	rhsgref_cdf_bmd1k	rhs_bmd1k	2	
+CfgVehicles	rhsgref_cdf_bmd1p	rhs_bmd1p	2	
+CfgVehicles	rhsgref_cdf_bmd1pk	rhs_bmd1pk	2	
+CfgVehicles	rhsgref_cdf_bmd2	rhs_bmd2	2	
+CfgVehicles	rhsgref_cdf_bmd2k	rhs_bmd2k	2	BMD-2K
+CfgVehicles	rhsgref_cdf_bmp1	rhs_bmp1_msv	2	
+CfgVehicles	rhsgref_cdf_bmp1d	rhs_bmp1d_msv	2	BMP-1D
+CfgVehicles	rhsgref_cdf_bmp1k	rhs_bmp1k_msv	2	BMP-1K
+CfgVehicles	rhsgref_cdf_bmp1p	rhs_bmp1p_msv	2	BMP-1P
+CfgVehicles	rhsgref_cdf_bmp2	rhs_bmp2_msv	2	BMP-2 (obr. 1986g.)
+CfgVehicles	rhsgref_cdf_bmp2d	rhs_bmp2d_msv	2	BMP-2D
+CfgVehicles	rhsgref_cdf_bmp2e	rhs_bmp2e_msv	2	BMP-2 (obr. 1980g.)
+CfgVehicles	rhsgref_cdf_bmp2k	rhs_bmp2k_msv	2	BMP-2K
+CfgVehicles	rhsgref_cdf_btr60	rhs_btr60_vmf	2	
+CfgVehicles	rhsgref_cdf_btr70	rhs_btr70_vmf	2	
+CfgVehicles	rhsgref_cdf_btr80	rhs_btr80_msv	2	
+CfgVehicles	rhsgref_cdf_gaz66	rhs_gaz66_vmf	2	
+CfgVehicles	rhsgref_cdf_gaz66_ammo	rhs_gaz66_ammo_vmf	2	
+CfgVehicles	rhsgref_cdf_gaz66_ap2	rhs_gaz66_ap2_vmf	2	
+CfgVehicles	rhsgref_cdf_gaz66_flat	rhs_gaz66_flat_vmf	2	
+CfgVehicles	rhsgref_cdf_gaz66_r142	rhs_gaz66_r142_vmf	2	
+CfgVehicles	rhsgref_cdf_gaz66_repair	rhs_gaz66_repair_vmf	2	
+CfgVehicles	rhsgref_cdf_gaz66_zu23	rhs_gaz66_zu23_vmf	2	
+CfgVehicles	rhsgref_cdf_gaz66o	rhs_gaz66o_vmf	2	
+CfgVehicles	rhsgref_cdf_gaz66o_flat	rhs_gaz66o_flat_vmf	2	
+CfgVehicles	rhsgref_cdf_mig29s	rhs_mig29s_base	2	
+CfgVehicles	rhsgref_cdf_ngd_base	SoldierGB	0	
+CfgVehicles	rhsgref_cdf_ngd_crew	rhsgref_cdf_ngd_rifleman	2	Crew
+CfgVehicles	rhsgref_cdf_ngd_engineer	rhsgref_cdf_ngd_rifleman	2	Engineer
+CfgVehicles	rhsgref_cdf_ngd_grenadier	rhsgref_cdf_ngd_rifleman	2	Rifleman (GP-25)
+CfgVehicles	rhsgref_cdf_ngd_grenadier_rpg	rhsgref_cdf_ngd_rifleman	2	AT Specialist
+CfgVehicles	rhsgref_cdf_ngd_machinegunner	rhsgref_cdf_ngd_rifleman	2	Machine Gunner
+CfgVehicles	rhsgref_cdf_ngd_medic	rhsgref_cdf_ngd_rifleman	2	Medic
+CfgVehicles	rhsgref_cdf_ngd_officer	rhsgref_cdf_ngd_rifleman	2	Officer
+CfgVehicles	rhsgref_cdf_ngd_rifleman	rhsgref_cdf_ngd_base	2	Rifleman
+CfgVehicles	rhsgref_cdf_ngd_rifleman_ak74	rhsgref_cdf_ngd_base	2	Rifleman (AK74)
+CfgVehicles	rhsgref_cdf_ngd_rifleman_lite	rhsgref_cdf_ngd_base	2	Rifleman (Light)
+CfgVehicles	rhsgref_cdf_ngd_rifleman_m92	rhsgref_cdf_ngd_base	1	
+CfgVehicles	rhsgref_cdf_ngd_rifleman_rpg75	rhsgref_cdf_ngd_base	2	Rifleman (RPG-75)
+CfgVehicles	rhsgref_cdf_ngd_squadleader	rhsgref_cdf_ngd_rifleman	2	Squad Leader
+CfgVehicles	rhsgref_cdf_para_TTsKO_dark	rhsgref_cdf_para_base	1	
+CfgVehicles	rhsgref_cdf_para_TTsKO_fall	rhsgref_cdf_para_base	1	
+CfgVehicles	rhsgref_cdf_para_TTsKO_summer	rhsgref_cdf_para_base	1	
+CfgVehicles	rhsgref_cdf_para_autorifleman	rhsgref_cdf_para_rifleman	2	Auto Rifleman (M249)
+CfgVehicles	rhsgref_cdf_para_base	rhsgref_cdf_reg_base	0	
+CfgVehicles	rhsgref_cdf_para_crew	rhsgref_cdf_para_rifleman	2	Crew
+CfgVehicles	rhsgref_cdf_para_engineer	rhsgref_cdf_para_rifleman	2	Engineer
+CfgVehicles	rhsgref_cdf_para_grenadier	rhsgref_cdf_para_rifleman	2	Grenadier
+CfgVehicles	rhsgref_cdf_para_grenadier_rpg	rhsgref_cdf_para_rifleman	2	AT Specialist
+CfgVehicles	rhsgref_cdf_para_machinegunner	rhsgref_cdf_para_rifleman	2	Machine Gunner
+CfgVehicles	rhsgref_cdf_para_marksman	rhsgref_cdf_para_rifleman	2	Marksman
+CfgVehicles	rhsgref_cdf_para_medic	rhsgref_cdf_para_rifleman	2	Medic
+CfgVehicles	rhsgref_cdf_para_officer	rhsgref_cdf_para_rifleman	2	Officer
+CfgVehicles	rhsgref_cdf_para_rifleman	rhsgref_cdf_para_base	2	Rifleman
+CfgVehicles	rhsgref_cdf_para_rifleman_lite	rhsgref_cdf_para_rifleman	2	Rifleman (Light)
+CfgVehicles	rhsgref_cdf_para_specialist_aa	rhsgref_cdf_para_rifleman	2	AA Specialist
+CfgVehicles	rhsgref_cdf_para_squadleader	rhsgref_cdf_para_rifleman	2	Squad Leader
+CfgVehicles	rhsgref_cdf_reg_BM21	RHS_BM21_MSV_01	2	BM-21
+CfgVehicles	rhsgref_cdf_reg_M252	RHS_M252_Base	2	M252
+CfgVehicles	rhsgref_cdf_reg_Mi17Sh	rhs_mi8amtsh_base	2	
+CfgVehicles	rhsgref_cdf_reg_Mi17Sh_FAB	RHS_Mi8AMTSh_FAB_vvs	1	
+CfgVehicles	rhsgref_cdf_reg_Mi17Sh_UPK	RHS_Mi8AMTSh_UPK23_vvs	1	
+CfgVehicles	rhsgref_cdf_reg_Mi8amt	RHS_Mi8AMT_VVS_Base	2	
+CfgVehicles	rhsgref_cdf_reg_TTsKO_forest	rhsgref_cdf_reg_base	1	
+CfgVehicles	rhsgref_cdf_reg_TTsKO_mountain	rhsgref_cdf_reg_base	1	
+CfgVehicles	rhsgref_cdf_reg_TTsKO_urban	rhsgref_cdf_reg_base	1	
+CfgVehicles	rhsgref_cdf_reg_arifleman_rpk	rhsgref_cdf_reg_rifleman	2	Automatic Rifleman
+CfgVehicles	rhsgref_cdf_reg_base	SoldierGB	0	
+CfgVehicles	rhsgref_cdf_reg_crew	rhsgref_cdf_reg_rifleman	2	Crew
+CfgVehicles	rhsgref_cdf_reg_crew_commander	rhsgref_cdf_reg_crew	2	Crew Commander
+CfgVehicles	rhsgref_cdf_reg_d30	rhs_d30_base	2	2A18M (D-30A)
+CfgVehicles	rhsgref_cdf_reg_d30_at	rhs_D30_AT_base	2	2A18M (D-30A) AT
+CfgVehicles	rhsgref_cdf_reg_engineer	rhsgref_cdf_reg_rifleman	2	Engineer
+CfgVehicles	rhsgref_cdf_reg_general	rhsgref_cdf_reg_rifleman	2	General
+CfgVehicles	rhsgref_cdf_reg_grenadier	rhsgref_cdf_reg_rifleman	2	Rifleman (GP-25)
+CfgVehicles	rhsgref_cdf_reg_grenadier_rpg	rhsgref_cdf_reg_rifleman	2	AT Specialist
+CfgVehicles	rhsgref_cdf_reg_machinegunner	rhsgref_cdf_reg_rifleman	2	Machine Gunner
+CfgVehicles	rhsgref_cdf_reg_marksman	rhsgref_cdf_reg_rifleman	2	Marksman
+CfgVehicles	rhsgref_cdf_reg_medic	rhsgref_cdf_reg_rifleman	2	Medic
+CfgVehicles	rhsgref_cdf_reg_officer	rhsgref_cdf_reg_rifleman	2	Officer
+CfgVehicles	rhsgref_cdf_reg_rifleman	rhsgref_cdf_reg_base	2	Rifleman
+CfgVehicles	rhsgref_cdf_reg_rifleman_akm	rhsgref_cdf_reg_rifleman_m70	2	Rifleman (AKM)
+CfgVehicles	rhsgref_cdf_reg_rifleman_aks74	rhsgref_cdf_reg_rifleman_m70	2	Rifleman (AKS74)
+CfgVehicles	rhsgref_cdf_reg_rifleman_lite	rhsgref_cdf_reg_base	2	Rifleman (Light)
+CfgVehicles	rhsgref_cdf_reg_rifleman_m70	rhsgref_cdf_reg_base	1	Rifleman (AKS74)
+CfgVehicles	rhsgref_cdf_reg_rifleman_rpg75	rhsgref_cdf_reg_base	2	Rifleman (RPG-75)
+CfgVehicles	rhsgref_cdf_reg_specialist_aa	rhsgref_cdf_reg_rifleman	2	AA Specialist
+CfgVehicles	rhsgref_cdf_reg_squadleader	rhsgref_cdf_reg_rifleman	2	Squad Leader
+CfgVehicles	rhsgref_cdf_reg_uaz	RHS_UAZ_Base	2	
+CfgVehicles	rhsgref_cdf_reg_uaz_ags	RHS_UAZ_AGS30_Base	2	
+CfgVehicles	rhsgref_cdf_reg_uaz_dshkm	RHS_UAZ_DShKM_Base	2	
+CfgVehicles	rhsgref_cdf_reg_uaz_open	rhs_uaz_open_Base	2	
+CfgVehicles	rhsgref_cdf_reg_uaz_spg9	RHS_UAZ_SPG9_Base	2	
+CfgVehicles	rhsgref_cdf_reg_vsr	rhsgref_cdf_reg_base	1	
+CfgVehicles	rhsgref_cdf_su25	RHS_Su25_VVS_Base	2	Su-25
+CfgVehicles	rhsgref_cdf_t72ba_tv	rhs_t72ba_tv	2	
+CfgVehicles	rhsgref_cdf_t72bb_tv	rhs_t72bb_tv	2	
+CfgVehicles	rhsgref_cdf_t80b_tv	rhs_t80b	2	
+CfgVehicles	rhsgref_cdf_t80bv_tv	rhs_t80bv	2	
+CfgVehicles	rhsgref_cdf_t80u_tv	rhs_t80u	2	
+CfgVehicles	rhsgref_cdf_t80uk_tv	rhs_t80uk	2	
+CfgVehicles	rhsgref_cdf_un_arifleman_rpk	rhsgref_cdf_reg_arifleman_rpk	2	Automatic Rifleman
+CfgVehicles	rhsgref_cdf_un_crew	rhsgref_cdf_reg_crew	2	Crew
+CfgVehicles	rhsgref_cdf_un_engineer	rhsgref_cdf_reg_engineer	2	Engineer
+CfgVehicles	rhsgref_cdf_un_general	rhsgref_cdf_reg_general	2	General
+CfgVehicles	rhsgref_cdf_un_grenadier	rhsgref_cdf_reg_grenadier	2	Rifleman (GP-25)
+CfgVehicles	rhsgref_cdf_un_grenadier_rpg	rhsgref_cdf_reg_grenadier_rpg	2	AT Specialist
+CfgVehicles	rhsgref_cdf_un_machinegunner	rhsgref_cdf_reg_machinegunner	2	Machine Gunner
+CfgVehicles	rhsgref_cdf_un_medic	rhsgref_cdf_reg_medic	2	Medic
+CfgVehicles	rhsgref_cdf_un_officer	rhsgref_cdf_reg_officer	2	Officer
+CfgVehicles	rhsgref_cdf_un_pilot	rhsgref_cdf_air_pilot	2	Pilot
+CfgVehicles	rhsgref_cdf_un_rifleman	rhsgref_cdf_reg_rifleman	2	Rifleman
+CfgVehicles	rhsgref_cdf_un_rifleman_lite	rhsgref_cdf_reg_rifleman_lite	2	Rifleman (Light)
+CfgVehicles	rhsgref_cdf_un_squadleader	rhsgref_cdf_reg_squadleader	2	Squad Leader
+CfgVehicles	rhsgref_cdf_ural	RHS_Ural_Civ_Base	2	Ural-4320
+CfgVehicles	rhsgref_cdf_ural_Zu23	RHS_Ural_Zu23_Base	2	
+CfgVehicles	rhsgref_cdf_ural_fuel	RHS_Ural_Fuel_MSV_01	2	Ural-4320 (Fuel)
+CfgVehicles	rhsgref_cdf_ural_open	RHS_Ural_Open_MSV_01	2	Ural-4320 (Open)
+CfgVehicles	rhsgref_cdf_ural_repair	RHS_Ural_Repair_MSV_01	2	Ural-4320 (Repair)
+CfgVehicles	rhsgref_cdf_zil131	rhs_zil131_base	2	
+CfgVehicles	rhsgref_cdf_zil131_flatbed	rhs_zil131_flatbed_base	2	
+CfgVehicles	rhsgref_cdf_zil131_flatbed_cover	rhs_zil131_flatbed_cover_base	2	
+CfgVehicles	rhsgref_cdf_zil131_open	rhs_zil131_open_base	2	
+CfgVehicles	rhsgref_cdf_zsu234	rhs_zsutank_base	2	
+CfgVehicles	rhsgref_civ_canoe	rhsgref_canoe_base	2	Poseidon II
+CfgVehicles	rhsgref_hidf_ERDL	rhsgref_hidf_base	1	
+CfgVehicles	rhsgref_hidf_M998_2dr	rhsusf_m998_w_2dr	2	M998A1 (2D/Open)
+CfgVehicles	rhsgref_hidf_M998_2dr_fulltop	rhsusf_m998_w_2dr_fulltop	2	M998A1 (2D/Covered)
+CfgVehicles	rhsgref_hidf_M998_2dr_halftop	rhsusf_m998_w_2dr_halftop	2	M998A1 (2D/Half)
+CfgVehicles	rhsgref_hidf_M998_4dr_fulltop	rhsusf_m998_w_4dr_fulltop	2	M998A1 (4D/Covered)
+CfgVehicles	rhsgref_hidf_M998_4dr_halftop	rhsusf_m998_w_4dr_halftop	2	M998A1 (4D/Half)
+CfgVehicles	rhsgref_hidf_alicepack	Bag_Base	2	ALICE Pack (OD)
+CfgVehicles	rhsgref_hidf_alicepack_ar	rhsgref_hidf_alicepack	1	ALICE Pack (OD)
+CfgVehicles	rhsgref_hidf_alicepack_gr	rhsgref_hidf_alicepack	1	ALICE Pack (OD)
+CfgVehicles	rhsgref_hidf_alicepack_medic	rhsgref_hidf_alicepack	1	ALICE Pack (OD)
+CfgVehicles	rhsgref_hidf_alicepack_mg	rhsgref_hidf_alicepack	1	ALICE Pack (OD)
+CfgVehicles	rhsgref_hidf_assault_boat	B_Boat_Transport_01_F	2	
+CfgVehicles	rhsgref_hidf_autorifleman	rhsgref_hidf_rifleman	2	Auto Rifleman (M249)
+CfgVehicles	rhsgref_hidf_autorifleman_assist	rhsgref_hidf_rifleman	2	Auto Rifleman Ass.
+CfgVehicles	rhsgref_hidf_backpack_ar	B_AssaultPack_rgr	1	Assault Pack (Green)
+CfgVehicles	rhsgref_hidf_backpack_gr	B_AssaultPack_rgr	1	Assault Pack (Green)
+CfgVehicles	rhsgref_hidf_backpack_medic	B_TacticalPack_oli	1	Tactical Backpack (Olive)
+CfgVehicles	rhsgref_hidf_backpack_mg	B_TacticalPack_oli	1	Tactical Backpack (Olive)
+CfgVehicles	rhsgref_hidf_base	SoldierWB	0	
+CfgVehicles	rhsgref_hidf_boat_driver	rhsgref_hidf_base	2	Driver (Boat)
+CfgVehicles	rhsgref_hidf_canoe	rhsgref_canoe_base	2	Poseidon II
+CfgVehicles	rhsgref_hidf_crewman	rhsgref_hidf_base	2	Crew
+CfgVehicles	rhsgref_hidf_grenadier	rhsgref_hidf_rifleman	2	Grenadier
+CfgVehicles	rhsgref_hidf_grenadier_m79	rhsgref_hidf_grenadier	2	Grenadier (M79)
+CfgVehicles	rhsgref_hidf_helipilot	rhsgref_hidf_base	2	Helicopter Pilot
+CfgVehicles	rhsgref_hidf_m1025	rhsusf_m1025_w	2	M1025A1 (Unarmed)
+CfgVehicles	rhsgref_hidf_m1025_m2	rhsusf_m1025_w_m2	2	M1025A1 (M2)
+CfgVehicles	rhsgref_hidf_m1025_mk19	rhsusf_m1025_w_mk19	2	M1025A1 (Mk19)
+CfgVehicles	rhsgref_hidf_m113a3_m2	rhsusf_m113_usarmy_M2_90	2	M113A3 (M2)
+CfgVehicles	rhsgref_hidf_m113a3_mk19	rhsusf_m113_usarmy_MK19_90	2	M113A3 (Mk19/Early)
+CfgVehicles	rhsgref_hidf_m113a3_unarmed	rhsusf_m113_usarmy_unarmed	2	M113A3 (Unarmed)
+CfgVehicles	rhsgref_hidf_m2_static	rhs_m2staticmg_base	2	M2HB (M3 AA)
+CfgVehicles	rhsgref_hidf_m2_static_minitripod	RHS_M2StaticMG_MiniTripod_base	2	M2HB (M3)
+CfgVehicles	rhsgref_hidf_m998_4dr	rhsusf_m998_w_4dr	2	M998A1 (4D/Open)
+CfgVehicles	rhsgref_hidf_machinegunner	rhsgref_hidf_autorifleman	2	Machine Gunner
+CfgVehicles	rhsgref_hidf_machinegunner_assist	rhsgref_hidf_rifleman	2	Machine Gunner Assistant
+CfgVehicles	rhsgref_hidf_marksman	rhsgref_hidf_rifleman	2	Marksman
+CfgVehicles	rhsgref_hidf_medic	rhsgref_hidf_rifleman	2	Combat Medic
+CfgVehicles	rhsgref_hidf_mk19_static	RHS_MK19_TriPod_base	2	Mk19 (M3)
+CfgVehicles	rhsgref_hidf_og107	rhsgref_hidf_base	1	
+CfgVehicles	rhsgref_hidf_og107_erdl	rhsgref_hidf_base	1	
+CfgVehicles	rhsgref_hidf_rhib	B_G_Boat_Transport_02_F	2	
+CfgVehicles	rhsgref_hidf_rifleman	rhsgref_hidf_base	2	Rifleman
+CfgVehicles	rhsgref_hidf_rifleman_m72	rhsgref_hidf_rifleman	2	Rifleman (M72)
+CfgVehicles	rhsgref_hidf_sniper	rhsgref_hidf_marksman	2	Sniper
+CfgVehicles	rhsgref_hidf_squadleader	rhsgref_hidf_rifleman	2	Squad Leader
+CfgVehicles	rhsgref_hidf_teamleader	rhsgref_hidf_rifleman	2	Team Leader
+CfgVehicles	rhsgref_ins_2b14	rhs_2b14_82mm_Base	2	2B14-1 'Podnos'
+CfgVehicles	rhsgref_ins_2s1	rhs_2s1tank_base	2	
+CfgVehicles	rhsgref_ins_2s1_at	rhs_2s1tank_at_base	2	
+CfgVehicles	rhsgref_ins_AGS30_TriPod	RHS_AGS30_TriPod_base	2	AGS-30 (6P17)
+CfgVehicles	rhsgref_ins_BM21	RHS_BM21_MSV_01	2	BM-21
+CfgVehicles	rhsgref_ins_DSHKM	rhs_DSHKM_base	2	DShKM
+CfgVehicles	rhsgref_ins_DSHKM_Mini_TriPod	rhs_DSHkM_Mini_TriPod_base	2	DSHkM Minitripod
+CfgVehicles	rhsgref_ins_Igla_AA_pod	rhs_Igla_AA_pod_Base	2	9K38 (Djigit)
+CfgVehicles	rhsgref_ins_Mi8amt	RHS_Mi8AMT_VVS_Base	2	
+CfgVehicles	rhsgref_ins_NSV_TriPod	rhs_nsv_tripod_base	2	NSV (6T7)
+CfgVehicles	rhsgref_ins_SPG9	rhs_SPG9_base	2	SPG-9
+CfgVehicles	rhsgref_ins_SPG9M	rhs_SPG9M_base	2	SPG-9M
+CfgVehicles	rhsgref_ins_ZU23	RHS_ZU23_base	2	ZU-23-2
+CfgVehicles	rhsgref_ins_arifleman_rpk	rhsgref_ins_uniform_izlom	2	Automatic Rifleman
+CfgVehicles	rhsgref_ins_base	SoldierGB	0	
+CfgVehicles	rhsgref_ins_bmd1	rhs_bmd1	2	
+CfgVehicles	rhsgref_ins_bmd1p	rhs_bmd1p	2	
+CfgVehicles	rhsgref_ins_bmd2	rhs_bmd2	2	
+CfgVehicles	rhsgref_ins_bmp1	rhs_bmp1_msv	2	
+CfgVehicles	rhsgref_ins_bmp1d	rhs_bmp1d_msv	2	BMP-1D
+CfgVehicles	rhsgref_ins_bmp1k	rhs_bmp1k_msv	2	BMP-1K
+CfgVehicles	rhsgref_ins_bmp1p	rhs_bmp1p_msv	2	BMP-1P
+CfgVehicles	rhsgref_ins_bmp2	rhs_bmp2_msv	2	BMP-2 (obr. 1986g.)
+CfgVehicles	rhsgref_ins_bmp2d	rhs_bmp2d_msv	2	BMP-2D
+CfgVehicles	rhsgref_ins_bmp2e	rhs_bmp2e_msv	2	BMP-2 (obr. 1980g.)
+CfgVehicles	rhsgref_ins_bmp2k	rhs_bmp2k_msv	2	BMP-2K
+CfgVehicles	rhsgref_ins_btr60	rhs_btr60_vmf		
+CfgVehicles	rhsgref_ins_btr70	rhs_btr70_vmf		
+CfgVehicles	rhsgref_ins_commander	rhsgref_ins_reed	2	Commander
+CfgVehicles	rhsgref_ins_crew	rhsgref_ins_uniform_specter	2	Crew
+CfgVehicles	rhsgref_ins_d30	rhs_d30_base	2	2A18M (D-30A)
+CfgVehicles	rhsgref_ins_d30_at	rhs_D30_AT_base	2	2A18M (D-30A) AT
+CfgVehicles	rhsgref_ins_engineer	rhsgref_ins_uniform_gorka_g	2	Sapper
+CfgVehicles	rhsgref_ins_g_2b14	rhsgref_ins_2b14	2	2B14-1 'Podnos'
+CfgVehicles	rhsgref_ins_g_2s1	rhsgref_ins_2s1	2	
+CfgVehicles	rhsgref_ins_g_2s1_at	rhsgref_ins_2s1_at	2	
+CfgVehicles	rhsgref_ins_g_AGS30_TriPod	rhsgref_ins_AGS30_TriPod	2	AGS-30 (6P17)
+CfgVehicles	rhsgref_ins_g_BM21	rhsgref_ins_BM21	2	BM-21
+CfgVehicles	rhsgref_ins_g_DSHKM	rhsgref_ins_DSHKM	2	DShKM
+CfgVehicles	rhsgref_ins_g_DSHKM_Mini_TriPod	rhsgref_ins_DSHKM_Mini_TriPod	2	DSHkM Minitripod
+CfgVehicles	rhsgref_ins_g_Igla_AA_pod	rhsgref_ins_Igla_AA_pod	2	9K38 (Djigit)
+CfgVehicles	rhsgref_ins_g_Mi8amt	rhsgref_ins_Mi8amt	2	
+CfgVehicles	rhsgref_ins_g_NSV_TriPod	rhsgref_ins_NSV_TriPod	2	NSV (6T7)
+CfgVehicles	rhsgref_ins_g_SPG9	rhsgref_ins_SPG9	2	SPG-9
+CfgVehicles	rhsgref_ins_g_SPG9M	rhsgref_ins_SPG9M	2	SPG-9M
+CfgVehicles	rhsgref_ins_g_ZU23	rhsgref_ins_ZU23	2	ZU-23-2
+CfgVehicles	rhsgref_ins_g_arifleman_rpk	rhsgref_ins_arifleman_rpk	2	Automatic Rifleman
+CfgVehicles	rhsgref_ins_g_bmd1	rhsgref_ins_bmd1	2	
+CfgVehicles	rhsgref_ins_g_bmd1p	rhsgref_ins_bmd1p	2	
+CfgVehicles	rhsgref_ins_g_bmd2	rhsgref_ins_bmd2	2	
+CfgVehicles	rhsgref_ins_g_bmp1	rhsgref_ins_bmp1	2	
+CfgVehicles	rhsgref_ins_g_bmp1d	rhsgref_ins_bmp1d	2	BMP-1D
+CfgVehicles	rhsgref_ins_g_bmp1k	rhsgref_ins_bmp1k	2	BMP-1K
+CfgVehicles	rhsgref_ins_g_bmp1p	rhsgref_ins_bmp1p	2	BMP-1P
+CfgVehicles	rhsgref_ins_g_bmp2	rhsgref_ins_bmp2	2	BMP-2 (obr. 1986g.)
+CfgVehicles	rhsgref_ins_g_bmp2d	rhsgref_ins_bmp2d	2	BMP-2D
+CfgVehicles	rhsgref_ins_g_bmp2e	rhsgref_ins_bmp2e	2	BMP-2 (obr. 1980g.)
+CfgVehicles	rhsgref_ins_g_bmp2k	rhsgref_ins_bmp2k	2	BMP-2K
+CfgVehicles	rhsgref_ins_g_btr60	rhsgref_ins_btr60	2	
+CfgVehicles	rhsgref_ins_g_btr70	rhsgref_ins_btr70	2	
+CfgVehicles	rhsgref_ins_g_commander	rhsgref_ins_commander	2	Commander
+CfgVehicles	rhsgref_ins_g_crew	rhsgref_ins_crew	2	Crew
+CfgVehicles	rhsgref_ins_g_d30	rhsgref_ins_d30	2	2A18M (D-30A)
+CfgVehicles	rhsgref_ins_g_d30_at	rhsgref_ins_d30_at	2	2A18M (D-30A) AT
+CfgVehicles	rhsgref_ins_g_engineer	rhsgref_ins_engineer	2	Sapper
+CfgVehicles	rhsgref_ins_g_gaz66	rhsgref_ins_gaz66	2	
+CfgVehicles	rhsgref_ins_g_gaz66_ammo	rhsgref_ins_gaz66_ammo	2	
+CfgVehicles	rhsgref_ins_g_gaz66_ap2	rhsgref_ins_gaz66_ap2	2	
+CfgVehicles	rhsgref_ins_g_gaz66_flat	rhsgref_ins_gaz66_flat	2	
+CfgVehicles	rhsgref_ins_g_gaz66_r142	rhsgref_ins_gaz66_r142	2	
+CfgVehicles	rhsgref_ins_g_gaz66_repair	rhsgref_ins_gaz66_repair	2	
+CfgVehicles	rhsgref_ins_g_gaz66_zu23	rhsgref_ins_gaz66_zu23	2	
+CfgVehicles	rhsgref_ins_g_gaz66o	rhsgref_ins_gaz66o	2	
+CfgVehicles	rhsgref_ins_g_gaz66o_flat	rhsgref_ins_gaz66o_flat	2	
+CfgVehicles	rhsgref_ins_g_grenadier	rhsgref_ins_grenadier	2	Rifleman (GP-25)
+CfgVehicles	rhsgref_ins_g_grenadier_rpg	rhsgref_ins_grenadier_rpg	2	AT Specialist
+CfgVehicles	rhsgref_ins_g_kraz255b1_cargo_open	rhsgref_ins_kraz255b1_cargo_open	2	KrAZ-255B1 (Open)
+CfgVehicles	rhsgref_ins_g_kraz255b1_flatbed	rhsgref_ins_kraz255b1_flatbed	2	
+CfgVehicles	rhsgref_ins_g_kraz255b1_fuel	rhsgref_ins_kraz255b1_fuel	2	
+CfgVehicles	rhsgref_ins_g_machinegunner	rhsgref_ins_machinegunner	2	Machine Gunner
+CfgVehicles	rhsgref_ins_g_medic	rhsgref_ins_medic	2	Medic
+CfgVehicles	rhsgref_ins_g_militiaman_mosin	rhsgref_ins_militiaman_mosin	2	Militiaman (M38)
+CfgVehicles	rhsgref_ins_g_pilot	rhsgref_ins_pilot	2	Pilot
+CfgVehicles	rhsgref_ins_g_rifleman	rhsgref_ins_rifleman	2	Rifleman (AK-103)
+CfgVehicles	rhsgref_ins_g_rifleman_RPG26	rhsgref_ins_rifleman_RPG26	2	Rifleman (RPG-26)
+CfgVehicles	rhsgref_ins_g_rifleman_akm	rhsgref_ins_rifleman_akm	2	Rifleman (AKM)
+CfgVehicles	rhsgref_ins_g_rifleman_aks74	rhsgref_ins_rifleman_aks74	2	Rifleman (AKS74)
+CfgVehicles	rhsgref_ins_g_rifleman_aksu	rhsgref_ins_rifleman_aksu	2	Rifleman (AKS74U)
+CfgVehicles	rhsgref_ins_g_saboteur	rhsgref_ins_saboteur	2	Saboteur
+CfgVehicles	rhsgref_ins_g_sniper	rhsgref_ins_sniper	2	Sniper
+CfgVehicles	rhsgref_ins_g_specialist_aa	rhsgref_ins_specialist_aa	2	AA Specialist
+CfgVehicles	rhsgref_ins_g_spotter	rhsgref_ins_spotter	2	Spotter
+CfgVehicles	rhsgref_ins_g_squadleader	rhsgref_ins_squadleader	2	Officer
+CfgVehicles	rhsgref_ins_g_t72ba	rhsgref_ins_t72ba	2	
+CfgVehicles	rhsgref_ins_g_t72bb	rhsgref_ins_t72bb	2	
+CfgVehicles	rhsgref_ins_g_t72bc	rhsgref_ins_t72bc	2	
+CfgVehicles	rhsgref_ins_g_uaz	rhsgref_ins_uaz	2	
+CfgVehicles	rhsgref_ins_g_uaz_ags	rhsgref_ins_uaz_ags	2	
+CfgVehicles	rhsgref_ins_g_uaz_dshkm_chdkz	rhsgref_ins_uaz_dshkm	2	
+CfgVehicles	rhsgref_ins_g_uaz_open	rhsgref_ins_uaz_open	2	
+CfgVehicles	rhsgref_ins_g_uaz_spg9	rhsgref_ins_uaz_spg9	2	
+CfgVehicles	rhsgref_ins_g_ural	rhsgref_ins_ural	2	Ural-4320
+CfgVehicles	rhsgref_ins_g_ural_Zu23	rhsgref_ins_ural_Zu23	2	
+CfgVehicles	rhsgref_ins_g_ural_open	rhsgref_ins_ural_open	2	Ural-4320 (Open)
+CfgVehicles	rhsgref_ins_g_ural_repair	rhsgref_ins_ural_repair	2	Ural-4320 (Repair)
+CfgVehicles	rhsgref_ins_g_ural_work	rhsgref_ins_ural_work	2	Ural-4320 (Worker)
+CfgVehicles	rhsgref_ins_g_ural_work_open	rhsgref_ins_ural_work_open	2	Ural-4320 (Worker/Open)
+CfgVehicles	rhsgref_ins_g_zil131	rhsgref_ins_zil131	2	
+CfgVehicles	rhsgref_ins_g_zil131_flatbed	rhsgref_ins_zil131_flatbed	2	
+CfgVehicles	rhsgref_ins_g_zil131_flatbed_cover	rhsgref_ins_zil131_flatbed_cover	2	
+CfgVehicles	rhsgref_ins_g_zil131_open	rhsgref_ins_zil131_open	2	
+CfgVehicles	rhsgref_ins_g_zsu234	rhsgref_ins_zsu234	2	
+CfgVehicles	rhsgref_ins_gaz66	rhs_gaz66_vmf	2	
+CfgVehicles	rhsgref_ins_gaz66_ammo	rhs_gaz66_ammo_vmf	2	
+CfgVehicles	rhsgref_ins_gaz66_ap2	rhs_gaz66_ap2_vmf	2	
+CfgVehicles	rhsgref_ins_gaz66_flat	rhs_gaz66_flat_vmf	2	
+CfgVehicles	rhsgref_ins_gaz66_r142	rhs_gaz66_r142_vmf	2	
+CfgVehicles	rhsgref_ins_gaz66_repair	rhs_gaz66_repair_vmf	2	
+CfgVehicles	rhsgref_ins_gaz66_zu23	rhs_gaz66_zu23_vmf	2	
+CfgVehicles	rhsgref_ins_gaz66o	rhs_gaz66o_vmf	2	
+CfgVehicles	rhsgref_ins_gaz66o_flat	rhs_gaz66o_flat_vmf	2	
+CfgVehicles	rhsgref_ins_grenadier	rhsgref_ins_uniform_specter	2	Rifleman (GP-25)
+CfgVehicles	rhsgref_ins_grenadier_rpg	rhsgref_ins_uniform_izlom	2	AT Specialist
+CfgVehicles	rhsgref_ins_kraz255b1_cargo_open	rhs_kraz255b1_cargo_open_base	2	KrAZ-255B1 (Open)
+CfgVehicles	rhsgref_ins_kraz255b1_flatbed	rhs_kraz255b1_flatbed_base	2	
+CfgVehicles	rhsgref_ins_kraz255b1_fuel	rhs_kraz255b1_fuel_base	2	
+CfgVehicles	rhsgref_ins_machinegunner	rhsgref_ins_reed	2	Machine Gunner
+CfgVehicles	rhsgref_ins_medic	rhsgref_ins_uniform_specter	2	Medic
+CfgVehicles	rhsgref_ins_militiaman_mosin	rhsgref_ins_reed	2	Militiaman (M38)
+CfgVehicles	rhsgref_ins_pack	B_FieldPack_khk	1	Backpack (Ammo)
+CfgVehicles	rhsgref_ins_packMG	B_TacticalPack_blk	1	Backpack (MG)
+CfgVehicles	rhsgref_ins_pack_GR	B_FieldPack_cbr	1	Backpack (Ammo)
+CfgVehicles	rhsgref_ins_pack_demo	rhs_assault_umbts_engineer_empty	1	UMBTS Backpack (Demolitions)
+CfgVehicles	rhsgref_ins_pack_saboteur	rhsgref_ins_pack_demo	1	Backpack Saboteur
+CfgVehicles	rhsgref_ins_pilot	rhsgref_ins_uniform_specter	2	Pilot
+CfgVehicles	rhsgref_ins_reed	rhsgref_ins_base	1	
+CfgVehicles	rhsgref_ins_rifleman	rhsgref_ins_uniform_specter	2	Rifleman (AK-103)
+CfgVehicles	rhsgref_ins_rifleman_RPG26	rhsgref_ins_uniform_specter	2	Rifleman (RPG-26)
+CfgVehicles	rhsgref_ins_rifleman_akm	rhsgref_ins_reed	2	Rifleman (AKM)
+CfgVehicles	rhsgref_ins_rifleman_aks74	rhsgref_ins_rifleman_aksu	2	Rifleman (AKS74)
+CfgVehicles	rhsgref_ins_rifleman_aksu	rhsgref_ins_reed	2	Rifleman (AKS74U)
+CfgVehicles	rhsgref_ins_saboteur	rhsgref_ins_uniform_specter	2	Saboteur
+CfgVehicles	rhsgref_ins_sniper	rhsgref_ins_uniform_izlom	2	Sniper
+CfgVehicles	rhsgref_ins_specialist_aa	rhsgref_ins_reed	2	AA Specialist
+CfgVehicles	rhsgref_ins_spotter	rhsgref_ins_uniform_gorka_y	2	Spotter
+CfgVehicles	rhsgref_ins_squadleader	rhsgref_ins_uniform_specter	2	Officer
+CfgVehicles	rhsgref_ins_t72ba	rhs_t72ba_tv		
+CfgVehicles	rhsgref_ins_t72bb	rhs_t72bb_tv		
+CfgVehicles	rhsgref_ins_t72bc	rhs_t72bc_tv		
+CfgVehicles	rhsgref_ins_uaz	RHS_UAZ_Base	2	
+CfgVehicles	rhsgref_ins_uaz_ags	RHS_UAZ_AGS30_Base	2	
+CfgVehicles	rhsgref_ins_uaz_dshkm	RHS_UAZ_DShKM_Base	2	
+CfgVehicles	rhsgref_ins_uaz_open	rhs_uaz_open_Base	2	
+CfgVehicles	rhsgref_ins_uaz_spg9	RHS_UAZ_SPG9_Base	2	
+CfgVehicles	rhsgref_ins_uniform_gorka_g	rhsgref_ins_uniform_gorka_y	1	
+CfgVehicles	rhsgref_ins_uniform_gorka_y	rhsgref_ins_base	1	
+CfgVehicles	rhsgref_ins_uniform_izlom	rhsgref_ins_base	1	
+CfgVehicles	rhsgref_ins_uniform_specter	rhsgref_ins_base	1	
+CfgVehicles	rhsgref_ins_ural	RHS_Ural_Civ_Base	2	Ural-4320
+CfgVehicles	rhsgref_ins_ural_Zu23	RHS_Ural_Zu23_Base	2	
+CfgVehicles	rhsgref_ins_ural_open	RHS_Ural_Civ_Base	2	Ural-4320 (Open)
+CfgVehicles	rhsgref_ins_ural_repair	RHS_Ural_Repair_MSV_01	2	Ural-4320 (Repair)
+CfgVehicles	rhsgref_ins_ural_work	RHS_Ural_Civ_Base	2	Ural-4320 (Worker)
+CfgVehicles	rhsgref_ins_ural_work_open	RHS_Ural_Civ_Base	2	Ural-4320 (Worker/Open)
+CfgVehicles	rhsgref_ins_zil131	rhs_zil131_base	2	
+CfgVehicles	rhsgref_ins_zil131_flatbed	rhs_zil131_flatbed_base	2	
+CfgVehicles	rhsgref_ins_zil131_flatbed_cover	rhs_zil131_flatbed_cover_base	2	
+CfgVehicles	rhsgref_ins_zil131_open	rhs_zil131_open_base	2	
+CfgVehicles	rhsgref_ins_zsu234	rhs_zsutank_base	2	
+CfgVehicles	rhsgref_mi24g_CAS	rhsgref_mi24g_base	2	Mi-24G
+CfgVehicles	rhsgref_mi24g_FAB	rhsgref_mi24g_base	1	Mi-24G (FAB)
+CfgVehicles	rhsgref_mi24g_UPK23	rhsgref_mi24g_base	1	Mi-24G (UPK)
+CfgVehicles	rhsgref_mi24g_base	rhsgref_cdf_Mi35	0	
+CfgVehicles	rhsgref_nat_2b14	rhs_2b14_82mm_Base	2	2B14-1 'Podnos'
+CfgVehicles	rhsgref_nat_3color_desert	rhsgref_nat_base	1	
+CfgVehicles	rhsgref_nat_AGS30_TriPod	RHS_AGS30_TriPod_base	2	AGS-30 (6P17)
+CfgVehicles	rhsgref_nat_DSHKM	rhs_DSHKM_base	2	DShKM
+CfgVehicles	rhsgref_nat_DSHKM_Mini_TriPod	rhs_DSHkM_Mini_TriPod_base	2	DSHkM Minitripod
+CfgVehicles	rhsgref_nat_ERDL	rhsgref_nat_base	0	
+CfgVehicles	rhsgref_nat_Igla_AA_pod	rhs_Igla_AA_pod_Base	2	9K38 (Djigit)
+CfgVehicles	rhsgref_nat_NSV_TriPod	rhs_nsv_tripod_base	2	NSV (6T7)
+CfgVehicles	rhsgref_nat_SPG9	rhs_SPG9_base	2	SPG-9
+CfgVehicles	rhsgref_nat_ZU23	RHS_ZU23_base	2	ZU-23-2
+CfgVehicles	rhsgref_nat_alpenflage	rhsgref_nat_base	1	
+CfgVehicles	rhsgref_nat_altis_lizard	rhsgref_nat_base	1	
+CfgVehicles	rhsgref_nat_altis_lizard_olive	rhsgref_nat_base	1	
+CfgVehicles	rhsgref_nat_backpack_engineer	B_Carryall_oli	1	Backpack Engineer
+CfgVehicles	rhsgref_nat_backpack_explosives	B_TacticalPack_oli	1	Backpack Saboteur
+CfgVehicles	rhsgref_nat_backpack_medic	B_TacticalPack_oli	1	Backpack Medic
+CfgVehicles	rhsgref_nat_backpack_mg	B_AssaultPack_blk	1	Backpack MG
+CfgVehicles	rhsgref_nat_backpack_mg42	rhsusf_falconii	1	Backpack MG42
+CfgVehicles	rhsgref_nat_base	SoldierGB	0	
+CfgVehicles	rhsgref_nat_btr70	rhs_btr70_vmf	2	
+CfgVehicles	rhsgref_nat_commander	rhsgref_nat_base	2	Field Leader
+CfgVehicles	rhsgref_nat_crew	rhsgref_nat_base	2	Crew
+CfgVehicles	rhsgref_nat_d30	rhs_d30_base	2	2A18M (D-30A)
+CfgVehicles	rhsgref_nat_d30_at	rhs_D30_AT_base	2	2A18M (D-30A) AT
+CfgVehicles	rhsgref_nat_dpm	rhsgref_nat_base	1	
+CfgVehicles	rhsgref_nat_dpm_olive	rhsgref_nat_base	1	
+CfgVehicles	rhsgref_nat_flecktarn	rhsgref_nat_base	1	
+CfgVehicles	rhsgref_nat_flecktarn_full	rhsgref_nat_base	1	
+CfgVehicles	rhsgref_nat_gorka_1_flecktarn	rhsgref_nat_base	1	
+CfgVehicles	rhsgref_nat_grenadier	rhsgref_nat_rifleman	2	Rifleman (GP-25)
+CfgVehicles	rhsgref_nat_grenadier_rpg	rhsgref_nat_rifleman	2	AT Specialist
+CfgVehicles	rhsgref_nat_hunter	rhsgref_nat_base	2	Hunter
+CfgVehicles	rhsgref_nat_machinegunner	rhsgref_nat_base	2	Machine Gunner
+CfgVehicles	rhsgref_nat_machinegunner_mg42	rhsgref_nat_base	2	Machine Gunner (MG 42)
+CfgVehicles	rhsgref_nat_medic	rhsgref_nat_base	2	Medic
+CfgVehicles	rhsgref_nat_militiaman_kar98k	rhsgref_nat_base	2	Militiaman (Kar98K)
+CfgVehicles	rhsgref_nat_olive	rhsgref_nat_base	1	
+CfgVehicles	rhsgref_nat_pmil_commander	rhsgref_nat_pmil_rifleman	2	Field Leader
+CfgVehicles	rhsgref_nat_pmil_crew	rhsgref_nat_pmil_rifleman	2	Crew
+CfgVehicles	rhsgref_nat_pmil_grenadier	rhsgref_nat_pmil_rifleman	2	Rifleman (GP-25)
+CfgVehicles	rhsgref_nat_pmil_grenadier_rpg	rhsgref_nat_pmil_rifleman	2	AT Specialist
+CfgVehicles	rhsgref_nat_pmil_hunter	rhsgref_nat_pmil_rifleman	2	Marksman
+CfgVehicles	rhsgref_nat_pmil_machinegunner	rhsgref_nat_pmil_rifleman	2	Machine Gunner
+CfgVehicles	rhsgref_nat_pmil_medic	rhsgref_nat_pmil_rifleman	2	Medic
+CfgVehicles	rhsgref_nat_pmil_rifleman	rhsgref_nat_base	2	Rifleman (vz. 58)
+CfgVehicles	rhsgref_nat_pmil_rifleman_akm	rhsgref_nat_pmil_rifleman_m92	2	Rifleman (AKM)
+CfgVehicles	rhsgref_nat_pmil_rifleman_aksu	rhsgref_nat_pmil_rifleman	2	Rifleman (AKS74U)
+CfgVehicles	rhsgref_nat_pmil_rifleman_m92	rhsgref_nat_pmil_rifleman	1	Rifleman (AKM)
+CfgVehicles	rhsgref_nat_pmil_saboteur	rhsgref_nat_pmil_rifleman	2	Saboteur
+CfgVehicles	rhsgref_nat_pmil_scout	rhsgref_nat_pmil_rifleman	2	Scout
+CfgVehicles	rhsgref_nat_pmil_specialist_aa	rhsgref_nat_pmil_rifleman	2	AA Specialist
+CfgVehicles	rhsgref_nat_rifleman	rhsgref_nat_base	2	Rifleman (PM-63)
+CfgVehicles	rhsgref_nat_rifleman_akms	rhsgref_nat_base	2	Rifleman (AKMS)
+CfgVehicles	rhsgref_nat_rifleman_aks74	rhsgref_nat_base	2	Rifleman (AKS74)
+CfgVehicles	rhsgref_nat_rifleman_m92	rhsgref_nat_base	1	Rifleman (MP 44)
+CfgVehicles	rhsgref_nat_rifleman_mp44	rhsgref_nat_rifleman_m92	2	Rifleman (MP 44)
+CfgVehicles	rhsgref_nat_rifleman_vz58	rhsgref_nat_base	2	Rifleman (vz. 58)
+CfgVehicles	rhsgref_nat_saboteur	rhsgref_nat_base	2	Saboteur
+CfgVehicles	rhsgref_nat_scout	rhsgref_nat_base	2	Scout
+CfgVehicles	rhsgref_nat_specialist_aa	rhsgref_nat_base	2	AA Specialist
+CfgVehicles	rhsgref_nat_tigerstripe	rhsgref_nat_base	1	
+CfgVehicles	rhsgref_nat_uaz	RHS_UAZ_Base	2	
+CfgVehicles	rhsgref_nat_uaz_ags	RHS_UAZ_AGS30_Base	2	
+CfgVehicles	rhsgref_nat_uaz_dshkm	RHS_UAZ_DShKM_Base	2	
+CfgVehicles	rhsgref_nat_uaz_open	rhs_uaz_open_Base	2	
+CfgVehicles	rhsgref_nat_uaz_spg9	RHS_UAZ_SPG9_Base	2	
+CfgVehicles	rhsgref_nat_ural	RHS_Ural_Civ_Base	2	Ural-4320
+CfgVehicles	rhsgref_nat_ural_Zu23	RHS_Ural_Zu23_Base	2	
+CfgVehicles	rhsgref_nat_ural_open	RHS_Ural_Civ_Base	2	Ural-4320 (Open)
+CfgVehicles	rhsgref_nat_ural_work	RHS_Ural_Civ_Base	2	Ural-4320 (Worker)
+CfgVehicles	rhsgref_nat_ural_work_open	RHS_Ural_Civ_Base	2	Ural-4320 (Worker/Open)
+CfgVehicles	rhsgref_nat_van	B_G_Van_01_transport_F	2	Truck
+CfgVehicles	rhsgref_nat_van_fuel	B_G_Van_01_fuel_F	2	Fuel Truck
+CfgVehicles	rhsgref_nat_warlord	rhsgref_nat_base	2	Warlord
+CfgVehicles	rhsgref_nat_woodland	rhsgref_nat_base	1	
+CfgVehicles	rhsgref_nat_woodland_olive	rhsgref_nat_base	1	
+CfgVehicles	rhsgref_serhat_radar	NonStrategic	2	SERHAT Radar (Woodland)
+CfgVehicles	rhsgref_serhat_radar_d	rhsgref_serhat_radar	2	SERHAT Radar (Desert)
+CfgVehicles	rhsgref_tla_2b14	rhs_2b14_82mm_Base	2	2B14-1 'Podnos'
+CfgVehicles	rhsgref_tla_DSHKM	rhs_DSHKM_base	2	DShKM
+CfgVehicles	rhsgref_tla_DSHKM_Mini_TriPod	rhs_DSHkM_Mini_TriPod_base	2	DSHkM Minitripod
+CfgVehicles	rhsgref_tla_SPG9	rhs_SPG9_base	2	SPG-9
+CfgVehicles	rhsgref_tla_ZU23	RHS_ZU23_base	2	ZU-23-2
+CfgVehicles	rhsgref_tla_backpack_mg42	rhs_sidor	1	Sidor
+CfgVehicles	rhsgref_tla_backpack_rpg	rhs_rpg	1	RPG Carrier
+CfgVehicles	rhsgref_tla_base	SoldierGB	0	
+CfgVehicles	rhsgref_tla_btr60	rhs_btr60_vmf		
+CfgVehicles	rhsgref_tla_crew	rhsgref_tla_para2	2	Crewman
+CfgVehicles	rhsgref_tla_g_2b14	rhsgref_tla_2b14	2	2B14-1 'Podnos'
+CfgVehicles	rhsgref_tla_g_DSHKM	rhsgref_tla_DSHKM	2	DShKM
+CfgVehicles	rhsgref_tla_g_DSHKM_Mini_TriPod	rhsgref_tla_DSHKM_Mini_TriPod	2	DSHkM Minitripod
+CfgVehicles	rhsgref_tla_g_SPG9	rhsgref_tla_SPG9	2	SPG-9
+CfgVehicles	rhsgref_tla_g_ZU23	rhsgref_tla_ZU23	2	ZU-23-2
+CfgVehicles	rhsgref_tla_g_btr60	rhsgref_tla_btr60	2	
+CfgVehicles	rhsgref_tla_g_crew	rhsgref_tla_crew	2	Crewman
+CfgVehicles	rhsgref_tla_g_grenadier	rhsgref_tla_grenadier	2	Grenadier
+CfgVehicles	rhsgref_tla_g_grenadier_m79	rhsgref_tla_grenadier_m79	2	Grenadier (M79)
+CfgVehicles	rhsgref_tla_g_kraz255b1_cargo_open	rhsgref_tla_kraz255b1_cargo_open	2	KrAZ-255B1 (Open)
+CfgVehicles	rhsgref_tla_g_machinegunner	rhsgref_tla_machinegunner	2	Machine Gunner
+CfgVehicles	rhsgref_tla_g_machinegunner_mg42	rhsgref_tla_machinegunner_mg42	2	Machine Gunner (MG42)
+CfgVehicles	rhsgref_tla_g_marksman_m14	rhsgref_tla_marksman_m14	2	Marksman (M14)
+CfgVehicles	rhsgref_tla_g_mechanic	rhsgref_tla_mechanic	2	Mechanic
+CfgVehicles	rhsgref_tla_g_medic	rhsgref_tla_medic	2	Medic
+CfgVehicles	rhsgref_tla_g_offroad	rhsgref_tla_offroad	2	
+CfgVehicles	rhsgref_tla_g_offroad_armed	rhsgref_tla_offroad_armed	2	
+CfgVehicles	rhsgref_tla_g_offroad_at	rhsgref_tla_offroad_at	2	
+CfgVehicles	rhsgref_tla_g_rifleman	rhsgref_tla_rifleman	2	Insurgent (AKM)
+CfgVehicles	rhsgref_tla_g_rifleman_M16	rhsgref_tla_rifleman_M16	2	Insurgent (M16)
+CfgVehicles	rhsgref_tla_g_rifleman_akms	rhsgref_tla_rifleman_akms	2	Insurgent (AKMS)
+CfgVehicles	rhsgref_tla_g_rifleman_l1a1	rhsgref_tla_rifleman_l1a1	2	Insurgent (L1A1)
+CfgVehicles	rhsgref_tla_g_rifleman_m1	rhsgref_tla_rifleman_m1	2	Insurgent (M1 Garand)
+CfgVehicles	rhsgref_tla_g_rifleman_m14	rhsgref_tla_rifleman_m14	2	Insurgent (M14)
+CfgVehicles	rhsgref_tla_g_rifleman_pm63	rhsgref_tla_rifleman_pm63	2	Insurgent (PM-63)
+CfgVehicles	rhsgref_tla_g_rifleman_rpg75	rhsgref_tla_rifleman_rpg75	2	Insurgent (RPG-75)
+CfgVehicles	rhsgref_tla_g_rifleman_vz58	rhsgref_tla_rifleman_vz58	2	Insurgent (Vz.58)
+CfgVehicles	rhsgref_tla_g_saboteur	rhsgref_tla_saboteur	2	Saboteur
+CfgVehicles	rhsgref_tla_g_specialist_at	rhsgref_tla_specialist_at	2	AT Specialist
+CfgVehicles	rhsgref_tla_g_squadleader	rhsgref_tla_squadleader	2	Cell Leader
+CfgVehicles	rhsgref_tla_g_warlord	rhsgref_tla_warlord	2	Warlord
+CfgVehicles	rhsgref_tla_grenadier	rhsgref_tla_para1	2	Grenadier
+CfgVehicles	rhsgref_tla_grenadier_m79	rhsgref_tla_para2	2	Grenadier (M79)
+CfgVehicles	rhsgref_tla_kraz255b1_cargo_open	rhs_kraz255b1_cargo_open_base	2	KrAZ-255B1 (Open)
+CfgVehicles	rhsgref_tla_machinegunner	rhsgref_tla_para2	2	Machine Gunner
+CfgVehicles	rhsgref_tla_machinegunner_mg42	rhsgref_tla_machinegunner	2	Machine Gunner (MG42)
+CfgVehicles	rhsgref_tla_marksman_m14	rhsgref_tla_para2	2	Marksman (M14)
+CfgVehicles	rhsgref_tla_mechanic	rhsgref_tla_para1	2	Mechanic
+CfgVehicles	rhsgref_tla_medic	rhsgref_tla_para1	2	Medic
+CfgVehicles	rhsgref_tla_offroad	I_G_Offroad_01_F	2	
+CfgVehicles	rhsgref_tla_offroad_armed	I_G_Offroad_01_armed_F	2	
+CfgVehicles	rhsgref_tla_offroad_at	I_G_Offroad_01_AT_F	2	
+CfgVehicles	rhsgref_tla_para1	rhsgref_tla_base	1	
+CfgVehicles	rhsgref_tla_para2	rhsgref_tla_base	1	
+CfgVehicles	rhsgref_tla_rifleman	rhsgref_tla_para1	2	Insurgent (AKM)
+CfgVehicles	rhsgref_tla_rifleman_M16	rhsgref_tla_rifleman	2	Insurgent (M16)
+CfgVehicles	rhsgref_tla_rifleman_akms	rhsgref_tla_para2	2	Insurgent (AKMS)
+CfgVehicles	rhsgref_tla_rifleman_l1a1	rhsgref_tla_para2	2	Insurgent (L1A1)
+CfgVehicles	rhsgref_tla_rifleman_m1	rhsgref_tla_para2	2	Insurgent (M1 Garand)
+CfgVehicles	rhsgref_tla_rifleman_m14	rhsgref_tla_para2	2	Insurgent (M14)
+CfgVehicles	rhsgref_tla_rifleman_pm63	rhsgref_tla_rifleman	2	Insurgent (PM-63)
+CfgVehicles	rhsgref_tla_rifleman_rpg75	rhsgref_tla_para1	2	Insurgent (RPG-75)
+CfgVehicles	rhsgref_tla_rifleman_vz58	rhsgref_tla_rifleman	2	Insurgent (Vz.58)
+CfgVehicles	rhsgref_tla_saboteur	rhsgref_tla_para2	2	Saboteur
+CfgVehicles	rhsgref_tla_specialist_at	rhsgref_tla_rifleman_rpg75	2	AT Specialist
+CfgVehicles	rhsgref_tla_squadleader	rhsgref_tla_para1	2	Cell Leader
+CfgVehicles	rhsgref_tla_warlord	rhsgref_tla_para1	2	Warlord
+CfgVehicles	rhsgref_tortila_specter	B_Carryall_Base	2	SPOSN Tortila (Spectre-SKWO)
+CfgVehicles	rhsgref_ttsko_alicepack	rhsgref_hidf_alicepack	2	ALICE Pack (TTsKO)
+CfgVehicles	rhsgref_un_Mi24V	RHS_Mi24V_VVS_Base	2	
+CfgVehicles	rhsgref_un_Mi24V_UPK	RHS_Mi24V_UPK23_VVS_Base	1	
+CfgVehicles	rhsgref_un_Mi8amt	rhsgref_cdf_reg_Mi8amt	2	
+CfgVehicles	rhsgref_un_btr70	rhs_btr70_vmf	2	
+CfgVehicles	rhsgref_un_m1117	rhsusf_M1117_D	2	M1117 ASV (UN)
+CfgVehicles	rhsgref_un_uaz	rhsgref_cdf_reg_uaz	2	
+CfgVehicles	rhsgref_un_ural	rhsgref_cdf_ural	2	Ural-4320
+CfgVehicles	rhsgref_un_zil131	rhs_zil131_base	2	
+CfgVehicles	rhsgref_un_zil131_flatbed	rhs_zil131_flatbed_base	2	
+CfgVehicles	rhsgref_un_zil131_flatbed_cover	rhs_zil131_flatbed_cover_base	2	
+CfgVehicles	rhsgref_un_zil131_open	rhs_zil131_open_base	2	
+CfgVehicles	rhsgref_wdl_alicepack	rhsgref_hidf_alicepack	2	ALICE Pack (Woodland)
+CfgVehicles	rhsgref_weapons_crate	Box_Syndicate_Wps_F	2	RHSGREF Virtual Weapon Crate
+CfgVehicles	rhsusf_hmmwe_base	MRAP_01_base_F		
+CfgVehicles	rhsusf_m1025_w	rhsusf_m998_w_4dr_fulltop	2	M1097A2 (4D)
+CfgVehicles	rhsusf_m1025_w_m2	rhsusf_m1025_w	2	M1025A2 (Unarmed)
+CfgVehicles	rhsusf_m1025_w_mk19	rhsusf_m1025_w_m2	2	M1025A2 (M2)
+CfgVehicles	rhsusf_m113_usarmy	rhsusf_m113tank_base		M113A3 (M2)
+CfgVehicles	rhsusf_m113_usarmy_M2_90	rhsusf_m113_usarmy_supply	2	M113A3 (Ammo)
+CfgVehicles	rhsusf_m113_usarmy_MK19	rhsusf_m113tank_base		M113A3 (M2)
+CfgVehicles	rhsusf_m113_usarmy_MK19_90	rhsusf_m113_usarmy_MK19	2	M113A3 (Mk19)
+CfgVehicles	rhsusf_m113_usarmy_supply	rhsusf_m113_usarmy	2	M113A3 (M2)
+CfgVehicles	rhsusf_m113_usarmy_unarmed	rhsusf_m113tank_base		M113A3 (M2)
+CfgVehicles	rhsusf_m113tank_base	APC_Tracked_02_base_F		
+CfgVehicles	rhsusf_m998_w_2dr	rhsusf_hmmwe_base		
+CfgVehicles	rhsusf_m998_w_2dr_fulltop	rhsusf_m998_w_2dr_halftop	2	M1097A2 (2D/Half)
+CfgVehicles	rhsusf_m998_w_2dr_halftop	rhsusf_m998_w_2dr	2	M1097A2 (2D/Open)
+CfgVehicles	rhsusf_m998_w_4dr	rhsusf_m998_w_2dr	2	M1097A2 (2D/Open)
+CfgVehicles	rhsusf_m998_w_4dr_fulltop	rhsusf_m998_w_4dr_halftop	2	M1097A2 (4D/Half)
+CfgVehicles	rhsusf_m998_w_4dr_halftop	rhsusf_m998_w_4dr	2	M1097A2 (4D/Open)
+CfgVoice	BaseCZ	Base	0	
+CfgVoice	CZ	BaseCZ	0	
+CfgVoice	RHS_Male01CZ	CZ	2	Czech Voice 01
+CfgVoice	RHS_Male02CZ	CZ	2	Czech Voice 02
+CfgVoice	RHS_Male03CZ	CZ	2	Czech Voice 03
+CfgVoice	RHS_Male04CZ	CZ	2	Czech Voice 04
+CfgVoice	RHS_Male05CZ	CZ	2	Czech Voice 05
+CfgWeapons	RHS_weap_zpl20	gatling_30mm	2	ZPL-20 Plamen
+CfgWeapons	RifleGrenade_Base	GP25_Base		Rifle Grenade
+CfgWeapons	rhs_acc_mtz	rhs_acc_scope_base	1	MTZ Rail
+CfgWeapons	rhs_acc_scope_base	ItemCore	0	PSO-1M2
+CfgWeapons	rhs_weap_Izh18	Rifle_Base_F	2	IZh-18 12 Gauge
+CfgWeapons	rhs_weap_M197	gatling_30mm	1	
+CfgWeapons	rhs_weap_M1garand_Base_F	Rifle_Base_F		
+CfgWeapons	rhs_weap_MP44	rhs_weap_MP44_base	2	MP44
+CfgWeapons	rhs_weap_MP44_base	Rifle_Base_F		
+CfgWeapons	rhs_weap_dsr1	rhs_weap_XM2010_Base_F	1	DSR-1
+CfgWeapons	rhs_weap_fnfal50_61_base	rhs_weap_fnfal_base		
+CfgWeapons	rhs_weap_fnfal50_62_base	rhs_weap_fnfal_base		
+CfgWeapons	rhs_weap_fnfal50_63_base	rhs_weap_fnfal_base		
+CfgWeapons	rhs_weap_fnfal50_64_base	rhs_weap_fnfal_base		
+CfgWeapons	rhs_weap_fnfal_base	Rifle_Base_F		
+CfgWeapons	rhs_weap_fnmag	rhs_weap_fnmag_base	2	FN MAG
+CfgWeapons	rhs_weap_fnmag_base	rhs_weap_m240_base		FN MAG
+CfgWeapons	rhs_weap_gi2	rhs_weap_M197	1	GI-2
+CfgWeapons	rhs_weap_gi2_base	rhs_weap_M197	1	
+CfgWeapons	rhs_weap_kar98k	rhs_weap_kar98k_Base_F	2	Karabiner 98 Kurz
+CfgWeapons	rhs_weap_kar98k_Base_F	Rifle_Base_F		
+CfgWeapons	rhs_weap_l1a1	rhs_weap_l1a1_base	2	L1A1 (Polymer)
+CfgWeapons	rhs_weap_l1a1_base	rhs_weap_fnfal_base		L1A1 (Polymer)
+CfgWeapons	rhs_weap_l1a1_pvs2	rhs_weap_l1a1	2	L1A1 (Polymer)
+CfgWeapons	rhs_weap_l1a1_suit	rhs_weap_l1a1	2	L1A1 (Polymer)
+CfgWeapons	rhs_weap_l1a1_wood	rhs_weap_l1a1_wood_base	2	L1A1 (Wood)
+CfgWeapons	rhs_weap_l1a1_wood_base	rhs_weap_l1a1_base		L1A1 (Wood)
+CfgWeapons	rhs_weap_m1garand_sa43	rhs_weap_M1garand_Base_F	2	M1 Garand
+CfgWeapons	rhs_weap_m21_base	rhs_weap_m70_base	0	M-21
+CfgWeapons	rhs_weap_m21a	rhs_weap_m21_base	2	M21A
+CfgWeapons	rhs_weap_m21a_fold	rhs_weap_m21a	2	M21A (Folded)
+CfgWeapons	rhs_weap_m21a_pr	rhs_weap_m21_base	2	M21A (Picatinny)
+CfgWeapons	rhs_weap_m21s	rhs_weap_m21_base	2	M21S
+CfgWeapons	rhs_weap_m21s_eo	rhs_weap_m21s_pr	2	M21S (Rail)
+CfgWeapons	rhs_weap_m21s_fold	rhs_weap_m21s	2	M21S (Folded)
+CfgWeapons	rhs_weap_m21s_pr	rhs_weap_m21a_pr	2	M21S (Picatinny)
+CfgWeapons	rhs_weap_m240_base	rhs_weap_M249_base		
+CfgWeapons	rhs_weap_m38	rhs_weap_m38_Base_F	2	Mosin Nagant M38
+CfgWeapons	rhs_weap_m38_Base_F	Rifle_Base_F		
+CfgWeapons	rhs_weap_m38_rail	rhs_weap_m38	2	Mosin Nagant M38 (Railed)
+CfgWeapons	rhs_weap_m3a1	rhs_weap_m3a1_base	2	M3A1
+CfgWeapons	rhs_weap_m3a1_base	Rifle_Base_F		
+CfgWeapons	rhs_weap_m3a1_specops	rhs_weap_m3a1_base	2	M3A1 (SD)
+CfgWeapons	rhs_weap_m70_base	Rifle_Base_F		
+CfgWeapons	rhs_weap_m70ab2	rhs_weap_m70_base	2	M-70AB2
+CfgWeapons	rhs_weap_m70ab2_fold	rhs_weap_m70ab2	1	M-70AB2 (Folded)
+CfgWeapons	rhs_weap_m70b1	rhs_weap_m70ab2	2	M-70B1
+CfgWeapons	rhs_weap_m76	rhs_weap_m70_base	2	M-76
+CfgWeapons	rhs_weap_m76_pso	rhs_weap_m76		
+CfgWeapons	rhs_weap_m79	Rifle_Base_F	2	M79
+CfgWeapons	rhs_weap_m92	rhs_weap_m70_base	2	M-92
+CfgWeapons	rhs_weap_m92_fold	rhs_weap_m92	1	M-92 (Folded)
+CfgWeapons	rhs_weap_mg42	rhs_weap_mg42_base	2	MG42
+CfgWeapons	rhs_weap_mg42_aa	rhs_weap_mg42	1	MG42
+CfgWeapons	rhs_weap_mg42_base	Rifle_Base_F	1	
+CfgWeapons	rhs_weap_mosin_sbr	rhs_weap_m38_rail		Mosin SBR
+CfgWeapons	rhs_weap_panzerfaust60	Launcher_Base_F	2	Panzerfaust 60
+CfgWeapons	rhs_weap_panzerfaust60_used	rhs_weap_panzerfaust60	1	Panzerfaust 60 (used)
+CfgWeapons	rhs_weap_rpg75	Launcher_Base_F	2	RPG-75
+CfgWeapons	rhs_weap_rpg75_used	rhs_weap_rpg75	1	RPG-75 (used)
+CfgWeapons	rhs_weap_savz58_base	Rifle_Base_F		
+CfgWeapons	rhs_weap_savz58_rail_base	rhs_weap_savz58_base		
+CfgWeapons	rhs_weap_savz58_ris_base	rhs_weap_savz58_base		
+CfgWeapons	rhs_weap_savz58p	rhs_weap_savz58_base	2	Sa vz. 58P
+CfgWeapons	rhs_weap_savz58p_black	rhs_weap_savz58p	2	Sa vz. 58P (Black)
+CfgWeapons	rhs_weap_savz58p_rail	rhs_weap_savz58_rail_base	2	Sa vz. 58P (Rail)
+CfgWeapons	rhs_weap_savz58p_rail_black	rhs_weap_savz58p_rail	2	Sa vz. 58P (Rail, Black)
+CfgWeapons	rhs_weap_savz58v	rhs_weap_savz58_base	2	Sa vz. 58V
+CfgWeapons	rhs_weap_savz58v_black	rhs_weap_savz58v	2	Sa vz. 58V (Black)
+CfgWeapons	rhs_weap_savz58v_fold	rhs_weap_savz58v	2	Sa vz. 58V (Folded)
+CfgWeapons	rhs_weap_savz58v_fold_black	rhs_weap_savz58v_fold	1	Sa vz. 58V (Folded, Black)
+CfgWeapons	rhs_weap_savz58v_rail	rhs_weap_savz58_rail_base	2	Sa vz. 58V (Rail)
+CfgWeapons	rhs_weap_savz58v_rail_black	rhs_weap_savz58v_rail	2	Sa vz. 58V (Rail, Black)
+CfgWeapons	rhs_weap_savz58v_rail_fold	rhs_weap_savz58v_rail	2	Sa vz. 58V (Rail, Folded)
+CfgWeapons	rhs_weap_savz58v_rail_fold_black	rhs_weap_savz58v_rail_fold	1	Sa vz. 58V (Rail, Folded, Black)
+CfgWeapons	rhs_weap_savz58v_ris	rhs_weap_savz58_ris_base	2	Sa vz. 58V (RIS)
+CfgWeapons	rhs_weap_savz58v_ris_fold	rhs_weap_savz58v_ris	2	Sa vz. 58V (RIS, Folded)
+CfgWeapons	rhs_weap_savz58v_ris_fold_grip1	rhs_weap_savz58v_ris_fold	1	Sa vz. 58V (RIS, Folded)
+CfgWeapons	rhs_weap_savz58v_ris_fold_grip2	rhs_weap_savz58v_ris_fold	1	Sa vz. 58V (RIS, Folded)
+CfgWeapons	rhs_weap_savz58v_ris_fold_grip3	rhs_weap_savz58v_ris_fold	1	Sa vz. 58V (RIS, Folded)
+CfgWeapons	rhs_weap_savz58v_ris_grip1	rhs_weap_savz58v_ris	1	Sa vz. 58V (RIS)
+CfgWeapons	rhs_weap_savz58v_ris_grip2	rhs_weap_savz58v_ris	1	Sa vz. 58V (RIS)
+CfgWeapons	rhs_weap_savz58v_ris_grip3	rhs_weap_savz58v_ris	1	Sa vz. 58V (RIS)
+CfgWeapons	rhs_weap_savz61	SMG_01_F	2	Sa vz. 61
+CfgWeapons	rhs_weap_savz61_folded	rhs_weap_savz61		Sa vz. 61 (Folded)
+CfgWeapons	rhs_weap_stgw57	rhs_weap_stgw57_base	0	Stgw 57
+CfgWeapons	rhs_weap_stgw57_base	Rifle_Base_F		
+CfgWeapons	rhs_weap_tt33	rhs_weap_pya	2	TT-33
+CfgWeapons	rhs_weap_type94_new	rhs_weap_pya	2	Type 94 Nambu
+CfgWeapons	rhs_weap_vhs2_base	Rifle_Base_F		
+CfgWeapons	rhs_weap_vhsd2	rhs_weap_vhs2_base	2	VHS-D2
+CfgWeapons	rhs_weap_vhsd2_bg	rhs_weap_vhs2_base	2	VHS-D2 (VHS-BG)
+CfgWeapons	rhs_weap_vhsd2_bg_ct15x	rhs_weap_vhsd2_ct15x	2	VHS-D2 (VHS-BG/CT-1.5x)
+CfgWeapons	rhs_weap_vhsd2_ct15x	rhs_weap_vhs2_base	2	VHS-D2 (CT-1.5x)
+CfgWeapons	rhs_weap_vhsd2_ct15x_grip1	rhs_weap_vhsd2_ct15x	1	VHS-D2 (CT-1.5x)
+CfgWeapons	rhs_weap_vhsd2_ct15x_grip2	rhs_weap_vhsd2_ct15x	1	VHS-D2 (CT-1.5x)
+CfgWeapons	rhs_weap_vhsd2_ct15x_grip3	rhs_weap_vhsd2_ct15x	1	VHS-D2 (CT-1.5x)
+CfgWeapons	rhs_weap_vhsd2_eo	rhs_weap_vhsd2	2	VHS-D2
+CfgWeapons	rhs_weap_vhsd2_grip1	rhs_weap_vhsd2	1	VHS-D2
+CfgWeapons	rhs_weap_vhsd2_grip2	rhs_weap_vhsd2	1	VHS-D2
+CfgWeapons	rhs_weap_vhsd2_grip3	rhs_weap_vhsd2	1	VHS-D2
+CfgWeapons	rhs_weap_vhsk2	rhs_weap_vhsd2	2	VHS-K2
+CfgWeapons	rhs_weap_vhsk2_grip1	rhs_weap_vhsk2	1	VHS-K2
+CfgWeapons	rhs_weap_vhsk2_grip2	rhs_weap_vhsk2	1	VHS-K2
+CfgWeapons	rhs_weap_vhsk2_grip3	rhs_weap_vhsk2	1	VHS-K2
+CfgWeapons	rhs_weap_zt3_Launcher	MissileLauncher		ZT3 Ingwe
+CfgWeapons	rhs_weap_zt6_Launcher	Missile_AGM_02_Plane_CAS_01_F	2	ZT-6 Mokopa
+CfgWeapons	rhsgref_6b23_khaki	rhs_6b23	2	6B23 Khaki (Utility)
+CfgWeapons	rhsgref_6b23_khaki_medic	rhsgref_6b23_khaki	2	6B23 Khaki (Medic)
+CfgWeapons	rhsgref_6b23_khaki_nco	rhsgref_6b23_khaki	2	6B23 Khaki (NCO)
+CfgWeapons	rhsgref_6b23_khaki_officer	rhsgref_6b23_khaki	2	6B23 Khaki (Officer)
+CfgWeapons	rhsgref_6b23_khaki_rifleman	rhsgref_6b23_khaki	2	6B23 Khaki (Rifleman)
+CfgWeapons	rhsgref_6b23_khaki_sniper	rhsgref_6b23_khaki	2	6B23 Khaki (Sniper)
+CfgWeapons	rhsgref_6b23_ttsko_digi	rhsgref_6b23_khaki	2	6B23 TTsKO Digital (Utility)
+CfgWeapons	rhsgref_6b23_ttsko_digi_medic	rhsgref_6b23_khaki_medic	2	6B23 TTsKO Digital (Medic)
+CfgWeapons	rhsgref_6b23_ttsko_digi_nco	rhsgref_6b23_khaki_nco	2	6B23 TTsKO Digital (NCO)
+CfgWeapons	rhsgref_6b23_ttsko_digi_officer	rhsgref_6b23_khaki_officer	2	6B23 TTsKO Digital (Officer)
+CfgWeapons	rhsgref_6b23_ttsko_digi_rifleman	rhsgref_6b23_khaki_rifleman	2	6B23 TTsKO Digital (Rifleman)
+CfgWeapons	rhsgref_6b23_ttsko_digi_sniper	rhsgref_6b23_khaki_sniper	2	6B23 TTsKO Digital (Sniper)
+CfgWeapons	rhsgref_6b23_ttsko_forest	rhsgref_6b23_khaki	2	6B23 TTsKO Forest (Utility)
+CfgWeapons	rhsgref_6b23_ttsko_forest_rifleman	rhsgref_6b23_khaki_rifleman	2	6B23 TTsKO Forest (Rifleman)
+CfgWeapons	rhsgref_6b23_ttsko_mountain	rhsgref_6b23_khaki	2	6B23 TTsKO Mountain (Utility)
+CfgWeapons	rhsgref_6b23_ttsko_mountain_medic	rhsgref_6b23_khaki_medic	2	6B23 TTsKO Mountain (Medic)
+CfgWeapons	rhsgref_6b23_ttsko_mountain_nco	rhsgref_6b23_khaki_nco	2	6B23 TTsKO Mountain (NCO)
+CfgWeapons	rhsgref_6b23_ttsko_mountain_officer	rhsgref_6b23_khaki_officer	2	6B23 TTsKO Mountain (Officer)
+CfgWeapons	rhsgref_6b23_ttsko_mountain_rifleman	rhsgref_6b23_khaki_rifleman	2	6B23 TTsKO Mountain (Rifleman)
+CfgWeapons	rhsgref_6b23_ttsko_mountain_sniper	rhsgref_6b23_khaki_sniper	2	6B23 TTsKO Mountain (Sniper)
+CfgWeapons	rhsgref_6b27m	H_HelmetB	1	Kaska K93
+CfgWeapons	rhsgref_6b27m_ttsko_digi	rhsgref_6b27m	2	Kaska K93 TTsKO (Digital)
+CfgWeapons	rhsgref_6b27m_ttsko_forest	rhsgref_6b27m	2	Kaska K93 TTsKO (Forest)
+CfgWeapons	rhsgref_6b27m_ttsko_mountain	rhsgref_6b27m	2	Kaska K93 TTsKO (Mountain)
+CfgWeapons	rhsgref_6b27m_ttsko_urban	rhsgref_6b27m	2	Kaska K93 TTsKO (Urban)
+CfgWeapons	rhsgref_Booniehat_alpen	ItemCore	2	Booniehat Alpenflage
+CfgWeapons	rhsgref_K98k_acc_sighthood_add	acc_flashlight	2	K98k Sight Hood
+CfgWeapons	rhsgref_M56	H_HelmetB	2	M56
+CfgWeapons	rhsgref_TacVest_ERDL	rhsgref_6b23_khaki_rifleman	2	Tactical Vest (ERDL)
+CfgWeapons	rhsgref_acc_RX01_NoFilter_camo	rhsusf_acc_compm4	2	RX01 Camo (w/o Filter)
+CfgWeapons	rhsgref_acc_RX01_camo	rhsusf_acc_compm4	2	RX01 Camo Reflex
+CfgWeapons	rhsgref_acc_anpvs2_base	rhs_acc_scope_base	0	AN/PVS-2
+CfgWeapons	rhsgref_acc_falMuzzle_l1a1	rhsgref_silencer_base	2	L1A1 SLR Flash Hider
+CfgWeapons	rhsgref_acc_l1a1_anpvs2	rhsgref_acc_anpvs2_base	2	AN/PVS-2
+CfgWeapons	rhsgref_acc_l1a1_l2a2	rhsgref_acc_l2a2	2	L2A2 SUIT
+CfgWeapons	rhsgref_acc_l1a1_l2a2_3d	rhsgref_acc_l2a2_3d	1	L2A2 SUIT
+CfgWeapons	rhsgref_acc_l2a2	rhs_acc_scope_base	1	L2A2 SUIT
+CfgWeapons	rhsgref_acc_l2a2_3d	rhsgref_acc_l2a2	1	L2A2 SUIT
+CfgWeapons	rhsgref_acc_zendl	rhsgref_silencer_base	2	Zendl compensator
+CfgWeapons	rhsgref_alice_webbing	rhs_6b23	2	ALICE Webbing
+CfgWeapons	rhsgref_bcap_specter	H_Cap_red	2	Baseball Cap (Spectre-SKWO)
+CfgWeapons	rhsgref_chestrig	rhs_6b23	2	Chest Rig (Light)
+CfgWeapons	rhsgref_chicom	rhsgref_chestrig	2	Chicom Chest Rig
+CfgWeapons	rhsgref_chicom_m88	rhsgref_chicom	1	Chicom Chest Rig (M88)
+CfgWeapons	rhsgref_fieldcap	H_HelmetB	1	Field Cap
+CfgWeapons	rhsgref_fieldcap_ttsko_digi	rhsgref_fieldcap	2	Fieldcap TTsKO Digital
+CfgWeapons	rhsgref_fieldcap_ttsko_forest	rhsgref_fieldcap	2	Fieldcap TTsKO Forest
+CfgWeapons	rhsgref_fieldcap_ttsko_mountain	rhsgref_fieldcap	2	Fieldcap TTsKO Mountain
+CfgWeapons	rhsgref_fieldcap_ttsko_urban	rhsgref_fieldcap	2	Fieldcap TTsKO Urban
+CfgWeapons	rhsgref_hat_M1951	H_HelmetB	2	Patrol Cap (OG-107)
+CfgWeapons	rhsgref_hat_m1941cap	rhsgref_hat_M1951	2	M1941 Wool Cap
+CfgWeapons	rhsgref_hat_m43cap_heer	rhsgref_hat_m1941cap	2	M43 Cap
+CfgWeapons	rhsgref_hat_m43cap_heer1_tilted	rhsgref_hat_m43cap_heer	2	M43 Cap (Tilted)
+CfgWeapons	rhsgref_helmet_M1_bare	H_HelmetB	2	M1 (OG-107)
+CfgWeapons	rhsgref_helmet_M1_bare_alt01	rhsgref_helmet_M1_bare	2	M1 (OG-107/Alt.)
+CfgWeapons	rhsgref_helmet_M1_des	rhsgref_helmet_M1_mit	2	M1 (Desert)
+CfgWeapons	rhsgref_helmet_M1_erdl	rhsgref_helmet_M1_mit	2	M1 (ERDL)
+CfgWeapons	rhsgref_helmet_M1_liner	H_HelmetB	2	M1 (Liner)
+CfgWeapons	rhsgref_helmet_M1_mit	H_HelmetB	2	M1 (Mitchell)
+CfgWeapons	rhsgref_helmet_M1_painted	rhsgref_helmet_M1_bare	2	M1 (Painted)
+CfgWeapons	rhsgref_helmet_M1_painted_alt01	rhsgref_helmet_M1_bare	2	M1 (Painted/Alt.)
+CfgWeapons	rhsgref_helmet_m1940	rhsgref_helmet_M1_bare	2	M40
+CfgWeapons	rhsgref_helmet_m1940_alt1	rhsgref_helmet_m1940	2	M40 (Strap Up)
+CfgWeapons	rhsgref_helmet_m1940_camo01	rhsgref_helmet_m1940	2	M40 (Painted)
+CfgWeapons	rhsgref_helmet_m1940_camo01_alt1	rhsgref_helmet_m1940_camo01	2	M40 (Strap Up/Painted)
+CfgWeapons	rhsgref_helmet_m1940_h	rhsgref_helmet_m1940	0	M40 (Heer Decal)
+CfgWeapons	rhsgref_helmet_m1940_winter	rhsgref_helmet_m1940	2	M40 (Winter)
+CfgWeapons	rhsgref_helmet_m1940_winter_alt1	rhsgref_helmet_m1940_winter	2	M40 (Strap Up/Winter)
+CfgWeapons	rhsgref_helmet_m1942	rhsgref_helmet_m1940	2	M42
+CfgWeapons	rhsgref_helmet_m1942_alt1	rhsgref_helmet_m1942	2	M42 (Strap Up)
+CfgWeapons	rhsgref_helmet_m1942_camo01	rhsgref_helmet_m1942	2	M42 (Painted)
+CfgWeapons	rhsgref_helmet_m1942_camo01_alt1	rhsgref_helmet_m1942_camo01	2	M42 (Strap Up/Painted)
+CfgWeapons	rhsgref_helmet_m1942_h	rhsgref_helmet_m1942	0	M42 (Heer Decal)
+CfgWeapons	rhsgref_helmet_m1942_heergreycover	rhsgref_helmet_m1942_heermarshcover	2	M42 Covered (Mouse Grey)
+CfgWeapons	rhsgref_helmet_m1942_heermarshcover	rhsgref_helmet_m1942	2	M42 Covered (Sumpf 44)
+CfgWeapons	rhsgref_helmet_m1942_heersplintercover	rhsgref_helmet_m1942_heermarshcover	2	M42 Covered (Splitter 31)
+CfgWeapons	rhsgref_helmet_m1942_heerwintercover	rhsgref_helmet_m1942_heermarshcover	2	M42 Covered (Winter)
+CfgWeapons	rhsgref_helmet_m1942_winter	rhsgref_helmet_m1942	2	M42 (Winter)
+CfgWeapons	rhsgref_helmet_m1942_winter_alt1	rhsgref_helmet_m1942_winter	2	M42 (Strap Up/Winter)
+CfgWeapons	rhsgref_helmet_pasgt_3color_desert	rhsgref_helmet_pasgt_erdl	2	PASGT (3-Color Desert)
+CfgWeapons	rhsgref_helmet_pasgt_3color_desert_rhino	rhsgref_helmet_pasgt_erdl_rhino	2	PASGT (3-Color Desert, Rhino)
+CfgWeapons	rhsgref_helmet_pasgt_altis_lizard	rhsgref_helmet_pasgt_erdl	2	PASGT (Altis Lizard)
+CfgWeapons	rhsgref_helmet_pasgt_erdl	H_HelmetB	2	PASGT (ERDL)
+CfgWeapons	rhsgref_helmet_pasgt_erdl_rhino	H_HelmetB	2	PASGT (ERDL, Rhino)
+CfgWeapons	rhsgref_helmet_pasgt_flecktarn	rhsgref_helmet_pasgt_erdl_rhino	2	PASGT (Flecktarn)
+CfgWeapons	rhsgref_helmet_pasgt_olive	rhsgref_helmet_pasgt_erdl	2	PASGT (Olive)
+CfgWeapons	rhsgref_helmet_pasgt_press	rhsgref_helmet_pasgt_erdl	2	PASGT (Press)
+CfgWeapons	rhsgref_helmet_pasgt_un	rhsgref_helmet_pasgt_erdl	2	PASGT (UN)
+CfgWeapons	rhsgref_helmet_pasgt_woodland	rhsgref_helmet_pasgt_erdl	2	PASGT (Woodland)
+CfgWeapons	rhsgref_helmet_pasgt_woodland_rhino	rhsgref_helmet_pasgt_erdl_rhino	2	PASGT (Woodland, Rhino)
+CfgWeapons	rhsgref_mg42_acc_AAsight	ItemCore	2	MG42 AA Sight
+CfgWeapons	rhsgref_muzzleFlash_L1A1	ItemCore	1	
+CfgWeapons	rhsgref_otv_digi	rhsgref_otv_khaki	2	OTV (Digital)
+CfgWeapons	rhsgref_otv_khaki	rhsgref_6b23_khaki_rifleman	2	OTV (Khaki)
+CfgWeapons	rhsgref_patrolcap_specter	rhs_fieldcap_digi2	2	Field Cap (Spectre-SKWO)
+CfgWeapons	rhsgref_sdn6_suppressor	rhsgref_silencer_base	2	AAC 762-SDN-6 (cover)
+CfgWeapons	rhsgref_silencer_base	muzzle_snds_H	0	
+CfgWeapons	rhsgref_ssh68	H_HelmetB	1	SSh-68 TTsKO
+CfgWeapons	rhsgref_ssh68_emr	rhsgref_ssh68	2	SSh-68 EMR-Summer
+CfgWeapons	rhsgref_ssh68_ttsko_dark	rhsgref_ssh68	2	SSh-68 TTsKO (Urban)
+CfgWeapons	rhsgref_ssh68_ttsko_digi	rhsgref_ssh68	2	SSh-68 TTsKO (Digital)
+CfgWeapons	rhsgref_ssh68_ttsko_fall	rhsgref_ssh68	1	SSh-68 TTsKO (Fall)
+CfgWeapons	rhsgref_ssh68_ttsko_forest	rhsgref_ssh68	2	SSh-68 TTsKO (Forest)
+CfgWeapons	rhsgref_ssh68_ttsko_mountain	rhsgref_ssh68	2	SSh-68 TTsKO (Mountain)
+CfgWeapons	rhsgref_ssh68_ttsko_summer	rhsgref_ssh68	1	SSh-68 TTsKO (Summer)
+CfgWeapons	rhsgref_ssh68_un	rhsgref_ssh68	2	SSh-68 UN
+CfgWeapons	rhsgref_ssh68_vsr	rhsgref_ssh68	2	SSh-68 VSR
+CfgWeapons	rhsgref_un_beret	ItemCore	2	Beret (UN)
+CfgWeapons	rhsgref_uniform_3color_desert	Uniform_Base	2	M93 (3-Color Desert)
+CfgWeapons	rhsgref_uniform_ERDL	Uniform_Base	2	M93 (ERDL)
+CfgWeapons	rhsgref_uniform_TLA_1	U_IG_leader	2	Guerilla Uniform (Tanoa Lizard)
+CfgWeapons	rhsgref_uniform_TLA_2	U_IG_leader	2	Guerilla Uniform (Tanoa Lizard/Olive)
+CfgWeapons	rhsgref_uniform_alpenflage	Uniform_Base	2	M93 (Alpenflage)
+CfgWeapons	rhsgref_uniform_altis_lizard	Uniform_Base	2	M93 (Altis Lizard)
+CfgWeapons	rhsgref_uniform_altis_lizard_olive	Uniform_Base	2	M93 (Altis Lizard/Olive)
+CfgWeapons	rhsgref_uniform_dpm	Uniform_Base	2	M93 (DPM)
+CfgWeapons	rhsgref_uniform_dpm_olive	Uniform_Base	2	M93 (DPM/Olive)
+CfgWeapons	rhsgref_uniform_flecktarn	Uniform_Base	2	M93 (Flecktarn Jacket)
+CfgWeapons	rhsgref_uniform_flecktarn_full	Uniform_Base	2	M93 (Flecktarn)
+CfgWeapons	rhsgref_uniform_gorka_1_f	Uniform_Base	2	Gorka 1 (Flecktarn)
+CfgWeapons	rhsgref_uniform_og107	Uniform_Base	2	M93 (OG-107)
+CfgWeapons	rhsgref_uniform_og107_erdl	Uniform_Base	2	M93 (OG-107/ERDL)
+CfgWeapons	rhsgref_uniform_olive	Uniform_Base	2	M93 (Olive)
+CfgWeapons	rhsgref_uniform_para_ttsko_mountain	Uniform_Base	2	M10 TTsKO (Mountain)
+CfgWeapons	rhsgref_uniform_para_ttsko_oxblood	Uniform_Base	2	M10 TTsKO (Oxblood)
+CfgWeapons	rhsgref_uniform_para_ttsko_urban	Uniform_Base	2	M10 TTsKO (Urban)
+CfgWeapons	rhsgref_uniform_reed	Uniform_Base	2	M93 (Urban Reed)
+CfgWeapons	rhsgref_uniform_specter	Uniform_Base	2	Spectre-SKWO
+CfgWeapons	rhsgref_uniform_tigerstripe	Uniform_Base	2	M93 (Tiger Stripe)
+CfgWeapons	rhsgref_uniform_ttsko_forest	Uniform_Base	2	M88 TTsKO (Forest)
+CfgWeapons	rhsgref_uniform_ttsko_mountain	Uniform_Base	2	M88 TTsKO (Mountain)
+CfgWeapons	rhsgref_uniform_ttsko_urban	Uniform_Base	2	M88 TTsKO (Urban)
+CfgWeapons	rhsgref_uniform_vsr	Uniform_Base	2	M88 (VSR)
+CfgWeapons	rhsgref_uniform_woodland	Uniform_Base	2	M93 (Woodland)
+CfgWeapons	rhsgref_uniform_woodland_olive	Uniform_Base	2	M93 (Woodland/Olive)
+CfgWeapons	rhsgref_weap_ak103_pso1m2	rhs_weap_ak103	2	AK-103
+CfgWeapons	rhsgref_weap_ak103_pso1m21	rhs_weap_ak103	2	AK-103
+CfgWeapons	rhsgref_weap_akm_zenitco	rhs_weap_akm_zenitco01_b33_grip1	1	AKM (Zenitco/B-33)
+CfgWeapons	rhsgref_weap_akm_zenitco_sd	rhs_weap_akm_zenitco01_b33_grip1	1	AKM (Zenitco/B-33)
+CfgWeapons	rhsgref_weap_savz58v_black_rxo1	rhs_weap_savz58v_rail_black	2	Sa vz. 58V (Rail, Black)
+CfgWeapons	rhsgref_weap_savz58v_saboteur	rhs_weap_savz58v_ris_grip3	1	Sa vz. 58V (RIS)
+CfgWeapons	rhsgref_weap_svds	rhs_weap_svds		SVDS

@@ -1,0 +1,89 @@
+root	name	parent	scope	displayName
+CfgMagazines	CDF_Ext_100Rnd_GsH30_1	magazine_Fighter02_Gun30mm_AA_x180	2	100Rnd 30mm Gsh-30-1
+CfgMagazines	CDF_Ext_10Rnd_120mm_M908	CUP_1Rnd_TE1_Red_Tracer_120mm_M908_M256_Cannon_M		M908 HE-OR-T
+CfgMagazines	CDF_Ext_10Rnd_125mm_3BK29	CUP_1Rnd_TE1_Green_Tracer_125mm_3BK29_M		3BK29 HEAT-FS-T
+CfgMagazines	CDF_Ext_10Rnd_125mm_3BK31	CUP_1Rnd_TE1_Green_Tracer_125mm_3BK31_M		3BK31 HEAT-FS-T
+CfgMagazines	CDF_Ext_10Rnd_125mm_3OF82	CUP_1Rnd_TE1_Green_Tracer_125mm_3OF82_M		3OF82 HE-FRAG-FS-T
+CfgMagazines	CDF_Ext_12Rnd_105mm_APFSDS_Red	40Rnd_105mm_APFSDS_T_Red		12Rnd 100mm APFSDS
+CfgMagazines	CDF_Ext_12Rnd_105mm_HEAT_Red	20Rnd_105mm_HEAT_MP_T_Red		12Rnd 100mm HEAT-MP
+CfgMagazines	CDF_Ext_12Rnd_120mm_M829A2	CDF_Ext_20Rnd_120mm_M829A2	2	M829A2 APFSDS-T
+CfgMagazines	CDF_Ext_12Rnd_120mm_M830A1	CUP_1Rnd_TE1_Red_Tracer_120mm_M830A1_M256_Cannon_M		M830A1 HEAT-MP-T
+CfgMagazines	CDF_Ext_16Rnd_105mm_HE_Red	CUP_40Rnd_100mm_HE_2A70	2	16Rnd 100mm HE
+CfgMagazines	CDF_Ext_16Rnd_125mm_3BM42M	CDF_Ext_25Rnd_125mm_3BM42M		3BM42M APFSDS-T
+CfgMagazines	CDF_Ext_20Rnd_120mm_M829A1	CDF_Ext_22Rnd_120mm_M829A1	2	M829A1 APFSDS-T
+CfgMagazines	CDF_Ext_20Rnd_120mm_M829A2	CUP_1Rnd_TE1_Red_Tracer_120mm_M829A2_M256_Cannon_M	2	M829A2 APFSDS-T
+CfgMagazines	CDF_Ext_22Rnd_120mm_M829A1	CUP_1Rnd_TE1_Red_Tracer_120mm_M829A1_M256_Cannon_M	2	M829A1 APFSDS-T
+CfgMagazines	CDF_Ext_25Rnd_125mm_3BM42M	CUP_1Rnd_TE1_Green_Tracer_125mm_3BM42M_M		3BM42M APFSDS-T
+CfgMagazines	CDF_Ext_25Rnd_125mm_3BM69	CUP_1Rnd_TE1_Green_Tracer_125mm_3BM69_M		3BM69 APFSDS-T
+CfgMagazines	CDF_Ext_300Rnd_30mm_AGS17	CUP_400Rnd_30mm_AGS17_M	2	HE Rounds
+CfgMagazines	CDF_Ext_3Rnd_9M119_ATGM	CUP_1Rnd_125mm_9M119_M	2	9M119 Refleks ATGM
+CfgMagazines	CDF_Ext_450Rnd_127x07_Mag	CUP_50Rnd_TE3_LRT5_127x107_DSHKM_M	2	450Rnd 127x07mm
+CfgMagazines	CDF_Ext_4Rnd_9M113M_ATGM	CUP_5Rnd_AT5_BRDM2_M	2	9M133M
+CfgMagazines	CDF_Ext_511Rnd_M61A1	magazine_Fighter01_Gun20mm_AA_x450	2	511Rnd 20mm M61A1
+CfgMagazines	CDF_Ext_5Rnd_120mm_M829A2	CDF_Ext_20Rnd_120mm_M829A2	2	M829A2 APFSDS-T
+CfgVehicles	CDF_Ext_BMP2AM	CDF_Ext_BMP2M3	2	BMP-2AM
+CfgVehicles	CDF_Ext_BMP2AM_CHDKZ	CDF_Ext_BMP2AM_RU	2	BMP-2AM
+CfgVehicles	CDF_Ext_BMP2AM_ERA	CDF_Ext_BMP2AM	1	BMP-2AM (ERA)
+CfgVehicles	CDF_Ext_BMP2AM_ERA_CHDKZ	CDF_Ext_BMP2AM_ERA_RU	2	BMP-2AM (ERA)
+CfgVehicles	CDF_Ext_BMP2AM_ERA_RU	CDF_Ext_BMP2AM_ERA	2	BMP-2AM (ERA)
+CfgVehicles	CDF_Ext_BMP2AM_NAPA	CDF_Ext_BMP2AM_RU	2	BMP-2AM
+CfgVehicles	CDF_Ext_BMP2AM_RU	CDF_Ext_BMP2AM	2	BMP-2AM
+CfgVehicles	CDF_Ext_BMP2M3	CDF_Ext_BMP2_BASE	2	BMP-2-M3
+CfgVehicles	CDF_Ext_BMP2M3_NAPA	CDF_Ext_BMP2M3	2	BMP-2-M3
+CfgVehicles	CDF_Ext_BMP2M_CHDKZ	CDF_Ext_BMP2M_RU	2	BMP-2M
+CfgVehicles	CDF_Ext_BMP2M_NAPA	CDF_Ext_BMP2M_RU	2	BMP-2M
+CfgVehicles	CDF_Ext_BMP2M_RU	CDF_Ext_BMP2AM	2	BMP-2M
+CfgVehicles	CDF_Ext_BMP2M_SLA	CDF_Ext_BMP2M_RU	2	BMP-2M
+CfgVehicles	CDF_Ext_BMP2M_TK	CDF_Ext_BMP2M_RU	2	BMP-2M
+CfgVehicles	CDF_Ext_BMP2_BASE	Tank_F	1	BMP-2 (BASE)
+CfgVehicles	CDF_Ext_BTR8072	CDF_Ext_BTR80M3	2	BTR-80/72
+CfgVehicles	CDF_Ext_BTR80M3	CDF_Ext_BTR80_BASE	2	BTR-80-M3
+CfgVehicles	CDF_Ext_BTR80M3_NAPA	CDF_Ext_BTR80M3	2	BTR-80-M3
+CfgVehicles	CDF_Ext_BTR80_BASE	APC_Wheeled_01_base_F	1	BTR80 (BASE)
+CfgVehicles	CDF_Ext_F16A	CDF_Ext_F16_BASE	2	F16A
+CfgVehicles	CDF_Ext_F16A_US	CDF_Ext_F16A	2	F16A
+CfgVehicles	CDF_Ext_F16_BASE	Plane_Fighter_03_dynamicLoadout_base_F		F16A
+CfgVehicles	CDF_Ext_Mig29_BASE	Plane_Fighter_03_dynamicLoadout_base_F		MiG-29M
+CfgVehicles	CDF_Ext_Mig29_CDF	CDF_Ext_Mig29_BASE	2	Mig-29M
+CfgVehicles	CDF_Ext_Mig29_RU	CDF_Ext_Mig29_CDF	2	Mig-29SMT
+CfgVehicles	CDF_Ext_Mig29_SLA	CDF_Ext_Mig29_RU	2	Mig-29M
+CfgVehicles	CDF_Ext_Mig29_TKA	CDF_Ext_Mig29_RU	2	Mig-29M
+CfgVehicles	CDF_Ext_Mig29_UA	CDF_Ext_Mig29_CDF	2	Mig-29MU1
+CfgVehicles	CDF_Ext_T72AV	CDF_Ext_T72_BASE	2	T-72AV
+CfgVehicles	CDF_Ext_T72AV_CHDKZ	CDF_Ext_T72AV_RU	2	T-72AV
+CfgVehicles	CDF_Ext_T72AV_NAPA	CDF_Ext_T72AV_CHDKZ	2	T-72AV
+CfgVehicles	CDF_Ext_T72AV_RU	CDF_Ext_T72AV	2	T-72AV
+CfgVehicles	CDF_Ext_T72AV_SLA	CDF_Ext_T72AV_CHDKZ	2	T-72AV
+CfgVehicles	CDF_Ext_T72AV_TK	CDF_Ext_T72AV_CHDKZ	2	T-72AV
+CfgVehicles	CDF_Ext_T72B3	CDF_Ext_T72BA	1	T-72B3
+CfgVehicles	CDF_Ext_T72B3_RU	CDF_Ext_T72B3	2	T-72B3
+CfgVehicles	CDF_Ext_T72B3_SLA	CDF_Ext_T72B3_RU	2	T-72B3
+CfgVehicles	CDF_Ext_T72BA	CDF_Ext_T72BV	2	T-72BA
+CfgVehicles	CDF_Ext_T72BA_CHDKZ	CDF_Ext_T72BA_RU	2	T-72BA
+CfgVehicles	CDF_Ext_T72BA_NAPA	CDF_Ext_T72BA_CHDKZ	2	T-72BA
+CfgVehicles	CDF_Ext_T72BA_RU	CDF_Ext_T72BA	2	T-72BA
+CfgVehicles	CDF_Ext_T72BA_SLA	CDF_Ext_T72BA_CHDKZ	2	T-72BA
+CfgVehicles	CDF_Ext_T72BV	CDF_Ext_T72AV	2	T-72BV
+CfgVehicles	CDF_Ext_T72BV_CHDKZ	CDF_Ext_T72BV_RU	2	T-72BV
+CfgVehicles	CDF_Ext_T72BV_NAPA	CDF_Ext_T72BV_CHDKZ	2	T-72BV
+CfgVehicles	CDF_Ext_T72BV_RU	CDF_Ext_T72BV	2	T-72BV
+CfgVehicles	CDF_Ext_T72BV_SLA	CDF_Ext_T72BV_CHDKZ	2	T-72BV
+CfgVehicles	CDF_Ext_T72BV_TK	CDF_Ext_T72BV_CHDKZ	2	T-72BV
+CfgVehicles	CDF_Ext_T72_120N	CDF_Ext_T72AV	2	T-72/120N
+CfgVehicles	CDF_Ext_T72_BASE	Tank_F	1	T72 (BASE)
+CfgVehicles	CDF_Ext_T72_Turret	Items_base_F	1	T72 Turret
+CfgWeapons	CDF_Ext_9M133M	CUP_Vmlauncher_AT5_veh		9M133M
+CfgWeapons	CDF_Ext_AGS17_30mm	CUP_Vgmg_AGS17_veh	1	AGS-17
+CfgWeapons	CDF_Ext_Cannon2A42_30mm	CUP_Vacannon_2A42_BMP2		
+CfgWeapons	CDF_Ext_Cannon2A42_main_30mm	CUP_Vacannon_2A42_BMP2		
+CfgWeapons	CDF_Ext_Cannon2A70	CUP_Vacannon_2A70_veh		2A70 100mm
+CfgWeapons	CDF_Ext_Cannon_2A46	CUP_Vcannon_2A46_Txx		2A46 Cannon 125mm
+CfgWeapons	CDF_Ext_Cannon_2A72_30mm	CUP_Vacannon_2A72_BPPU		
+CfgWeapons	CDF_Ext_Cannon_M256_CDF	CUP_Vcannon_M256_M1Abrams		A44/50 Cannon 120mm
+CfgWeapons	CDF_Ext_Coax_BMP2	CUP_Vhmg_PKT_veh_noeject		
+CfgWeapons	CDF_Ext_Fighter_Gun_20mm	weapon_Fighter_Gun20mm_AA		M61A1 Vulcan
+CfgWeapons	CDF_Ext_Fighter_Gun_30mm	weapon_Fighter_Gun_30mm	2	GSh-30-1
+CfgWeapons	CDF_Ext_M2_CMDR	CUP_Vhmg_M2_M1Abrams_Commander2		
+CfgWeapons	CDF_Ext_MGNato_Coax	CUP_Vlmg_M240_M1Abrams_Coax		
+CfgWeapons	CDF_Ext_MG_Coax	CUP_Vhmg_PKT_veh_Noeject_FCS		
+CfgWeapons	CDF_Ext_NSVT_CMDR	CUP_Vhmg_DSHKM_veh		

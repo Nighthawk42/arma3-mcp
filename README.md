@@ -13,11 +13,12 @@ request; the only traffic is a scheduled, deliberately slow ingest.
 | --- | --- | --- |
 | BI Community Wiki | commands, functions, event handlers, per-game availability | MediaWiki API, ingested offline |
 | Your Arma install | config classnames from the base game and every mod you have | PBOs read directly off disk |
+| Bundled list | classnames and display names for Arma 3, S.O.G. Prairie Fire, CUP, RHS and CBA | `data/classnames/`, used until you scan |
 
-Classnames are **generated on your machine, not shipped**: the mods they come
-from carry licences that do not permit redistributing derived data (RHS is
-CC BY-NC-ND). `npm run scan` builds them from your own installation, which is
-what those licences do allow. See [data/NOTICE.md](data/NOTICE.md).
+The bundled list has each class's name, parent, scope and display name. Other
+mods and config details come from scanning your own installation with
+`npm run scan`; that full scan is **not shipped**, because some mods' licences
+(RHS is CC BY-NC-ND) do not permit redistributing derived data. See [data/NOTICE.md](data/NOTICE.md).
 
 ### Games
 
@@ -113,8 +114,8 @@ Creator DLC such as S.O.G. Prairie Fire ships in encrypted `.ebo` archives that
 dedicated server on localhost for a few seconds and has it list the classes it
 loaded; run `npm run index` afterwards. This stays local too.
 
-The scripting tools work without `scan`; the class tools report that no index is
-present until you run it.
+Without `scan`, the class tools use the bundled list. After a scan and dump,
+`npm run classnames` refreshes that list.
 
 ### Registering with an MCP client
 
@@ -206,6 +207,7 @@ full corpus into roughly 10 requests.
 
 ```
 data/corpus.json               wiki entries — tracked, diffable
+data/classnames/*.tsv          shared classname list — tracked, one file per mod
 data/classes.json              local scan — untracked (licensing; see NOTICE.md)
 data/classes-curated.json.gz   curated local scan — untracked, same reason
 data/index.sqlite              built artifact — untracked, `npm run index`
@@ -214,9 +216,9 @@ data/.ingest/                  resume checkpoints — untracked
 ```
 
 The index is rebuilt locally rather than committed, which keeps git history
-clean. `build-index` prefers `classes.json` when present and otherwise falls
-back to the curated file; they are never merged, since that would double-count
-mods appearing in both.
+clean. `build-index` prefers `classes.json`, then the curated scan, then the
+tracked `classnames/`. They are never merged, since that would double-count
+mods appearing in more than one.
 
 ## Config parsing
 
@@ -245,7 +247,8 @@ Licensed by component, because the data cannot be relicensed by us.
 | --- | --- |
 | `src/`, `scripts/`, `tests/` | MIT |
 | `data/corpus.json` | Bohemia Interactive wiki terms — **non-commercial**, attributed |
-| classnames | not distributed; generated from your own install |
+| `data/classnames/` | not MIT; names belong to Bohemia Interactive and the mod teams |
+| full class scan | not distributed; generated from your own install |
 
 The wiki's [general disclaimer](https://community.bistudio.com/wiki/Meta:General_disclaimer)
 explicitly permits integrating its content into derived works, but requires that
@@ -257,5 +260,5 @@ sources you are licensed to use. Full detail, including the per-mod licence
 table, is in [data/NOTICE.md](data/NOTICE.md).
 
 Wiki content belongs to Bohemia Interactive and the wiki's contributors, and
-every tool response links back to its source page. Classnames are read from your
-own installed game and mods and never leave the machine.
+every tool response links back to its source page. The full class
+scan is read from your own installed game and mods and never leaves the machine.

@@ -1,0 +1,9 @@
+root	name	parent	scope	displayName
+CfgVehicles	D2_RCM03_Civilian1	SoldierEB	1	Chose Ibanez
+CfgVehicles	D2_RCM03_Civilian2	D2_RCM03_Civilian1	1	Armando Guglos
+CfgVehicles	Land_R_Minaret	House	2	Minaret
+CfgVehicles	Land_R_Minaret_Ruins	Ruins	2	Minaret (Ruins)
+CfgVehicles	Land_SleepingBag	Land_Toilet	2	Sleeping Bag
+CfgVehicles	RahmadiMap	Thing	2	Rahmadi Map
+CfgVehicles	civil_nprem2	Civilian	1	BOSS
+CfgVehicles	civil_nprem2_NoGeom	civil_nprem2	1	BOSS TRANSPARENT

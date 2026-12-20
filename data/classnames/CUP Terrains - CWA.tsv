@@ -1,0 +1,413 @@
+root	name	parent	scope	displayName
+CfgVehicleClasses	Cwr2GroupObjects			CWR² Objects
+CfgVehicleClasses	cwa_signs			CWA Signs
+CfgVehicleClasses	cwr2GroupBuildings_Nogova_MGB			Buildings (Nogova)
+CfgVehicles	ED102_BusSign	Land_cwa_aut_z_st	1	Bus Stop Sign
+CfgVehicles	Land_Buoy	house	1	Buoy
+CfgVehicles	Land_CWA_Molo_beton	House	1	
+CfgVehicles	Land_MBG_Hlidac_budka	Land_MBG_Panelak3	1	
+CfgVehicles	Land_MBG_Panelak	House	1	
+CfgVehicles	Land_MBG_Panelak2	Land_MBG_Panelak	1	
+CfgVehicles	Land_MBG_Panelak3	Land_MBG_Panelak	1	
+CfgVehicles	Land_MBG_Tovarna1_ruin	ruins	1	Ruins
+CfgVehicles	Land_MBG_aut_z_st	House	2	Bus Stop
+CfgVehicles	Land_MBG_aut_zast	House	2	Bus Stop Shed
+CfgVehicles	Land_MBG_domek_radnice	Land_MBG_dum_patrovy01	1	
+CfgVehicles	Land_MBG_domek_radnice_ruin	ruins	1	Ruins
+CfgVehicles	Land_MBG_dum_patr_nizky_prujezd	Land_MBG_dum_patrovy01prujezd	1	
+CfgVehicles	Land_MBG_dum_patrovy01	House	1	
+CfgVehicles	Land_MBG_dum_patrovy01b	Land_MBG_dum_patrovy01	1	
+CfgVehicles	Land_MBG_dum_patrovy01c	Land_MBG_dum_patrovy01	1	
+CfgVehicles	Land_MBG_dum_patrovy01d	Land_MBG_dum_patrovy01	1	
+CfgVehicles	Land_MBG_dum_patrovy01prujezd	Land_MBG_dum_patrovy01	1	
+CfgVehicles	Land_MBG_dum_podloubi	Land_MBG_dum_patrovy01	1	
+CfgVehicles	Land_MBG_dum_podloubi02	Land_MBG_dum_podloubi	1	
+CfgVehicles	Land_MBG_dum_podloubi03	Land_MBG_dum_podloubi	1	
+CfgVehicles	Land_MBG_dum_podloubi03MagicLand	Land_MBG_dum_podloubi	1	
+CfgVehicles	Land_MBG_dum_podloubi03klaster	Land_MBG_dum_patrovy01	1	
+CfgVehicles	Land_MBG_tovarna1	Land_MBG_dum_patrovy01	1	
+CfgVehicles	Land_cwa_AFNewplot2	_cwr2Fence		Fence
+CfgVehicles	Land_cwa_Ammostore2	House	1	Ammo bunker
+CfgVehicles	Land_cwa_Benzina	_fuelstation	1	Petrol Station Red
+CfgVehicles	Land_cwa_Chata6	_cwr2House		House
+CfgVehicles	Land_cwa_Chata6_ruins	Ruins	1	Rubble
+CfgVehicles	Land_cwa_DD_pletivo	_cwr2Fence		Fence
+CfgVehicles	Land_cwa_DD_pletivo_dira	_cwr2Fence		Fence
+CfgVehicles	Land_cwa_DD_pletivo_sl	_cwr2Fence		Fence
+CfgVehicles	Land_cwa_Domek_sedy	Land_cwa_domek_zluty		House
+CfgVehicles	Land_cwa_Domek_sedy_ruins	Ruins	1	Rubble
+CfgVehicles	Land_cwa_Hangar	Land_SS_hangar	1	Hangar w Office Animated
+CfgVehicles	Land_cwa_Kasna	NonStrategic	1	
+CfgVehicles	Land_cwa_Kasna_New	Land_cwa_Kasna	1	
+CfgVehicles	Land_cwa_Kostel2	Land_kostel3	2	Church
+CfgVehicles	Land_cwa_Mesto_dum	_cwr2House		House
+CfgVehicles	Land_cwa_Mesto_dum_ruins	Ruins	1	Rubble
+CfgVehicles	Land_cwa_Nahrobek1	_cwr2Headstone		Headstone
+CfgVehicles	Land_cwa_Nahrobek2	_cwr2Headstone		Headstone
+CfgVehicles	Land_cwa_Nahrobek3	_cwr2Headstone		Headstone
+CfgVehicles	Land_cwa_Nahrobek4	_cwr2Headstone		Headstone
+CfgVehicles	Land_cwa_Nahrobek5	_cwr2Headstone		Headstone
+CfgVehicles	Land_cwa_OrlHot	_cwr2House		House
+CfgVehicles	Land_cwa_OrlHot_ruins	Ruins	1	Rubble
+CfgVehicles	Land_cwa_PleChbud	_cwr2House		Latrine, Metal
+CfgVehicles	Land_cwa_PleChbud_ruins	Ruins	1	Rubble
+CfgVehicles	Land_cwa_Pneu	Land_Pneu	2	Tyre (Tire)
+CfgVehicles	Land_cwa_Statek_plot	_cwr2Fence		Fence
+CfgVehicles	Land_cwa_Tovarna1	_cwr2House		Industrial Building
+CfgVehicles	Land_cwa_Tovarna1_ruins	Ruins	1	Rubble
+CfgVehicles	Land_cwa_ZalChata	_cwr2House		House
+CfgVehicles	Land_cwa_ZalChata_ruins	Ruins	1	Rubble
+CfgVehicles	Land_cwa_Zidka03	_cwr2Wall		Wall
+CfgVehicles	Land_cwa_aut_z_st	House_f	1	Bus Stop Sign
+CfgVehicles	Land_cwa_aut_zast	_cwr2House		Bus Shelter
+CfgVehicles	Land_cwa_aut_zast_ruins	Ruins	1	Rubble
+CfgVehicles	Land_cwa_benzina_ruins	Ruins	1	Rubble
+CfgVehicles	Land_cwa_bordel_zidka	_cwr2Fence		Fence
+CfgVehicles	Land_cwa_bouda1	_cwr2House		House
+CfgVehicles	Land_cwa_bouda1_ruins	Ruins	1	Rubble
+CfgVehicles	Land_cwa_bouda2	_cwr2House		House
+CfgVehicles	Land_cwa_bouda2_ruins	Ruins	1	Rubble
+CfgVehicles	Land_cwa_bouda3	_cwr2House		House
+CfgVehicles	Land_cwa_bouda3_ruins	Ruins	1	Rubble
+CfgVehicles	Land_cwa_bozi_muka	_cwr2Headstone		Headstone
+CfgVehicles	Land_cwa_brana	_cwr2Ruin		Ruin
+CfgVehicles	Land_cwa_brana02	_cwr2DoorWay		DoorWay
+CfgVehicles	Land_cwa_brana02_ruins	Ruins	1	Rubble
+CfgVehicles	Land_cwa_budova1	_cwr2House		House
+CfgVehicles	Land_cwa_budova1_ruins	Ruins	1	Rubble
+CfgVehicles	Land_cwa_budova2	_cwr2House		House
+CfgVehicles	Land_cwa_budova2_ruins	Ruins	1	Rubble
+CfgVehicles	Land_cwa_budova3	House		
+CfgVehicles	Land_cwa_budova4_in	_cwr2House		House
+CfgVehicles	Land_cwa_budova4_in_ruins	Ruins	1	Rubble
+CfgVehicles	Land_cwa_budova5	_cwr2House		House
+CfgVehicles	Land_cwa_budova5_ruins	Ruins	1	Rubble
+CfgVehicles	Land_cwa_cages	Land_cages_EP1	2	Poultry Cages
+CfgVehicles	Land_cwa_cihlovej_dum	_cwr2House		House
+CfgVehicles	Land_cwa_cihlovej_dum_in	_cwr2House		House
+CfgVehicles	Land_cwa_cihlovej_dum_in_ruins	Ruins	1	Rubble
+CfgVehicles	Land_cwa_cihlovej_dum_mini	_cwr2House		House
+CfgVehicles	Land_cwa_cihlovej_dum_mini_ruins	Ruins	1	Rubble
+CfgVehicles	Land_cwa_cihlovej_dum_ruins	Ruins	1	Rubble
+CfgVehicles	Land_cwa_deutshe	_cwr2House		House
+CfgVehicles	Land_cwa_deutshe_mini	_cwr2House		House
+CfgVehicles	Land_cwa_deutshe_mini_ruins	Ruins	1	Rubble
+CfgVehicles	Land_cwa_deutshe_ruins	Ruins	1	Rubble
+CfgVehicles	Land_cwa_domek01	_cwr2House		House
+CfgVehicles	Land_cwa_domek01_ruins	Ruins	1	Rubble
+CfgVehicles	Land_cwa_domek02	_cwr2House		House
+CfgVehicles	Land_cwa_domek02_ruins	Ruins	1	Rubble
+CfgVehicles	Land_cwa_domek03	_cwr2House		House
+CfgVehicles	Land_cwa_domek03_ruins	Ruins	1	Rubble
+CfgVehicles	Land_cwa_domek04	_cwr2House		House
+CfgVehicles	Land_cwa_domek04_ruins	Ruins	1	Rubble
+CfgVehicles	Land_cwa_domek05	_cwr2House		House
+CfgVehicles	Land_cwa_domek05_ruins	Ruins	1	Rubble
+CfgVehicles	Land_cwa_domek_hospoda	_cwr2House		House
+CfgVehicles	Land_cwa_domek_hospoda_ruins	Ruins	1	Rubble
+CfgVehicles	Land_cwa_domek_kovarna	_cwr2House		House
+CfgVehicles	Land_cwa_domek_kovarna_ruins	Ruins	1	Rubble
+CfgVehicles	Land_cwa_domek_podhradi_1	_cwr2House		House
+CfgVehicles	Land_cwa_domek_podhradi_1_ruins	Ruins	1	Rubble
+CfgVehicles	Land_cwa_domek_radnice	_cwr2House		Town Hall
+CfgVehicles	Land_cwa_domek_radnice_ruins	Ruins	1	Rubble
+CfgVehicles	Land_cwa_domek_rosa	_cwr2House		House
+CfgVehicles	Land_cwa_domek_rosa_ruins	Ruins	1	Rubble
+CfgVehicles	Land_cwa_domek_ruina	_cwr2House		House
+CfgVehicles	Land_cwa_domek_ruina_ruins	Ruins	1	Rubble
+CfgVehicles	Land_cwa_domek_vilka	_cwr2House		House
+CfgVehicles	Land_cwa_domek_vilka_ruins	Ruins	1	Rubble
+CfgVehicles	Land_cwa_domek_zluty	_cwr2House		House
+CfgVehicles	Land_cwa_domek_zluty_ruins	Ruins	1	Rubble
+CfgVehicles	Land_cwa_dum01	_cwr2House		House
+CfgVehicles	Land_cwa_dum01_ruins	Ruins	1	Rubble
+CfgVehicles	Land_cwa_dum02	_cwr2House		House
+CfgVehicles	Land_cwa_dum02_ruins	Ruins	1	Rubble
+CfgVehicles	Land_cwa_dum_m2	_cwr2House		House
+CfgVehicles	Land_cwa_dum_m2_ruins	Ruins	1	Rubble
+CfgVehicles	Land_cwa_dum_mesto	_cwr2House		House
+CfgVehicles	Land_cwa_dum_mesto2	House		
+CfgVehicles	Land_cwa_dum_mesto2l	_cwr2House		House
+CfgVehicles	Land_cwa_dum_mesto2l_ruins	Ruins	1	Rubble
+CfgVehicles	Land_cwa_dum_mesto3	_cwr2House		House
+CfgVehicles	Land_cwa_dum_mesto3_ruins	Ruins	1	Rubble
+CfgVehicles	Land_cwa_dum_mesto_in	House		
+CfgVehicles	Land_cwa_dum_mesto_ruins	Ruins	1	Rubble
+CfgVehicles	Land_cwa_dum_olezlina	_cwr2House		House
+CfgVehicles	Land_cwa_dum_olezlina_ruins	Ruins	1	Rubble
+CfgVehicles	Land_cwa_dum_patr_nizky_prujezd	_cwr2House		House
+CfgVehicles	Land_cwa_dum_patr_nizky_prujezd_ruins	Ruins	1	Rubble
+CfgVehicles	Land_cwa_dum_patrovy01	_cwr2House		House
+CfgVehicles	Land_cwa_dum_patrovy01_ruins	Ruins	1	Rubble
+CfgVehicles	Land_cwa_dum_patrovy01b	_cwr2House		House
+CfgVehicles	Land_cwa_dum_patrovy01b_ruins	Ruins	1	Rubble
+CfgVehicles	Land_cwa_dum_patrovy01c	_cwr2House		House
+CfgVehicles	Land_cwa_dum_patrovy01c_ruins	Ruins	1	Rubble
+CfgVehicles	Land_cwa_dum_patrovy01d	_cwr2House		House
+CfgVehicles	Land_cwa_dum_patrovy01d_ruins	Ruins	1	Rubble
+CfgVehicles	Land_cwa_dum_patrovy01prujezd	_cwr2House		House
+CfgVehicles	Land_cwa_dum_patrovy01prujezd_ruins	Ruins	1	Rubble
+CfgVehicles	Land_cwa_dum_patrovy02	_cwr2House		House
+CfgVehicles	Land_cwa_dum_patrovy02_ruins	Ruins	1	Rubble
+CfgVehicles	Land_cwa_dum_patrovy03	_cwr2House		House
+CfgVehicles	Land_cwa_dum_patrovy03_ruins	Ruins	1	Rubble
+CfgVehicles	Land_cwa_dum_patrovy04	_cwr2House		House
+CfgVehicles	Land_cwa_dum_patrovy04_ruins	Ruins	1	Rubble
+CfgVehicles	Land_cwa_dum_patrovy05	_cwr2House		House
+CfgVehicles	Land_cwa_dum_patrovy05_ruins	Ruins	1	Rubble
+CfgVehicles	Land_cwa_dum_patrovy06	_cwr2House		House
+CfgVehicles	Land_cwa_dum_patrovy06_ruins	Ruins	1	Rubble
+CfgVehicles	Land_cwa_dum_podloubi02	_cwr2House		House
+CfgVehicles	Land_cwa_dum_podloubi02_ruins	Ruins	1	Rubble
+CfgVehicles	Land_cwa_dum_podloubi03	_cwr2House		House
+CfgVehicles	Land_cwa_dum_podloubi03_ruins	Ruins	1	Rubble
+CfgVehicles	Land_cwa_dum_podloubi03klaster	_cwr2House		House
+CfgVehicles	Land_cwa_dum_podloubi03klaster_ruins	Ruins	1	Rubble
+CfgVehicles	Land_cwa_dum_rasovna	_cwr2House		House
+CfgVehicles	Land_cwa_dum_rasovna_ruins	Ruins	1	Rubble
+CfgVehicles	Land_cwa_dumruina	_cwr2House		House
+CfgVehicles	Land_cwa_dumruina_mini	_cwr2House		House
+CfgVehicles	Land_cwa_dumruina_mini_ruins	Ruins	1	Rubble
+CfgVehicles	Land_cwa_dumruina_ruins	Ruins	1	Rubble
+CfgVehicles	Land_cwa_fuelstation	_fuelstation	1	Gas Tank, Civil
+CfgVehicles	Land_cwa_fuelstation_army	_fuelstation	1	Gas Tank, Army
+CfgVehicles	Land_cwa_garaz	_cwr2House		House
+CfgVehicles	Land_cwa_garaz_bez_tanku	_cwr2House		Tank Garage Closed
+CfgVehicles	Land_cwa_garaz_bez_tanku_ruins	Ruins	1	Rubble
+CfgVehicles	Land_cwa_garaz_mala	_cwr2House		House
+CfgVehicles	Land_cwa_garaz_mala_ruins	Ruins	1	Rubble
+CfgVehicles	Land_cwa_garaz_ruins	Ruins	1	Rubble
+CfgVehicles	Land_cwa_garaz_s_tankem	Land_cwa_garaz_bez_tanku		Tank Garage Open
+CfgVehicles	Land_cwa_hangar_2	Land_SS_hangar	1	Hangar Open w doors
+CfgVehicles	Land_cwa_hangar_2_ruins	Ruins	1	Rubble
+CfgVehicles	Land_cwa_hasic_zbroj	_cwr2House		House
+CfgVehicles	Land_cwa_hasic_zbroj_ruins	Ruins	1	Rubble
+CfgVehicles	Land_cwa_helfenburk	_cwr2Ruin		Castle
+CfgVehicles	Land_cwa_helfenburk_brana	_cwr2Ruin		Ruin
+CfgVehicles	Land_cwa_helfenburk_budova2	_cwr2Ruin		Castle Base
+CfgVehicles	Land_cwa_helfenburk_cimburi	_cwr2Ruin		Ruin
+CfgVehicles	Land_cwa_helfenburk_zed	_cwr2Ruin		Ruin
+CfgVehicles	Land_cwa_hlaska	house	1	Steel Platform Guard Tower
+CfgVehicles	Land_cwa_hospital	_cwr2House		Hospital
+CfgVehicles	Land_cwa_hospital_ruins	Ruins	1	Rubble
+CfgVehicles	Land_cwa_hospoda_mesto	_cwr2House		House
+CfgVehicles	Land_cwa_hospoda_mesto_ruins	Ruins	1	Rubble
+CfgVehicles	Land_cwa_hrad01	_cwr2Ruin		Ruin
+CfgVehicles	Land_cwa_hrdb01	_cwr2Ruin		Ruin
+CfgVehicles	Land_cwa_hrobecek2	_cwr2Headstone		Headstone
+CfgVehicles	Land_cwa_hruzdum	_cwr2House		House
+CfgVehicles	Land_cwa_hruzdum_ruins	Ruins	1	Rubble
+CfgVehicles	Land_cwa_hut_old02	_cwr2House		House
+CfgVehicles	Land_cwa_hut_old02_ruins	Ruins	1	Rubble
+CfgVehicles	Land_cwa_invisible_house	_cwr2House		House
+CfgVehicles	Land_cwa_kapl	_cwr2Headstone		Headstone
+CfgVehicles	Land_cwa_kaple	_cwr2Headstone		Headstone
+CfgVehicles	Land_cwa_kasna_sucha	Land_cwa_Kasna	1	
+CfgVehicles	Land_cwa_kostel	_cwr2House		House
+CfgVehicles	Land_cwa_kostel3	_cwr2House		House
+CfgVehicles	Land_cwa_kostel3_ruins	Ruins	1	Rubble
+CfgVehicles	Land_cwa_kostel_ruins	Ruins	1	Rubble
+CfgVehicles	Land_cwa_kostelik	Land_kostel3	2	Chapel
+CfgVehicles	Land_cwa_kostelin	Land_kostel3	2	Church
+CfgVehicles	Land_cwa_majak_v_celku	Land_majak	1	Lighthouse on base
+CfgVehicles	Land_cwa_molo_drevo	house	1	Pier, Long Covered Wooden
+CfgVehicles	Land_cwa_nabrezi	house	1	Pier, Stone
+CfgVehicles	Land_cwa_nabrezi_najezd	Land_cwa_nabrezi	1	Pier, Stone, w Shed
+CfgVehicles	Land_cwa_ohrada_end	_cwr2Fence		Fence
+CfgVehicles	Land_cwa_ohrada_sama	_cwr2Fence		Fence
+CfgVehicles	Land_cwa_olezlina	_cwr2House		House
+CfgVehicles	Land_cwa_olezlina_ruins	Ruins	1	Rubble
+CfgVehicles	Land_cwa_pletivo	_cwr2Fence		Fence
+CfgVehicles	Land_cwa_pletivo_dira	_cwr2Fence		Fence
+CfgVehicles	Land_cwa_pletivo_wired_branaL	_cwr2Fence		Fence
+CfgVehicles	Land_cwa_plot_green_brank_o	_cwr2Fence		Fence
+CfgVehicles	Land_cwa_plot_rust_brank_o	_cwr2Fence		Fence
+CfgVehicles	Land_cwa_pytle	_cwr2Wall		Wall
+CfgVehicles	Land_cwa_repair_center	_cwr2House		Repair Center
+CfgVehicles	Land_cwa_repair_center_ruins	Ruins	1	Rubble
+CfgVehicles	Land_cwa_roh_kamen	_cwr2Ruin		Ruin
+CfgVehicles	Land_cwa_roh_sml	_cwr2Ruin		Ruin
+CfgVehicles	Land_cwa_romeluv_chrest	_cwr2Ruin		Ruin
+CfgVehicles	Land_cwa_ruiny_3_dvere	_cwr2Ruin		Ruin
+CfgVehicles	Land_cwa_ruiny_3_prasklina	_cwr2Ruin		Ruin
+CfgVehicles	Land_cwa_ruiny_3_roh	_cwr2Ruin		Ruin
+CfgVehicles	Land_cwa_ruiny_obvod_3	_cwr2Ruin		Ruin
+CfgVehicles	Land_cwa_ryb_domek	_cwr2House		House
+CfgVehicles	Land_cwa_ryb_domek_ruins	Ruins	1	Rubble
+CfgVehicles	Land_cwa_skola	_cwr2House		House
+CfgVehicles	Land_cwa_skola_ruins	Ruins	1	Rubble
+CfgVehicles	Land_cwa_stanice	_cwr2House		House
+CfgVehicles	Land_cwa_stanice_ruins	Ruins	1	Rubble
+CfgVehicles	Land_cwa_statek_brana_open_1	_cwr2DoorWay		DoorWay
+CfgVehicles	Land_cwa_statek_brana_open_2	_cwr2DoorWay		DoorWay
+CfgVehicles	Land_cwa_statek_hl_bud	_cwr2House		House
+CfgVehicles	Land_cwa_statek_hl_bud_ruins	Ruins	1	Rubble
+CfgVehicles	Land_cwa_statek_kulna	_cwr2House		House
+CfgVehicles	Land_cwa_statek_kulna_ruins	Ruins	1	Rubble
+CfgVehicles	Land_cwa_stodola2	_cwr2House		House
+CfgVehicles	Land_cwa_stodola2_ruins	Ruins	1	Rubble
+CfgVehicles	Land_cwa_stodola_old	_cwr2House		House
+CfgVehicles	Land_cwa_stodola_old_open	_cwr2House		House
+CfgVehicles	Land_cwa_stodola_old_open_ruins	Ruins	1	Rubble
+CfgVehicles	Land_cwa_stodola_old_ruins	Ruins	1	Rubble
+CfgVehicles	Land_cwa_strazni_vez	_cwr2House		Steel Platform w House
+CfgVehicles	Land_cwa_strazni_vez_ruins	Ruins	1	Rubble
+CfgVehicles	Land_cwa_transport_cart	Land_transport_cart_EP1	2	Wooden Cart
+CfgVehicles	Land_cwa_zavora	ZavoraAnim	1	
+CfgVehicles	Land_cwa_zed	_cwr2Wall		Wall
+CfgVehicles	Land_cwa_zed2	_cwr2Wall		Wall
+CfgVehicles	Land_cwa_zed3	_cwr2Wall		Wall
+CfgVehicles	Land_cwa_zed_01	_cwr2Ruin		Ruin
+CfgVehicles	Land_cwa_zed_02	_cwr2Ruin		Ruin
+CfgVehicles	Land_cwa_zed_03	_cwr2Ruin		Ruin
+CfgVehicles	Land_cwa_zed_04	_cwr2Ruin		Ruin
+CfgVehicles	Land_cwa_zed_dr	_cwr2Ruin		Ruin
+CfgVehicles	Land_cwa_zed_hr	_cwr2Ruin		Ruin
+CfgVehicles	Land_cwa_zed_kamenna	_cwr2Wall		Wall
+CfgVehicles	Land_cwa_zed_ker	_cwr2Ruin		Ruin
+CfgVehicles	Land_cwa_zed_podplaz	_cwr2Wall		Wall
+CfgVehicles	Land_cwa_zedcl	_cwr2Ruin		Ruin
+CfgVehicles	Land_cwa_zedlv	_cwr2Ruin		Ruin
+CfgVehicles	Land_cwa_zedpr	_cwr2Ruin		Ruin
+CfgVehicles	Land_cwa_zedvn	_cwr2Ruin		Ruin
+CfgVehicles	Land_cwa_zidka01	_cwr2Wall		Wall
+CfgVehicles	Land_cwa_zidka02	_cwr2Wall		Wall
+CfgVehicles	Land_cwa_zidka04	_cwr2Wall		Wall
+CfgVehicles	Land_cwa_zidka_branka	_cwr2Wall		Wall
+CfgVehicles	Land_cwa_zvonice	Land_kostel3	2	Head stone
+CfgVehicles	Land_dum_zboreny_Lidice_ruins	Ruins	1	Rubble
+CfgVehicles	Land_pristresek	Strategic	1	Camonet
+CfgVehicles	Land_pristresek_mensi	Land_pristresek	1	Camonet
+CfgVehicles	MBG_Hlidac_budka	Land_MBG_Hlidac_budka	2	Hlidac budka
+CfgVehicles	MBG_Panelak	Land_MBG_Panelak	2	panelak
+CfgVehicles	MBG_Panelak2	Land_MBG_Panelak2	2	panelak2
+CfgVehicles	MBG_Panelak3	Land_MBG_Panelak3	2	panelak3
+CfgVehicles	MBG_domek_radnice	Land_MBG_domek_radnice	2	Domek Radnice
+CfgVehicles	MBG_dum_patr_nizky_prujezd	Land_MBG_dum_patr_nizky_prujezd	2	dum_patr_nizky_prujezd
+CfgVehicles	MBG_dum_patrovy01	Land_MBG_dum_patrovy01	2	dum_patrovy01
+CfgVehicles	MBG_dum_patrovy01b	Land_MBG_dum_patrovy01b	2	dum_patrovy01b
+CfgVehicles	MBG_dum_patrovy01c	Land_MBG_dum_patrovy01c	2	dum_patrovy01c
+CfgVehicles	MBG_dum_patrovy01d	Land_MBG_dum_patrovy01d	2	dum_patrovy01d
+CfgVehicles	MBG_dum_patrovy01prujezd	Land_MBG_dum_patrovy01prujezd	2	dum_patrovy01prujezd
+CfgVehicles	MBG_dum_podloubi	Land_MBG_dum_podloubi	2	dum_podloubi
+CfgVehicles	MBG_dum_podloubi02	Land_MBG_dum_podloubi02	2	dum_podloubi02
+CfgVehicles	MBG_dum_podloubi03	Land_MBG_dum_podloubi03	2	dum_podloubi03
+CfgVehicles	MBG_dum_podloubi03klaster	Land_MBG_dum_podloubi03klaster	2	dum_podloubi03klaster
+CfgVehicles	MBG_tovarna1	Land_MBG_tovarna1	2	Tovarna1
+CfgVehicles	__cwa_nonstrategic	nonstrategic		
+CfgVehicles	__cwr2Fence	__cwa_nonstrategic		Fence
+CfgVehicles	__cwr2HeadStone	__cwa_nonstrategic		Headstone
+CfgVehicles	__cwr2House	house		House
+CfgVehicles	__cwr2Ruin	__cwa_nonstrategic		Ruin
+CfgVehicles	__cwr2Wall	__cwa_nonstrategic		Wall
+CfgVehicles	_cwa_lamp	camp	1	Lamp
+CfgVehicles	_cwa_streetlamp	camp	0	StreetLamp
+CfgVehicles	_cwr2DoorWay	__cwa_nonstrategic		DoorWay
+CfgVehicles	_cwr2Fence	__cwr2fence		Fence
+CfgVehicles	_cwr2HeadStone	__cwr2HeadStone		Headstone
+CfgVehicles	_cwr2House	__cwr2House		House
+CfgVehicles	_cwr2Ruin	__cwr2Ruin		Ruin
+CfgVehicles	_cwr2wall	__cwr2Wall		Wall
+CfgVehicles	_fuelstation	fuelstation	1	
+CfgVehicles	cwa_ACamp	cwa_Camp	2	Tent A
+CfgVehicles	cwa_Bagfence	cwa_Bagfence_corner	2	Bag fence
+CfgVehicles	cwa_Bagfence_corner	House	2	Bag fence (corner)
+CfgVehicles	cwa_Barrel_Brown	cwa_Barrel_Red	2	Barrel (Brown)
+CfgVehicles	cwa_Barrel_Grey	cwa_Barrel_Red	2	Barrel (Grey)
+CfgVehicles	cwa_Barrel_Red	BarrelBase	2	Barrel (Red)
+CfgVehicles	cwa_Barrel_White	cwa_Barrel_Red	2	Barrel (White)
+CfgVehicles	cwa_Barrels	BarrelBase	0	Barrels
+CfgVehicles	cwa_Billboard	House	2	Billboard
+CfgVehicles	cwa_Body_FIA	cwa_Body_US	2	Body (FIA)
+CfgVehicles	cwa_Body_RU	cwa_Body_US	2	Body (RU)
+CfgVehicles	cwa_Body_US	Grave	2	Body (US)
+CfgVehicles	cwa_C130Wreck	C130J_wreck_EP1	2	C-130 Wreck
+CfgVehicles	cwa_Camp	Strategic	2	Tent West
+CfgVehicles	cwa_CampEast	cwa_Camp	2	Tent East
+CfgVehicles	cwa_Cardboard_Angelina	cwa_Cardboard_Guba	2	Cardboard Standup - Angelina
+CfgVehicles	cwa_Cardboard_Guba	Thing	2	Cardboard Standup - Guba
+CfgVehicles	cwa_Chair	Thing	2	Chair
+CfgVehicles	cwa_ChairHangar	cwa_Chair	2	Chair Hangar
+CfgVehicles	cwa_ChairSmall	cwa_Chair	2	Chair Small
+CfgVehicles	cwa_Computer	cwa_Vysilacka	2	Computer
+CfgVehicles	cwa_Crawling	Strategic	2	Training 1
+CfgVehicles	cwa_Danger	Thing	2	Danger!
+CfgVehicles	cwa_ExcerciseTrack	cwa_Crawling	2	Training 2
+CfgVehicles	cwa_ExcerciseTrack2	cwa_Crawling	2	Training 3
+CfgVehicles	cwa_ExcerciseTrack3	cwa_Crawling	2	Training 4
+CfgVehicles	cwa_Fire	Land_Fire	2	Fire
+CfgVehicles	cwa_FlagCarrier	FlagCarrier	0	Flag
+CfgVehicles	cwa_Fortress1	House	2	Fortress 1
+CfgVehicles	cwa_Fortress2	cwa_Fortress1	2	Fortress 2
+CfgVehicles	cwa_Fountain	House	2	Fountain
+CfgVehicles	cwa_Grave	Grave	2	Grave
+CfgVehicles	cwa_GraveCross1	GraveCross1	2	Grave Cross 1
+CfgVehicles	cwa_GraveCross2	GraveCross2	2	Grave Cross 2
+CfgVehicles	cwa_GraveCrossHelmet	GraveCrossHelmet	2	Grave Cross Helmet
+CfgVehicles	cwa_HeliH	NonStrategic	2	Heli H
+CfgVehicles	cwa_HeliHEmpty	cwa_HeliH	2	H (Invisible)
+CfgVehicles	cwa_Kamera	cwa_Vysilacka	2	Camera
+CfgVehicles	cwa_MASH	cwa_Camp	2	Field Hospital
+CfgVehicles	cwa_Nam_okruzi	_cwr2Fence		Fence
+CfgVehicles	cwa_Noticeboard	Thing	2	Notice board
+CfgVehicles	cwa_Noticeboard_Abel	cwa_Noticeboard	2	Notice board (Malden)
+CfgVehicles	cwa_Noticeboard_Cain	cwa_Noticeboard	2	Notice board (Kolgujev)
+CfgVehicles	cwa_Noticeboard_Desert	cwa_Noticeboard	2	Notice board (Desert)
+CfgVehicles	cwa_Noticeboard_Eden	cwa_Noticeboard	2	Notice board (Everon)
+CfgVehicles	cwa_Noticeboard_Noe	cwa_Noticeboard	2	Notice board (Nogova)
+CfgVehicles	cwa_Paleta1	NonStrategic	2	Pallet A
+CfgVehicles	cwa_Paleta2	cwa_Paleta1	2	Pallets
+CfgVehicles	cwa_Phone	cwa_Vysilacka	2	Telephone
+CfgVehicles	cwa_PhoneBase	cwa_Vysilacka	2	Telephone (Base)
+CfgVehicles	cwa_PhoneHandset	cwa_Vysilacka	2	Telephone (Handset)
+CfgVehicles	cwa_Radio	cwa_Vysilacka	2	Radio
+CfgVehicles	cwa_Shed	House	2	Shed
+CfgVehicles	cwa_ShedSmall	cwa_Fortress1	2	Shed Small
+CfgVehicles	cwa_Stretcher	Thing	2	Stretcher
+CfgVehicles	cwa_TV	cwa_Vysilacka	2	TV
+CfgVehicles	cwa_Table	cwa_Chair	2	Table
+CfgVehicles	cwa_TablePub	cwa_Table	2	Table Pub
+CfgVehicles	cwa_Tablemap_Abel	cwa_Table	2	Table with Map (Malden)
+CfgVehicles	cwa_Tablemap_Cain	cwa_Table	2	Table with Map (Kolgujev)
+CfgVehicles	cwa_Tablemap_Desert	cwa_Table	2	Table with Map (Desert)
+CfgVehicles	cwa_Tablemap_Eden	cwa_Table	2	Table with Map (Everon)
+CfgVehicles	cwa_Tablemap_Noe	cwa_Table	2	Table with Map (Nogova)
+CfgVehicles	cwa_TargetE	TargetBase	2	Target E
+CfgVehicles	cwa_TargetGrenade	TargetFakeTank	2	Armored Target
+CfgVehicles	cwa_VideoTable	cwa_Table	2	Video Table
+CfgVehicles	cwa_Vysilacka	Thing	2	Radio (RT-254)
+CfgVehicles	cwa_Wire	Static	2	Wire
+CfgVehicles	cwa_WireFence	cwa_Wire	2	Fence Barbedwire
+CfgVehicles	cwa_aut_z_st	Land_cwa_aut_z_st	2	aut_z_st: Bus Stop Sign
+CfgVehicles	cwa_christmas_sign	House	2	Christmas Sign
+CfgVehicles	cwa_hrob1	_cwr2Headstone		Headstone
+CfgVehicles	cwa_hrob2	_cwr2Headstone		Headstone
+CfgVehicles	cwa_sndhelper	House	1	Soundhelper
+CfgVehicles	land_cwa_Bucket	Land_Bucket_EP1	2	Bucket
+CfgVehicles	land_cwa_Canister	Land_Canister_EP1	2	Plastic Canister
+CfgVehicles	land_cwa_Crates	Land_Crates_EP1	2	Cardboard Crates
+CfgVehicles	land_cwa_Fortress1	House	1	Fortress Big (West Camo)
+CfgVehicles	land_cwa_Fortress1_East	land_cwa_Fortress1	1	Fortress Big (East Camo)
+CfgVehicles	land_cwa_Fortress2	land_cwa_Fortress1	1	Fortress2
+CfgVehicles	land_cwa_bags_stack	Land_bags_stack_EP1	2	Heap of Bags
+CfgVehicles	land_cwa_budova4	Land_cwa_budova4_in		House
+CfgVehicles	land_cwa_crates_stack	Land_Crates_stack_EP1	2	Shabby Crates
+CfgVehicles	land_cwa_hangarlamp	land_cwa_vo_seda	1	StreetLamp
+CfgVehicles	land_cwa_lampa_cut	land_cwa_vo_seda	1	StreetLamp
+CfgVehicles	land_cwa_lampadrevo	land_cwa_vo_seda	1	StreetLamp
+CfgVehicles	land_cwa_lampazel	land_cwa_vo_seda	1	StreetLamp
+CfgVehicles	land_cwa_plot_green_vrat_l	land_plot_green_vrat_l	2	
+CfgVehicles	land_cwa_plot_green_vrat_o	land_plot_green_vrat_o	2	
+CfgVehicles	land_cwa_plot_green_vrat_r	land_plot_green_vrat_r	2	
+CfgVehicles	land_cwa_plot_rust_vrat_l	land_plot_rust_vrat_l	2	
+CfgVehicles	land_cwa_plot_rust_vrat_r	land_plot_rust_vrat_r	2	
+CfgVehicles	land_cwa_tires	Land_tires_EP1	2	Tyre Pile (Tire)
+CfgVehicles	land_cwa_tlampac_vo_seda	land_cwa_vo_seda	1	StreetLamp
+CfgVehicles	land_cwa_vo_seda	_cwa_streetlamp	1	StreetLamp
+CfgVehicles	land_cwa_vo_stara1	land_cwa_vo_seda	1	StreetLamp
+CfgVehicles	land_cwa_vo_zlut	land_cwa_vo_seda	1	StreetLamp
+CfgVehicles	land_cwa_wheel_cart	Land_Wheel_cart_EP1	2	Wheel Cart
+CfgVehicles	land_cwa_zluty_statek_in	House		Farmhouse
+CfgVehicles	land_hangar_lampicka	_cwa_lamp	1	Lamp
+CfgVehicles	land_terc	house	1	metal target
+CfgWeapons	cwa_Phone	Binocular		Telephone (Headset)
