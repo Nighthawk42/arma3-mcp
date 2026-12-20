@@ -42,19 +42,29 @@ const only = positional[1];
 function addonRoots(root: string): Array<{ mod: string; dir: string }> {
   const roots: Array<{ mod: string; dir: string }> = [];
 
-  for (const base of ["Addons", "Curator/Addons", "Expansion/Addons", "Heli/Addons", "Jets/Addons", "Mark/Addons", "Kart/Addons", "Orange/Addons", "Argo/Addons", "Tank/Addons", "Tacops/Addons", "Contact/Addons", "Enoch/Addons", "Expansion/Addons"]) {
+  for (const base of ["Addons", "Curator/Addons", "Expansion/Addons", "Heli/Addons", "Jets/Addons", "Mark/Addons", "Kart/Addons", "Orange/Addons", "Argo/Addons", "Tank/Addons", "Tacops/Addons", "Contact/Addons", "Enoch/Addons", "AoW/Addons"]) {
     const dir = path.join(root, base);
     if (fs.existsSync(dir)) roots.push({ mod: "@ArmA3", dir });
   }
 
-  const workshop = path.join(root, "!Workshop");
-  if (fs.existsSync(workshop)) {
-    for (const name of fs.readdirSync(workshop)) {
+  // The launcher's mods are in !Workshop; ones installed by hand sit beside the
+  // game. The same mod is often in both, spelled differently ("@CUP Terrains -
+  // Core", "@CUP_Terrains_Core"), and must not be counted twice.
+  const seen = new Set<string>();
+  for (const parent of [path.join(root, "!Workshop"), root]) {
+    const here: string[] = [];
+    if (!fs.existsSync(parent)) continue;
+    for (const name of fs.readdirSync(parent)) {
       if (!name.startsWith("@")) continue;
-      const dir = path.join(workshop, name, "addons");
+      const dir = path.join(parent, name, "addons");
       // Symlinked workshop folders resolve transparently.
-      if (fs.existsSync(dir)) roots.push({ mod: name, dir });
+      const key = name.toLowerCase().replace(/[^\p{L}\p{N}]/gu, "");
+      if (seen.has(key) || !fs.existsSync(dir)) continue;
+      here.push(key);
+      roots.push({ mod: name, dir });
     }
+    // Only across the two folders: each folder's own names are already distinct.
+    for (const key of here) seen.add(key);
   }
   return roots;
 }
