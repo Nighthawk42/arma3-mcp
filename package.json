@@ -32,16 +32,16 @@
     "typecheck": "tsc -p tsconfig.check.json"
   },
   "dependencies": {
-    "@huggingface/transformers": "^3.7.6",
-    "@modelcontextprotocol/sdk": "^1.29.0",
+    "@huggingface/transformers": "^4.3.2",
+    "@modelcontextprotocol/sdk": "^1.32.3",
     "env-paths": "^4.0.0",
-    "sqlite-vec": "^0.1.7-alpha.2",
-    "zod": "^4.4.3"
+    "sqlite-vec": "^0.1.9",
+    "zod": "^4.6.7"
   },
   "devDependencies": {
-    "@types/node": "^26.1.1",
-    "tsx": "^4.23.1",
-    "typescript": "^5.9.3",
-    "vitest": "^4.1.10"
+    "@types/node": "^26.6.12",
+    "tsx": "^4.23.16",
+    "typescript": "^7.1.2",
+    "vitest": "^5.1.2"
   }
 }
